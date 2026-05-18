@@ -82,7 +82,7 @@ function HeroDarkMediaSection({
               href={ctaHref ?? "#"}
               className={cn(
                 "inline-flex items-center justify-center gap-2",
-                "rounded-xl border border-[#1A6872] px-8 py-3",
+                "rounded-lg border border-[#1A6872] px-8 py-3",
                 "text-sm font-medium tracking-wide text-[#DEF7F9]",
                 "transition-colors duration-200",
                 "hover:bg-[#1A6872]/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#35BDC8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#090E17]"

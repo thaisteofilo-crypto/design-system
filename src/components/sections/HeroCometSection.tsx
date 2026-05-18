@@ -110,7 +110,7 @@ function HeroCometSection({
         <a
           href={ctaHref}
           className={cn(
-            "mt-2 inline-flex items-center gap-2.5 rounded-xl px-7 py-3.5",
+            "mt-2 inline-flex items-center gap-2.5 rounded-lg px-7 py-3.5",
             "bg-[#0B6377] text-[#F2F2F2] text-sm font-semibold",
             "shadow-sm transition-colors duration-150 hover:bg-[#1A6872]",
             "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]"

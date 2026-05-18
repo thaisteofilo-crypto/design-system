@@ -76,7 +76,7 @@ function HeroSplitProductSection({
               <Button
                 size="lg"
                 nativeButton={!primaryCta.href}
-                className="w-full justify-center px-6 h-11 text-sm font-semibold bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872] rounded-xl"
+                className="w-full justify-center px-6 h-11 text-sm font-semibold bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872] rounded-lg"
                 render={primaryCta.href ? <a href={primaryCta.href} /> : undefined}
               >
                 {primaryCta.label}
@@ -87,7 +87,7 @@ function HeroSplitProductSection({
                   size="lg"
                   variant="outline"
                   nativeButton={!secondaryCta.href}
-                  className="w-full justify-center px-6 h-11 text-sm font-semibold border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9] bg-transparent rounded-xl"
+                  className="w-full justify-center px-6 h-11 text-sm font-semibold border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9] bg-transparent rounded-lg"
                   render={secondaryCta.href ? <a href={secondaryCta.href} /> : undefined}
                 >
                   {secondaryCta.label}

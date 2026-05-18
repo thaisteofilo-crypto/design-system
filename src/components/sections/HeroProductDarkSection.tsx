@@ -100,7 +100,7 @@ function HeroProductDarkSection({
               <a
                 href={primaryCta.href}
                 className={cn(
-                  "inline-flex items-center gap-2 px-6 h-11 text-sm font-semibold rounded-xl transition-colors",
+                  "inline-flex items-center gap-2 px-6 h-11 text-sm font-semibold rounded-lg transition-colors",
                   "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#0B6377]"
                 )}
               >
@@ -113,7 +113,7 @@ function HeroProductDarkSection({
               <button
                 type="button"
                 className={cn(
-                  "inline-flex items-center gap-2 px-6 h-11 text-sm font-semibold rounded-xl transition-colors cursor-pointer",
+                  "inline-flex items-center gap-2 px-6 h-11 text-sm font-semibold rounded-lg transition-colors cursor-pointer",
                   "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#0B6377]"
                 )}
               >
@@ -130,7 +130,7 @@ function HeroProductDarkSection({
                 <a
                   href={secondaryCta.href}
                   className={cn(
-                    "inline-flex items-center px-6 h-11 text-sm font-semibold rounded-xl transition-colors",
+                    "inline-flex items-center px-6 h-11 text-sm font-semibold rounded-lg transition-colors",
                     "border border-[#F2F2F2]/30 text-[#F2F2F2] hover:bg-[#F2F2F2]/10"
                   )}
                 >
@@ -140,7 +140,7 @@ function HeroProductDarkSection({
                 <button
                   type="button"
                   className={cn(
-                    "inline-flex items-center px-6 h-11 text-sm font-semibold rounded-xl transition-colors cursor-pointer",
+                    "inline-flex items-center px-6 h-11 text-sm font-semibold rounded-lg transition-colors cursor-pointer",
                     "border border-[#F2F2F2]/30 text-[#F2F2F2] hover:bg-[#F2F2F2]/10"
                   )}
                 >
