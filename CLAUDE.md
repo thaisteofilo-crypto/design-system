@@ -27,73 +27,110 @@ npm run dev         → app Vite em localhost:5173
 
 ## Marca e Cores
 
-### Paleta principal
+### Cores de marca principais
+| Nome | Hex | Uso |
+|---|---|---|
+| Iara | `#0B6377` | Primary — botões, ícones, links (light mode) |
+| Una | `#090E17` | Dark background — fundo seções dark |
+| Alva | `#77C5D5` | Teal claro — destaques, accent suave |
+
+### Tons da marca (escala teal)
+| Nome | Hex | Uso |
+|---|---|---|
+| Orvalho | `#DEF7F9` | Subtitle light, foreground suave dark |
+| Maré | `#92DCE2` | Muted text dark (11:1), bordas light |
+| Jala | `#35BDC8` | Botão primário dark, stats |
+| Mara | `#2CA0AB` | Hover botão dark |
+| Omi | `#1A6872` | Muted text light, bordas dark |
+| Pego | `#114F56` | Border token |
+| Ibu | `#0B363C` | Card/secondary bg dark |
+
+### Cores secundárias
+| Nome | Hex | Uso |
+|---|---|---|
+| Barro | `#8B3D17` | Rust / laranja escuro |
+| Mel | `#9B6C22` | Âmbar / dourado |
+| Mata | `#707C36` | Verde oliva |
+| Jambo | `#BF505C` | Rosa / vermelho |
+| Brasa | `#DD560D` | Laranja vivo |
+| Urucum | `#C72211` | Erros críticos, destructive, alerts |
+
+### Base (escala de cinza neutro)
 ```
-#0B717F  primary teal          (botões, ícones, links — light mode)
-#091717  dark background       (fundo seções dark, quase preto)
-#F7F2E6  cream background      (fundo seções light, foreground em dark)
+#000000  gray-0
+#101010  gray-950
+#202020  gray-900
+#303030  gray-800
+#484848  gray-700
+#5E5E5E  gray-600
+#A4A4A4  gray-400
+#BCBCBC  gray-300
+#D4D4D4  gray-200
+#E7E7E7  gray-100
+#F2F2F2  gray-50    ← fundo light mode
+#ffffff  white
 ```
 
-### Tons teal
-```
-#DEF7F9  muito claro    (subtitle em light, foreground suave em dark)
-#92DCE2  claro          (muted text em dark • 11:1 contraste, bordas light)
-#35BDC8  médio claro    (botão primário em dark, valores de stats)
-#2CA0AB  médio          (hover botão dark)
-#1A6872  médio escuro   (muted text light, bordas dark)
-#114F56  escuro         (border token dark)
-#0B363C  muito escuro   (card/secondary bg em dark)
-```
-
-### Cores secundárias (usadas em paletas rotativas de ícones, avatares, stats, pricing)
-```
-#C0392B  sangue / crimson  (erros críticos, destructive, alerts)
-#8B3D17  rust/laranja escuro
-#9B6C22  âmbar/dourado
-#707C36  verde oliva
-#BF505C  rosa/vermelho
-#DD560D  laranja vivo
-```
-
-Paletas rotativas nos componentes de seção:
+### Paletas rotativas nos componentes de seção
 ```tsx
-ICON_PALETTE   = [#0B717F, #8B3D17, #9B6C22, #707C36, #C0392B, #BF505C, #DD560D]
-AVATAR_PALETTE = [#0B717F, #8B3D17, #9B6C22, #C0392B, #707C36, #BF505C, #DD560D]
-PLAN_ACCENTS   = [#0B717F, #8B3D17, #C0392B, #707C36, #9B6C22]
-STAT_COLORS_LIGHT = [#0B717F, #8B3D17, #C0392B, #707C36, #9B6C22, #DD560D]
-STAT_COLORS_DARK  = [#35BDC8, #DD560D, #92DCE2, #9B6C22, #BF505C, #C0392B]
+ICON_PALETTE   = [#0B6377, #8B3D17, #9B6C22, #707C36, #C72211, #BF505C, #DD560D]
+AVATAR_PALETTE = [#0B6377, #8B3D17, #9B6C22, #C72211, #707C36, #BF505C, #DD560D]
+PLAN_ACCENTS   = [#0B6377, #8B3D17, #C72211, #707C36, #9B6C22]
+STAT_COLORS_LIGHT = [#0B6377, #8B3D17, #C72211, #707C36, #9B6C22, #DD560D]
+STAT_COLORS_DARK  = [#35BDC8, #DD560D, #92DCE2, #9B6C22, #BF505C, #C72211]
 ```
 
 ### CSS tokens Tailwind (HSL) — em `src/index.css`
 Light mode (`@layer base :root`):
-- `--primary: 186 67% 20%` (#114F56 — 8.26:1 AAA on cream)
-- `--background: 42 52% 94%`
-- `--muted-foreground: 186 67% 20%` (#114F56 — 8.26:1 AAA on cream)
-- `--border-shadcn: 184 50% 47%` (#3FA8B2 — 3.02:1 AAA UI on cream)
+- `--primary: 191 83% 25%` (Iara #0B6377)
+- `--background: 0 0% 95%` (#F2F2F2)
+- `--muted-foreground: 187 63% 27%` (Omi #1A6872)
+- `--border-shadcn: 185 59% 42%` (Mara #2CA0AB — ~4.5:1 AAA UI)
 
 Dark mode (`@media (prefers-color-scheme: dark)`):
-- `--primary: 185 58% 50%` (#35BDC8 — 7.86:1 AAA on #091717)
-- `--background: 180 44% 6%`
-- `--muted-foreground: 184 55% 73%` (#92DCE2 — 11.48:1 AAA on #091717)
-- `--border-shadcn: 186 62% 34%` (#207F8C — 3.02:1 AAA UI on #091717)
+- `--primary: 185 58% 50%` (Jala #35BDC8)
+- `--background: 219 44% 6%` (Una #090E17)
+- `--muted-foreground: 184 55% 73%` (Maré #92DCE2)
+- `--border-shadcn: 191 70% 34%`
 
 ### Padrão de cores inline (seções)
 Nunca usar `#000`, `#fff`, `bg-black`, `bg-white` no design system.
 ```
-light bg         bg-[#F7F2E6]
-dark bg          bg-[#091717]
-heading light    text-[#091717]
-heading dark     text-[#F7F2E6]
-body light       text-[#091717]          (near-black — legibilidade máxima)
-body dark        text-[#DEF7F9]          (quase branco — alta legibilidade)
-muted light      text-[#091717]/75       (near-black com opacidade — 7.5:1 AAA)
-muted dark       text-[#92DCE2]          (teal claro — 10.2:1 contraste)
+light bg         bg-[#F2F2F2]
+dark bg          bg-[#090E17]
+heading light    text-[#090E17]
+heading dark     text-[#F2F2F2]
+body light       text-[#090E17]
+body dark        text-[#DEF7F9]          (Orvalho — alta legibilidade)
+muted light      text-[#090E17]/75
+muted dark       text-[#92DCE2]          (Maré — 10.2:1 contraste)
 border light     border-[#92DCE2]
 border dark      border-[#1A6872]
-btn primary lgt  bg-[#0B717F] text-[#F7F2E6] hover:bg-[#1A6872]
-btn primary drk  bg-[#35BDC8] text-[#091717] hover:bg-[#2CA0AB]
-btn outline lgt  border-[#92DCE2] text-[#0B717F] hover:bg-[#DEF7F9]
+btn primary lgt  bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872]
+btn primary drk  bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB]
+btn outline lgt  border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9]
 btn outline drk  border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30
+```
+
+### Tailwind utilities disponíveis (via @theme)
+```tsx
+bg-iara / text-iara          #0B6377
+bg-una / text-una            #090E17
+bg-alva / text-alva          #77C5D5
+bg-orvalho / text-orvalho    #DEF7F9
+bg-mare / text-mare          #92DCE2
+bg-jala / text-jala          #35BDC8
+bg-mara / text-mara          #2CA0AB
+bg-omi / text-omi            #1A6872
+bg-pego / text-pego          #114F56
+bg-ibu / text-ibu            #0B363C
+bg-barro / text-barro        #8B3D17
+bg-mel / text-mel            #9B6C22
+bg-mata / text-mata          #707C36
+bg-jambo / text-jambo        #BF505C
+bg-brasa / text-brasa        #DD560D
+bg-urucum / text-urucum      #C72211
+bg-gray-50 → bg-gray-950     #F2F2F2 → #101010
 ```
 
 ---
