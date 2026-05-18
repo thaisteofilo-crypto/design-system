@@ -46,11 +46,20 @@ export const Bordered: Story = {
   },
 }
 
-export const WithTitle: Story = {
+export const LightWithTitle: Story = {
   args: {
     badge: 'Números que importam',
     title: 'Confiado por equipes de alto impacto',
     stats,
     variant: 'light',
+  },
+}
+
+export const DarkWithTitle: Story = {
+  args: {
+    badge: 'Resultados reais',
+    title: 'Métricas que falam por si',
+    stats,
+    variant: 'dark',
   },
 }
