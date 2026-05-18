@@ -78,8 +78,8 @@
   --heading: 'Instrument Serif', Georgia, serif;
   --mono: 'Space Mono', ui-monospace, Consolas, monospace;
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
+  font: 16px/150% var(--sans);
+  letter-spacing: normal;
   color-scheme: light dark;
   color: var(--text);
   background: var(--bg);
@@ -167,7 +167,7 @@ h2 {
 
 h1 {
   font-size: 56px;
-  letter-spacing: -1.68px;
+  letter-spacing: -0.56px;
   margin: 32px 0;
   @media (max-width: 1024px) {
     font-size: 36px;
@@ -177,7 +177,7 @@ h1 {
 h2 {
   font-size: 24px;
   line-height: 118%;
-  letter-spacing: -0.24px;
+  letter-spacing: -0.4px;
   margin: 0 0 8px;
   @media (max-width: 1024px) {
     font-size: 20px;

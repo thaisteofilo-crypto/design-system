@@ -150,7 +150,7 @@ src/
 
 | Componente | Arquivo | Notas |
 |---|---|---|
-| Button | button.tsx | `rounded-full` (pill), variants: default/outline/secondary/ghost/destructive/link |
+| Button | button.tsx | `rounded-xl` (12px), variants: default/outline/secondary/ghost/destructive/link |
 | Badge | badge.tsx | |
 | Card | card.tsx | |
 | GlassCard | glass-card.tsx | variants: frosted/dark/black, blur: sm/md/lg/xl |
@@ -222,8 +222,8 @@ Componentes afetados: Slider, Separator, Tabs, ScrollArea, ToggleGroup.
 ### 4. Tailwind v4 — sem `tailwind.config.js`
 Tokens definidos via `@theme {}` em `src/index.css`. Não criar arquivo de config.
 
-### 5. Botões são sempre pill
-`rounded-full` no base do `buttonVariants`. Não reverter para `rounded-lg`.
+### 5. Botões usam rounded-xl (12px)
+`rounded-xl` no base do `buttonVariants` — inspirado na Perplexity (raio 8–12px). Não usar `rounded-full` (pill).
 
 ---
 
