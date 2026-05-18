@@ -23,10 +23,47 @@
   --color-border: hsl(var(--border-shadcn));
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  /* Radius scale */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 20px;
+
+  /* Spacing scale — 100-series */
+  --spacing-100: 4px;
+  --spacing-200: 8px;
+  --spacing-300: 12px;
+  --spacing-400: 16px;
+  --spacing-500: 24px;
+  --spacing-600: 32px;
+  --spacing-700: 48px;
+  --spacing-800: 64px;
+  --spacing-900: 80px;
+  --spacing-1000: 96px;
+  --spacing-1100: 128px;
+  --spacing-1200: 160px;
+  --spacing-1300: 192px;
+  --spacing-1400: 256px;
+  --spacing-1500: 384px;
+
+  /* Letter-spacing scale (cosmos-inspired, adapted for Instrument Serif/Sans) */
+  --tracking-tighter: -0.04em;
+  --tracking-tight: -0.03em;
+  --tracking-snug: -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.025em;
+
+  /* Type scale (cosmos-inspired) */
+  --text-base: 0.875rem;
+  --text-lg: 0.9375rem;
+  --text-xl: 1rem;
+  --text-2xl: 1.125rem;
+  --text-3xl: 1.5rem;
+  --text-4xl: 1.625rem;
+  --text-5xl: 2.0625rem;
+  --text-6xl: 3.625rem;
 }
 
 @layer base {
@@ -166,18 +203,18 @@ h2 {
 }
 
 h1 {
-  font-size: 56px;
-  letter-spacing: -0.56px;
+  font-size: var(--text-6xl);
+  letter-spacing: var(--tracking-tight);
   margin: 32px 0;
   @media (max-width: 1024px) {
-    font-size: 36px;
+    font-size: var(--text-5xl);
     margin: 20px 0;
   }
 }
 h2 {
-  font-size: 24px;
+  font-size: var(--text-3xl);
   line-height: 118%;
-  letter-spacing: -0.4px;
+  letter-spacing: var(--tracking-snug);
   margin: 0 0 8px;
   @media (max-width: 1024px) {
     font-size: 20px;
