@@ -5,7 +5,6 @@ import {
   BarChart2,
   Layers,
   Globe,
-  Lock,
   Code2,
   Cpu,
 } from 'lucide-react'

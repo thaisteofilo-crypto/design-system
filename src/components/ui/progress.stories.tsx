@@ -45,7 +45,7 @@ export const WithLabel: Story = {
     <div className="w-72">
       <Progress value={45} aria-label="Upload de arquivos">
         <ProgressLabel>Uploading files</ProgressLabel>
-        <ProgressValue>{(value: number | null) => `${value ?? 0}%`}</ProgressValue>
+        <ProgressValue>{(_formattedValue: string | null, value: number | null) => `${value ?? 0}%`}</ProgressValue>
       </Progress>
     </div>
   ),
@@ -62,7 +62,7 @@ export const MultipleSteps: Story = {
       ].map((item) => (
         <Progress key={item.label} value={item.value} aria-label={item.label}>
           <ProgressLabel>{item.label}</ProgressLabel>
-          <ProgressValue>{(value: number | null) => `${value ?? 0}%`}</ProgressValue>
+          <ProgressValue>{(_formattedValue: string | null, value: number | null) => `${value ?? 0}%`}</ProgressValue>
         </Progress>
       ))}
     </div>

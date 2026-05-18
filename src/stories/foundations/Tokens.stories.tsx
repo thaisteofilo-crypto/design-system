@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
+import * as React from 'react'
 
 const meta: Meta = {
   title: 'Design System/Foundations/Tokens',
@@ -57,12 +58,12 @@ export const BorderRadius: Story = {
     <Section title="Border Radius">
       <div className="flex flex-wrap gap-6">
         {[
-          { name: 'sm', var: '--radius-sm', value: 'calc(0.5rem - 4px) = 4px' },
-          { name: 'md', var: '--radius-md', value: 'calc(0.5rem - 2px) = 6px' },
-          { name: 'lg', var: '--radius-lg', value: '0.5rem = 8px' },
-          { name: 'xl', var: '--radius-xl', value: 'calc(0.5rem + 4px) = 12px' },
-          { name: 'full', var: 'rounded-full', value: '9999px' },
-        ].map(({ name, var: varName, value }) => (
+          { name: 'sm', value: 'calc(0.5rem - 4px) = 4px' },
+          { name: 'md', value: 'calc(0.5rem - 2px) = 6px' },
+          { name: 'lg', value: '0.5rem = 8px' },
+          { name: 'xl', value: 'calc(0.5rem + 4px) = 12px' },
+          { name: 'full', value: '9999px' },
+        ].map(({ name, value }) => (
           <div key={name} className="flex flex-col items-center gap-3">
             <div
               className="h-16 w-16 bg-primary/20 border-2 border-primary"
