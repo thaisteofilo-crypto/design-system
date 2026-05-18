@@ -56,8 +56,8 @@ function HeroSplitProductSection({
           <div className="col-span-2">
             <h1
               id={titleId}
-              className="text-[3.5rem] md:text-[4rem] lg:text-[4.5rem] font-bold leading-[1.05] tracking-[-0.02em] text-[#090E17]"
-              style={{ fontFamily: "var(--sans)" }}
+              className="text-[3.5rem] md:text-[4rem] lg:text-[4.5rem] font-bold leading-[1.05] tracking-[-0.02em]"
+              style={{ fontFamily: "var(--sans)", color: "#090E17" }}
             >
               {title}
             </h1>
@@ -66,7 +66,7 @@ function HeroSplitProductSection({
           {/* Right — description + CTAs (col-span-1) */}
           <div className="col-span-1 flex flex-col gap-5 pt-2">
             <p
-              className="text-base leading-relaxed text-[#090E17]/75"
+              className="text-base leading-relaxed text-[#1A6872]"
               style={{ fontFamily: "var(--sans)" }}
             >
               {description}
@@ -115,7 +115,7 @@ function HeroSplitProductSection({
                   "px-5 py-3 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#35BDC8] focus-visible:ring-offset-1",
                   activeTab === i
                     ? "text-[#0B6377] border-b-2 border-[#0B6377] -mb-px"
-                    : "text-[#090E17]/50 hover:text-[#090E17]/75"
+                    : "text-[#1A6872] hover:text-[#090E17]"
                 )}
                 style={{ fontFamily: "var(--sans)" }}
               >

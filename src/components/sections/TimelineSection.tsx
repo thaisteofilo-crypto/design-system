@@ -56,7 +56,7 @@ function TimelineSection({
                   "w-fit text-xs tracking-widest uppercase px-3 py-1 font-medium",
                   isDark
                     ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-                    : "border-[#0B6377] text-[#0B6377] bg-white"
+                    : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
                 )}
               >
                 {badge}
@@ -65,11 +65,11 @@ function TimelineSection({
 
             <h2
               id={titleId}
-              className={cn(
-                "text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight",
-                isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
-              )}
-              style={{ fontFamily: "var(--heading)" }}
+              className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight"
+              style={{
+                fontFamily: "var(--heading)",
+                color: isDark ? "#F2F2F2" : "#090E17",
+              }}
             >
               {title}
             </h2>
@@ -78,7 +78,7 @@ function TimelineSection({
               <p
                 className={cn(
                   "text-base leading-relaxed",
-                  isDark ? "text-[#92DCE2]" : "text-[#090E17]/70"
+                  isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                 )}
               >
                 {description}
@@ -132,7 +132,7 @@ function TimelineSection({
                   <p
                     className={cn(
                       "text-sm leading-relaxed",
-                      isDark ? "text-[#DEF7F9]/70" : "text-[#090E17]/65"
+                      isDark ? "text-[#DEF7F9]/70" : "text-[#1A6872]"
                     )}
                   >
                     {activeEvent.description}
@@ -159,7 +159,7 @@ function TimelineSection({
               <div
                 className={cn(
                   "relative h-px w-full rounded-full",
-                  isDark ? "bg-[#1A6872]" : "bg-[#92DCE2]/60"
+                  isDark ? "bg-[#1A6872]" : "bg-[#92DCE2]"
                 )}
               >
                 {/* Filled progress */}
@@ -227,7 +227,7 @@ function TimelineSection({
                           : "text-[#0B6377]"
                         : isDark
                         ? "text-[#1A6872] hover:text-[#92DCE2]"
-                        : "text-[#92DCE2] hover:text-[#0B6377]"
+                        : "text-[#1A6872] hover:text-[#0B6377]"
                     )}
                     aria-label={`Ir para ${event.date}`}
                     tabIndex={-1}
@@ -244,7 +244,7 @@ function TimelineSection({
               <div
                 className={cn(
                   "absolute left-[7px] top-2 bottom-2 w-px",
-                  isDark ? "bg-[#1A6872]" : "bg-[#92DCE2]/60"
+                  isDark ? "bg-[#1A6872]" : "bg-[#92DCE2]"
                 )}
                 aria-hidden="true"
               />
@@ -297,7 +297,7 @@ function TimelineSection({
                           "block text-xs font-semibold uppercase tracking-widest mb-1 font-mono",
                           isActive
                             ? isDark ? "text-[#35BDC8]" : "text-[#0B6377]"
-                            : isDark ? "text-[#92DCE2]/60" : "text-[#0B6377]/50"
+                            : isDark ? "text-[#92DCE2]/60" : "text-[#1A6872]"
                         )}
                       >
                         {event.date}
@@ -359,7 +359,7 @@ function TimelineSection({
                   <p
                     className={cn(
                       "text-sm leading-relaxed",
-                      isDark ? "text-[#DEF7F9]/70" : "text-[#090E17]/65"
+                      isDark ? "text-[#DEF7F9]/70" : "text-[#1A6872]"
                     )}
                   >
                     {activeEvent.description}

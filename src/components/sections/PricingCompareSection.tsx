@@ -116,11 +116,11 @@ function PricingCompareSection({
             {title && (
               <h2
                 id={titleId}
-                className={cn(
-                  "text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight max-w-3xl",
-                  isDark ? "text-white" : "text-[#090E17]"
-                )}
-                style={{ fontFamily: "var(--heading)" }}
+                className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight max-w-3xl"
+                style={{
+                  fontFamily: "var(--heading)",
+                  color: isDark ? "#ffffff" : "#090E17",
+                }}
               >
                 {title}
               </h2>
@@ -129,7 +129,7 @@ function PricingCompareSection({
               <p
                 className={cn(
                   "text-base md:text-lg max-w-2xl leading-relaxed",
-                  isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                  isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                 )}
               >
                 {subtitle}
@@ -179,7 +179,7 @@ function PricingCompareSection({
                             : "text-[#0B6377]"
                           : isDark
                           ? "text-[#92DCE2]"
-                          : "text-[#090E17]/50"
+                          : "text-[#1A6872]"
                       )}
                     >
                       {plan.name}
@@ -197,7 +197,7 @@ function PricingCompareSection({
                       <span
                         className={cn(
                           "text-xs mt-0.5",
-                          isDark ? "text-[#92DCE2]" : "text-[#090E17]/50"
+                          isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                         )}
                       >
                         {plan.period}
@@ -237,7 +237,7 @@ function PricingCompareSection({
                     <span
                       className={cn(
                         "text-xs font-bold uppercase tracking-widest font-mono",
-                        isDark ? "text-[#92DCE2]" : "text-[#090E17]/50"
+                        isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                       )}
                     >
                       {group.category}

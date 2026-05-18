@@ -31,35 +31,6 @@ interface TestimonialGridSectionProps {
   className?: string
 }
 
-/** Four small corner-bracket squares at the card corners */
-function CornerBrackets({ color }: { color: string }) {
-  const sq = "absolute w-1.5 h-1.5 rounded-[1px]"
-  return (
-    <>
-      <span
-        className={cn(sq, "top-2.5 left-2.5")}
-        style={{ background: color }}
-        aria-hidden="true"
-      />
-      <span
-        className={cn(sq, "top-2.5 right-2.5")}
-        style={{ background: color }}
-        aria-hidden="true"
-      />
-      <span
-        className={cn(sq, "bottom-2.5 left-2.5")}
-        style={{ background: color }}
-        aria-hidden="true"
-      />
-      <span
-        className={cn(sq, "bottom-2.5 right-2.5")}
-        style={{ background: color }}
-        aria-hidden="true"
-      />
-    </>
-  )
-}
-
 function TestimonialGridItem({
   item,
   index,
@@ -71,9 +42,6 @@ function TestimonialGridItem({
 }) {
   const accent = item.accentColor ?? ACCENT_PALETTE[index % ACCENT_PALETTE.length]
   const isFeatured = item.featured === true
-
-  // Corner dot color: on featured card use white/40, otherwise the accent
-  const dotColor = isFeatured ? "rgba(255,255,255,0.35)" : accent
 
   const cardBase = cn(
     "relative flex flex-col rounded-2xl border p-5 transition-all duration-200",
@@ -126,8 +94,6 @@ function TestimonialGridItem({
 
   return (
     <article className={cn(cardBase, cardTheme)} aria-label={`Depoimento de ${item.company}`}>
-      <CornerBrackets color={dotColor} />
-
       {/* Top row: logo + Read more */}
       <div className="flex items-start justify-between gap-2 mb-4">
         <div className="flex items-center gap-2.5">

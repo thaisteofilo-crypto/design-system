@@ -75,11 +75,11 @@ function FeatureSection({
           )}
           <h2
             id={titleId}
-            className={cn(
-              "text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight",
-              isDark ? "text-white" : "text-[#090E17]"
-            )}
-            style={{ fontFamily: "var(--heading)" }}
+            className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight"
+            style={{
+              fontFamily: "var(--heading)",
+              color: isDark ? "#ffffff" : "#090E17",
+            }}
           >
             {title}
           </h2>
@@ -87,7 +87,7 @@ function FeatureSection({
             <p
               className={cn(
                 "text-base md:text-lg max-w-2xl leading-relaxed",
-                isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
               )}
             >
               {subtitle}
@@ -105,10 +105,10 @@ function FeatureSection({
                 <div
                   key={index}
                   className={cn(
-                    "flex flex-col gap-4 rounded-2xl border p-6 transition-shadow",
+                    "flex flex-col gap-4 rounded-2xl border p-6 transition-colors",
                     isDark
                       ? "border-white/10 bg-white/5 hover:bg-white/[0.07]"
-                      : "border-[#090E17]/10 bg-white shadow-sm hover:shadow-md"
+                      : "border-[#92DCE2] bg-white hover:bg-[#DEF7F9]/40"
                   )}
                 >
                   {Icon && (
@@ -135,7 +135,7 @@ function FeatureSection({
                     <p
                       className={cn(
                         "text-sm leading-relaxed",
-                        isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                        isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                       )}
                     >
                       {feature.description}
@@ -172,7 +172,7 @@ function FeatureSection({
                     <p
                       className={cn(
                         "text-sm leading-relaxed",
-                        isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                        isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                       )}
                     >
                       {feature.description}
@@ -220,7 +220,7 @@ function FeatureSection({
                     <p
                       className={cn(
                         "text-sm leading-relaxed",
-                        isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                        isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                       )}
                     >
                       {feature.description}

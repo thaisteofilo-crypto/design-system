@@ -85,7 +85,7 @@ function HeroCometSection({
       <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center gap-6 text-center">
         {/* Eyebrow */}
         {eyebrow && (
-          <p className="text-sm font-medium tracking-wide text-[#090E17]/70">
+          <p className="text-sm font-medium tracking-wide text-[#1A6872]">
             {eyebrow}
           </p>
         )}
@@ -93,15 +93,15 @@ function HeroCometSection({
         {/* Heading */}
         <h1
           id={titleId}
-          className="text-5xl font-normal leading-tight tracking-tight text-[#090E17] md:text-6xl lg:text-7xl"
-          style={{ fontFamily: "var(--heading)" }}
+          className="text-5xl font-normal leading-tight tracking-tight md:text-6xl lg:text-7xl"
+          style={{ fontFamily: "var(--heading)", color: "#090E17" }}
         >
           {heading}
         </h1>
 
         {/* Subtitle */}
         {subtitle && (
-          <p className="max-w-xl text-base leading-relaxed text-[#090E17]/80 md:text-lg">
+          <p className="max-w-xl text-base leading-relaxed text-[#1A6872] md:text-lg">
             {subtitle}
           </p>
         )}

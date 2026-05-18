@@ -63,11 +63,11 @@ function HeroSection({
 
         <h1
           id={titleId}
-          className={cn(
-            "text-4xl md:text-6xl lg:text-7xl font-normal leading-tight tracking-tight",
-            isDark ? "text-white" : "text-[#090E17]"
-          )}
-          style={{ fontFamily: "var(--heading)" }}
+          className="text-4xl md:text-6xl lg:text-7xl font-normal leading-tight tracking-tight"
+          style={{
+            fontFamily: "var(--heading)",
+            color: isDark ? "#ffffff" : "#090E17",
+          }}
         >
           {title}
           {titleHighlight && (
@@ -85,10 +85,10 @@ function HeroSection({
 
         {subtitle && (
           <p
-            className={cn("text-xl md:text-2xl font-medium")}
+            className="text-xl md:text-2xl font-medium"
             style={{
               fontFamily: "var(--heading)",
-              color: isDark ? "#92DCE2" : "rgba(9,14,23,0.75)",
+              color: isDark ? "#92DCE2" : "#1A6872",
             }}
           >
             {subtitle}
@@ -99,7 +99,7 @@ function HeroSection({
           <p
             className={cn(
               "text-base md:text-lg max-w-2xl leading-relaxed",
-              isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+              isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
             )}
           >
             {description}
@@ -136,8 +136,8 @@ function HeroSection({
                 className={cn(
                   "px-7 h-11 text-sm font-semibold rounded-lg bg-transparent",
                   isDark
-                    ? "border-white/10 text-[#92DCE2] hover:bg-white/5"
-                    : "border-[#090E17]/10 text-[#0B6377] hover:bg-[#0B6377]/5"
+                    ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30"
+                    : "border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9]"
                 )}
                 render={secondaryCta.href ? <a href={secondaryCta.href} /> : undefined}
               >

@@ -45,7 +45,7 @@ function LogoCard({
       <span
         className="text-[10px] leading-none font-medium truncate max-w-[100px] px-2 text-center"
         style={{
-          color: isDark ? "rgba(255,255,255,0.55)" : "rgba(9,14,23,0.55)",
+          color: isDark ? "#92DCE2" : "#1A6872",
         }}
       >
         {item.name}
@@ -111,11 +111,11 @@ function LogoMarqueeSection({
           {title && (
             <h2
               id={titleId}
-              className={cn(
-                "text-2xl md:text-3xl font-normal tracking-tight text-center max-w-xl",
-                isDark ? "text-white" : "text-[#090E17]"
-              )}
-              style={{ fontFamily: "var(--heading)" }}
+              className="text-2xl md:text-3xl font-normal tracking-tight text-center max-w-xl"
+              style={{
+                fontFamily: "var(--heading)",
+                color: isDark ? "#ffffff" : "#090E17",
+              }}
             >
               {title}
             </h2>

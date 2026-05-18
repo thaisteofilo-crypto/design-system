@@ -10,7 +10,11 @@ const alertVariants = cva(
       variant: {
         default: "bg-card text-card-foreground",
         destructive:
-          "bg-[#C0392B]/10 border-[#C0392B]/25 text-[#7A1515] dark:bg-[#C0392B]/20 dark:border-[#C0392B]/30 dark:text-[#FFAAAA] *:data-[slot=alert-description]:text-[#7A1515]/80 dark:*:data-[slot=alert-description]:text-[#FFAAAA]/80 *:[svg]:text-[#C0392B] dark:*:[svg]:text-[#FF9999]",
+          "bg-[#FCEBE9] border-[#C72211]/35 text-[#5C0C0C] dark:bg-[#2D0808] dark:border-[#C72211]/45 dark:text-[#FCA5A5] *:data-[slot=alert-description]:text-[#5C0C0C] dark:*:data-[slot=alert-description]:text-[#FCA5A5] *:[svg]:text-[#C72211] dark:*:[svg]:text-[#FCA5A5]",
+        success:
+          "bg-[#F0F2E1] border-[#707C36]/35 text-[#2D330F] dark:bg-[#1A1E08] dark:border-[#707C36]/45 dark:text-[#C5CC8B] *:data-[slot=alert-description]:text-[#2D330F] dark:*:data-[slot=alert-description]:text-[#C5CC8B] *:[svg]:text-[#5A6328] dark:*:[svg]:text-[#C5CC8B]",
+        warning:
+          "bg-[#FAF1DF] border-[#9B6C22]/35 text-[#3F2A0A] dark:bg-[#2A1D08] dark:border-[#9B6C22]/45 dark:text-[#E8D4A8] *:data-[slot=alert-description]:text-[#3F2A0A] dark:*:data-[slot=alert-description]:text-[#E8D4A8] *:[svg]:text-[#6E4D17] dark:*:[svg]:text-[#E8D4A8]",
       },
     },
     defaultVariants: {

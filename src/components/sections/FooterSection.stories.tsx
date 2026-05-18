@@ -49,31 +49,10 @@ const sampleBottomLinks = [
   { label: 'Cookies', href: '#' },
 ]
 
-// Simple SVG logo mark reused across stories
-function LogoMark({ color }: { color: string }) {
-  return (
-    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-      <rect width="28" height="28" rx="8" fill={color} />
-      <path
-        d="M8 14a6 6 0 1 1 12 0 6 6 0 0 1-12 0Z"
-        fill="white"
-        fillOpacity={0.25}
-      />
-      <path
-        d="M14 9v10M9 14h10"
-        stroke="white"
-        strokeWidth="2"
-        strokeLinecap="round"
-      />
-    </svg>
-  )
-}
-
 // ─── Stories ──────────────────────────────────────────────────────────────────
 
 export const Light: Story = {
   args: {
-    logo: <LogoMark color="#0B6377" />,
     logoText: 'Overlens',
     tagline:
       'Design system com acessibilidade WCAG AAA, pronto para times que entregam com consistência.',
@@ -86,7 +65,6 @@ export const Light: Story = {
 
 export const Dark: Story = {
   args: {
-    logo: <LogoMark color="#35BDC8" />,
     logoText: 'Overlens',
     tagline:
       'Design system com acessibilidade WCAG AAA, pronto para times que entregam com consistência.',
@@ -98,7 +76,7 @@ export const Dark: Story = {
 }
 
 export const LightMinimal: Story = {
-  name: 'Light — sem logo',
+  name: 'Light — minimal',
   args: {
     logoText: 'Overlens',
     tagline: 'Componentes prontos para produção.',
@@ -109,7 +87,7 @@ export const LightMinimal: Story = {
 }
 
 export const DarkMinimal: Story = {
-  name: 'Dark — sem logo',
+  name: 'Dark — minimal',
   args: {
     logoText: 'Overlens',
     tagline: 'Componentes prontos para produção.',
@@ -122,7 +100,6 @@ export const DarkMinimal: Story = {
 export const LightNoTagline: Story = {
   name: 'Light — sem tagline',
   args: {
-    logo: <LogoMark color="#0B6377" />,
     logoText: 'Overlens',
     columns: sampleColumns,
     bottomLinks: sampleBottomLinks,
@@ -134,7 +111,6 @@ export const LightNoTagline: Story = {
 export const DarkNoTagline: Story = {
   name: 'Dark — sem tagline',
   args: {
-    logo: <LogoMark color="#35BDC8" />,
     logoText: 'Overlens',
     columns: sampleColumns,
     bottomLinks: sampleBottomLinks,
@@ -146,7 +122,6 @@ export const DarkNoTagline: Story = {
 export const LightTwoColumns: Story = {
   name: 'Light — duas colunas',
   args: {
-    logo: <LogoMark color="#0B6377" />,
     logoText: 'Overlens',
     tagline: 'Feito para times que se importam com qualidade.',
     columns: sampleColumns.slice(0, 2),
@@ -159,7 +134,6 @@ export const LightTwoColumns: Story = {
 export const DarkTwoColumns: Story = {
   name: 'Dark — duas colunas',
   args: {
-    logo: <LogoMark color="#35BDC8" />,
     logoText: 'Overlens',
     tagline: 'Feito para times que se importam com qualidade.',
     columns: sampleColumns.slice(0, 2),

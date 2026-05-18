@@ -20,7 +20,7 @@ const defaultLinks = [
 
 export const Light: Story = {
   args: {
-    logo: 'Overlens',
+    logo: 'Thaís',
     links: defaultLinks,
     cta: { label: 'Começar grátis', href: '#' },
     variant: 'light',
@@ -29,7 +29,7 @@ export const Light: Story = {
 
 export const Dark: Story = {
   args: {
-    logo: 'Overlens',
+    logo: 'Thaís',
     links: defaultLinks,
     cta: { label: 'Começar grátis', href: '#' },
     variant: 'dark',
@@ -41,7 +41,7 @@ export const Dark: Story = {
 
 export const LogoOnly: Story = {
   args: {
-    logo: 'Overlens',
+    logo: 'Thaís',
     links: [],
     variant: 'light',
   },
@@ -49,7 +49,7 @@ export const LogoOnly: Story = {
 
 export const NoCta: Story = {
   args: {
-    logo: 'Overlens',
+    logo: 'Thaís',
     links: defaultLinks,
     variant: 'light',
   },

@@ -46,11 +46,11 @@ function HeroSearchSection({
 
           <h1
             id={titleId}
-            className={cn(
-              "text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-none",
-              isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
-            )}
-            style={{ fontFamily: "var(--heading)" }}
+            className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-none"
+            style={{
+              fontFamily: "var(--heading)",
+              color: isDark ? "#F2F2F2" : "#090E17",
+            }}
           >
             {title}
           </h1>
@@ -59,7 +59,7 @@ function HeroSearchSection({
             <p
               className={cn(
                 "text-base md:text-lg max-w-xl leading-relaxed mt-1",
-                isDark ? "text-[#92DCE2]" : "text-[#090E17]/70"
+                isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
               )}
             >
               {subtitle}
@@ -86,7 +86,7 @@ function HeroSearchSection({
           <span
             className={cn(
               "flex-1 text-left text-sm truncate",
-              isDark ? "text-[#92DCE2]/60" : "text-[#090E17]/40"
+              isDark ? "text-[#92DCE2]/60" : "text-[#090E17]/55"
             )}
           >
             {placeholder}

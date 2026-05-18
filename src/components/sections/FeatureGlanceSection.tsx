@@ -64,11 +64,11 @@ function FeatureGlanceSection({
           )}
           <h2
             id={titleId}
-            className={cn(
-              "text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight",
-              isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
-            )}
-            style={{ fontFamily: "var(--heading)" }}
+            className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight"
+            style={{
+              fontFamily: "var(--heading)",
+              color: isDark ? "#F2F2F2" : "#090E17",
+            }}
           >
             {title}
           </h2>
@@ -143,7 +143,7 @@ function FeatureGlanceSection({
                     <p
                       className={cn(
                         "text-xs leading-relaxed",
-                        isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                        isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                       )}
                     >
                       {item.description}

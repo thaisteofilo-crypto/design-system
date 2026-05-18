@@ -60,7 +60,7 @@ function FAQSection({
             <p
               className={cn(
                 "text-sm leading-relaxed pb-2",
-                isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
               )}
             >
               {faq.answer}
@@ -89,11 +89,11 @@ function FAQSection({
       {title && (
         <h2
           id={titleId}
-          className={cn(
-            "text-3xl md:text-4xl font-normal tracking-tight",
-            isDark ? "text-white" : "text-[#090E17]"
-          )}
-          style={{ fontFamily: "var(--heading)" }}
+          className="text-3xl md:text-4xl font-normal tracking-tight"
+          style={{
+            fontFamily: "var(--heading)",
+            color: isDark ? "#ffffff" : "#090E17",
+          }}
         >
           {title}
         </h2>
@@ -102,7 +102,7 @@ function FAQSection({
         <p
           className={cn(
             "text-base leading-relaxed max-w-sm",
-            isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+            isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
           )}
         >
           {subtitle}

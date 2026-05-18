@@ -111,7 +111,7 @@ export const Dark: Story = {
               ].map(({ label, status }) => (
                 <div key={label} className="flex justify-between text-sm">
                   <span className="opacity-60">{label}</span>
-                  <span className="text-emerald-400">{status}</span>
+                  <span className="text-[#35BDC8]">{status}</span>
                 </div>
               ))}
             </div>
@@ -248,9 +248,9 @@ export const Dashboard: Story = {
     >
       <div className="grid grid-cols-3 gap-4">
         {[
-          { icon: BarChart2, label: 'Revenue', value: '$24.5k', change: '+12%', color: 'text-emerald-400' },
-          { icon: Users, label: 'Users', value: '8,432', change: '+5%', color: 'text-blue-400' },
-          { icon: Star, label: 'Rating', value: '4.9', change: '+0.2', color: 'text-yellow-400' },
+          { icon: BarChart2, label: 'Revenue', value: '$24.5k', change: '+12%', color: 'text-[#35BDC8]' },
+          { icon: Users, label: 'Users', value: '8,432', change: '+5%', color: 'text-[#77C5D5]' },
+          { icon: Star, label: 'Rating', value: '4.9', change: '+0.2', color: 'text-[#DD560D]' },
         ].map(({ icon: Icon, label, value, change, color }) => (
           <GlassCard key={label} variant="dark" className="p-4">
             <div className="flex items-start justify-between mb-3">

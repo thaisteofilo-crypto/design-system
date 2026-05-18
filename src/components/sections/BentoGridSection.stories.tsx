@@ -68,12 +68,28 @@ const items6 = [
     stat: '<80ms',
   },
   {
+    title: 'Dados processados por dia',
+    description: 'Stream e batch unificados em um único pipeline.',
+    icon: Database,
+    span: '1' as const,
+    accentColor: '#DD560D',
+    stat: '4TB',
+  },
+  {
+    title: 'Net Promoter Score',
+    description: 'Medido com clientes ativos no último trimestre.',
+    icon: TrendingUp,
+    span: '1' as const,
+    accentColor: '#BF505C',
+    stat: '99',
+  },
+  {
     title: 'Plataforma completa',
     description:
       'API-first com SDKs para Node, Python, Go e Ruby. Integrações nativas com as principais ferramentas do mercado.',
     icon: Code2,
     span: 'full' as const,
-    accentColor: '#BF505C',
+    accentColor: '#0B6377',
   },
 ]
 
@@ -88,11 +104,19 @@ const itemsAlt = [
   },
   {
     title: 'Clientes enterprise',
-    description:
-      'Fortune 500 confiam na plataforma para processar dados críticos de negócio.',
+    description: 'Fortune 500 processando dados críticos de negócio.',
     icon: Layers,
     span: '1' as const,
     accentColor: '#8B3D17',
+    stat: '50+',
+  },
+  {
+    title: 'Dados processados por dia',
+    description: 'Pipeline de stream e batch unificados.',
+    icon: Database,
+    span: '1' as const,
+    accentColor: '#9B6C22',
+    stat: '4TB',
   },
   {
     title: 'Infraestrutura que escala automaticamente',
@@ -103,12 +127,19 @@ const itemsAlt = [
     accentColor: '#707C36',
   },
   {
-    title: 'Dados processados por dia',
-    description: 'Com pipeline de stream e batch unificados.',
-    icon: Database,
+    title: 'Métricas em tempo real',
+    description: 'Dashboards atualizados a cada segundo com alertas inteligentes.',
+    icon: BarChart2,
     span: '1' as const,
-    accentColor: '#9B6C22',
-    stat: '4TB',
+    accentColor: '#DD560D',
+  },
+  {
+    title: 'Tempo médio de resposta do suporte',
+    description: 'Time dedicado disponível 24/7 para clientes em qualquer plano.',
+    icon: Zap,
+    span: '1' as const,
+    accentColor: '#BF505C',
+    stat: '<2h',
   },
   {
     title: 'Compliance e auditoria',
@@ -119,12 +150,13 @@ const itemsAlt = [
     accentColor: '#C72211',
   },
   {
-    title: 'Métricas em tempo real',
+    title: 'Regiões com presença em produção',
     description:
-      'Dashboards atualizados a cada segundo. Alertas inteligentes via Slack, PagerDuty ou webhook.',
-    icon: BarChart2,
-    span: '1' as const,
-    accentColor: '#DD560D',
+      'Edge compute distribuído globalmente para latência consistente em qualquer mercado.',
+    icon: Globe,
+    span: 'full' as const,
+    accentColor: '#0B6377',
+    stat: '40+',
   },
 ]
 

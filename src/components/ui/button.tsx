@@ -10,13 +10,13 @@ const buttonVariants = cva(
       variant: {
         default: "bg-primary text-primary-foreground [a]:hover:bg-primary/80",
         outline:
-          "border-border bg-background hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50",
+          "border-[#92DCE2] bg-white text-[#090E17] hover:bg-[#DEF7F9] aria-expanded:bg-[#DEF7F9] aria-expanded:text-[#090E17] dark:border-[#1A6872] dark:bg-transparent dark:text-[#F2F2F2] dark:hover:bg-[#1A6872]/30 dark:aria-expanded:bg-[#1A6872]/30 dark:aria-expanded:text-[#F2F2F2]",
         secondary:
           "bg-secondary text-secondary-foreground hover:bg-secondary/80 aria-expanded:bg-secondary aria-expanded:text-secondary-foreground",
         ghost:
-          "hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:hover:bg-muted/50",
+          "text-[#090E17] hover:bg-[#DEF7F9] hover:text-[#090E17] aria-expanded:bg-[#DEF7F9] aria-expanded:text-[#090E17] dark:text-[#F2F2F2] dark:hover:bg-[#1A6872]/30 dark:hover:text-[#F2F2F2] dark:aria-expanded:bg-[#1A6872]/30 dark:aria-expanded:text-[#F2F2F2]",
         destructive:
-          "bg-[#C0392B]/10 text-[#7A1515] hover:bg-[#C0392B]/20 focus-visible:border-[#C0392B]/40 focus-visible:ring-[#C0392B]/20 dark:bg-[#C0392B]/20 dark:text-[#FFAAAA] dark:hover:bg-[#C0392B]/30 dark:focus-visible:ring-[#C0392B]/40",
+          "bg-[#C72211] text-white hover:bg-[#A01D0E] focus-visible:border-[#C72211]/60 focus-visible:ring-[#C72211]/30 dark:bg-[#C72211] dark:text-white dark:hover:bg-[#A01D0E] dark:focus-visible:ring-[#C72211]/40",
         link: "text-primary underline-offset-4 hover:underline",
       },
       size: {

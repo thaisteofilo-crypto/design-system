@@ -59,7 +59,7 @@ export const InfoAlert: Story = {
 
 export const Success: Story = {
   render: () => (
-    <Alert className="border-green-500 text-green-700 [&>svg]:text-green-500">
+    <Alert variant="success">
       <CheckCircle className="h-4 w-4" />
       <AlertTitle>Sucesso!</AlertTitle>
       <AlertDescription>
@@ -71,7 +71,7 @@ export const Success: Story = {
 
 export const Warning: Story = {
   render: () => (
-    <Alert className="border-yellow-500 text-yellow-700 [&>svg]:text-yellow-500">
+    <Alert variant="warning">
       <TriangleAlert className="h-4 w-4" />
       <AlertTitle>Atenção</AlertTitle>
       <AlertDescription>

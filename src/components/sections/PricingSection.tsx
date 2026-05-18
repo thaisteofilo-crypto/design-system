@@ -61,8 +61,8 @@ function PricingSection({
               className={cn(
                 "text-xs tracking-widest uppercase px-3 font-medium font-mono",
                 isDark
-                  ? "border-white/10 text-[#92DCE2] bg-white/5"
-                  : "border-[#090E17]/10 text-[#0B6377] bg-[#0B6377]/5"
+                  ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
+                  : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
               )}
             >
               {badge}
@@ -70,11 +70,11 @@ function PricingSection({
           )}
           <h2
             id={titleId}
-            className={cn(
-              "text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight",
-              isDark ? "text-white" : "text-[#090E17]"
-            )}
-            style={{ fontFamily: "var(--heading)" }}
+            className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight"
+            style={{
+              fontFamily: "var(--heading)",
+              color: isDark ? "#ffffff" : "#090E17",
+            }}
           >
             {title}
           </h2>
@@ -179,7 +179,6 @@ function PricingSection({
                     ? "bg-white/5 border-white/10 hover:bg-white/[0.07]"
                     : "bg-white border-[#090E17]/10 shadow-sm hover:shadow-md"
                 )}
-                style={{ borderLeftWidth: "3px", borderLeftColor: accent }}
               >
                 <div className="p-6 flex flex-col gap-1">
                   <p

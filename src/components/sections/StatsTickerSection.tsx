@@ -153,7 +153,7 @@ function TickerItem({ stat, color, isDark }: TickerItemProps) {
   return (
     <span className="inline-flex items-center gap-5 px-6 md:px-8">
       {/* Stat block */}
-      <span className="inline-flex flex-col items-start gap-0.5">
+      <span className="inline-flex flex-col items-center gap-1 text-center">
         <span
           className="text-4xl md:text-5xl font-normal leading-none"
           style={{ fontFamily: "var(--heading)", color }}
@@ -163,7 +163,7 @@ function TickerItem({ stat, color, isDark }: TickerItemProps) {
         <span
           className={cn(
             "text-[10px] md:text-xs font-mono font-semibold uppercase tracking-widest leading-none",
-            isDark ? "text-[#92DCE2]" : "text-[#090E17]/50"
+            isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
           )}
         >
           {stat.label}
@@ -174,7 +174,7 @@ function TickerItem({ stat, color, isDark }: TickerItemProps) {
       <span
         className={cn(
           "inline-block w-px h-10 shrink-0",
-          isDark ? "bg-white/15" : "bg-[#090E17]/15"
+          isDark ? "bg-white/15" : "bg-[#92DCE2]"
         )}
         aria-hidden="true"
       />

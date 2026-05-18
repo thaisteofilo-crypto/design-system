@@ -58,11 +58,11 @@ function BentoGridSection({
           )}
           <h2
             id={titleId}
-            className={cn(
-              "text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight",
-              isDark ? "text-white" : "text-[#090E17]"
-            )}
-            style={{ fontFamily: "var(--heading)" }}
+            className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight"
+            style={{
+              fontFamily: "var(--heading)",
+              color: isDark ? "#ffffff" : "#090E17",
+            }}
           >
             {title}
           </h2>
@@ -70,7 +70,7 @@ function BentoGridSection({
             <p
               className={cn(
                 "text-base md:text-lg max-w-2xl leading-relaxed",
-                isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
               )}
             >
               {subtitle}
@@ -82,7 +82,8 @@ function BentoGridSection({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
           {items.map((item, index) => {
             const Icon = item.icon
-            const accent = item.accentColor ?? "#0B6377"
+            // Dark mode: unify stats + icons in Alva for AA contrast on Una bg
+            const accent = isDark ? "#77C5D5" : (item.accentColor ?? "#0B6377")
             const isWide = item.span === "2"
             const isFull = item.span === "full"
             const hasStat = Boolean(item.stat)
@@ -98,10 +99,8 @@ function BentoGridSection({
                   hasStat && !isWide && !isFull ? "p-6" : isWide || isFull ? "p-8" : "p-6",
                   isDark
                     ? "bg-white/5 border-white/10 hover:bg-white/[0.08]"
-                    : "bg-[#F8F8F8] border-[#090E17]/8 shadow-sm hover:shadow-md"
+                    : "bg-white border-[#92DCE2] shadow-sm hover:shadow-md"
                 )}
-                // left accent border via inline style
-                style={{ borderLeftColor: accent, borderLeftWidth: "4px" }}
               >
                 {/* Stat — displayed prominently at top when present */}
                 {item.stat && (
@@ -147,7 +146,7 @@ function BentoGridSection({
                     <p
                       className={cn(
                         "text-sm leading-relaxed",
-                        isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                        isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                       )}
                     >
                       {item.description}

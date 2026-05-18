@@ -4,12 +4,12 @@ import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "@/lib/utils"
 
 const toggleVariants = cva(
-  "group/toggle inline-flex items-center justify-center gap-1 rounded-lg text-sm font-medium whitespace-nowrap transition-all outline-none hover:bg-muted hover:text-foreground focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 aria-pressed:bg-primary aria-pressed:text-primary-foreground aria-pressed:ring-2 aria-pressed:ring-primary/40 data-[state=on]:bg-primary data-[state=on]:text-primary-foreground dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+  "group/toggle inline-flex items-center justify-center gap-1 rounded-lg text-sm font-medium whitespace-nowrap text-[#090E17] dark:text-[#F2F2F2] transition-all outline-none hover:bg-[#DEF7F9] dark:hover:bg-[#1A6872]/30 focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-[#C72211] aria-invalid:ring-[#C72211]/25 aria-pressed:bg-[#0B6377] aria-pressed:text-white aria-pressed:ring-2 aria-pressed:ring-[#0B6377]/40 dark:aria-pressed:bg-[#35BDC8] dark:aria-pressed:text-[#090E17] dark:aria-pressed:ring-[#35BDC8]/40 data-[state=on]:bg-[#0B6377] data-[state=on]:text-white dark:data-[state=on]:bg-[#35BDC8] dark:data-[state=on]:text-[#090E17] [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
   {
     variants: {
       variant: {
         default: "bg-transparent",
-        outline: "border border-input bg-transparent hover:bg-muted",
+        outline: "border border-[#92DCE2] dark:border-[#1A6872] bg-transparent",
       },
       size: {
         default:

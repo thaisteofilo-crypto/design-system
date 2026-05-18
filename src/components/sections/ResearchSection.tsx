@@ -44,7 +44,7 @@ function TimelineTick({ active }: { active?: boolean }) {
     <div
       className={cn(
         "shrink-0 rounded-full",
-        active ? "w-[2px] h-5 bg-[#090E17]" : "w-[1px] h-3 bg-[#090E17]/25",
+        active ? "w-[2px] h-5 bg-[#090E17]" : "w-[1px] h-3 bg-[#1A6872]/50",
       )}
       aria-hidden="true"
     />
@@ -70,7 +70,7 @@ function TimelineCard({
   const ACTIVE_TICK = Math.round(TOTAL_TICKS * 0.72)
 
   return (
-    <div className="rounded-2xl bg-[#E7E7E7] p-8 w-full" role="region" aria-label="Research timeline">
+    <div className="rounded-2xl bg-[#E7E7E7] pt-36 pb-8 px-8 w-full" role="region" aria-label="Research timeline">
       <div className="relative flex items-center gap-3 select-none">
         {/* Left nav */}
         <button
@@ -78,7 +78,7 @@ function TimelineCard({
           disabled={activeIndex === 0}
           aria-label="Previous timeline event"
           className={cn(
-            "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#090E17]/15 bg-[#F2F2F2] transition-opacity",
+            "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#92DCE2] bg-[#F2F2F2] transition-opacity",
             activeIndex === 0 ? "opacity-30 cursor-not-allowed" : "hover:bg-[#E0E0E0] cursor-pointer",
           )}
         >
@@ -94,21 +94,21 @@ function TimelineCard({
             aria-live="polite"
           >
             {/* Tooltip card */}
-            <div className="rounded-xl bg-[#F2F2F2] border border-[#090E17]/10 shadow-sm px-4 py-2.5 text-center min-w-[180px] max-w-[240px]">
+            <div className="rounded-xl bg-[#F2F2F2] border border-[#92DCE2] shadow-sm px-4 py-2.5 text-center min-w-[180px] max-w-[240px]">
               <p className="text-sm font-semibold text-[#090E17] leading-snug">{active.title}</p>
               {active.description && (
-                <p className="mt-1 text-xs text-[#090E17]/60 leading-snug">{active.description}</p>
+                <p className="mt-1 text-xs text-[#1A6872] leading-snug">{active.description}</p>
               )}
-              <p className="mt-1.5 text-xs text-[#090E17]/45 font-medium">{active.date}</p>
+              <p className="mt-1.5 text-xs text-[#1A6872] font-medium">{active.date}</p>
             </div>
             {/* Connector line from card to timeline */}
-            <div className="w-px h-8 bg-[#090E17]/30" aria-hidden="true" />
+            <div className="w-px h-8 bg-[#1A6872]/60" aria-hidden="true" />
           </div>
 
           {/* Horizontal rule + ticks */}
           <div className="relative flex items-center h-12">
             {/* Base line */}
-            <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-px bg-[#090E17]/20" aria-hidden="true" />
+            <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-px bg-[#1A6872]/40" aria-hidden="true" />
 
             {/* Ticks */}
             <div className="relative z-10 flex items-center justify-between w-full" aria-hidden="true">
@@ -119,7 +119,7 @@ function TimelineCard({
 
             {/* Active vertical marker line (tall, goes below the rule) */}
             <div
-              className="absolute top-1/2 -translate-y-[30%] w-px h-8 bg-[#090E17]/60 z-20 pointer-events-none"
+              className="absolute top-1/2 -translate-y-[30%] w-px h-8 bg-[#090E17] z-20 pointer-events-none"
               style={{ left: `${(ACTIVE_TICK / TOTAL_TICKS) * 100}%` }}
               aria-hidden="true"
             />
@@ -132,7 +132,7 @@ function TimelineCard({
           disabled={activeIndex === events.length - 1}
           aria-label="Next timeline event"
           className={cn(
-            "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#090E17]/15 bg-[#F2F2F2] transition-opacity",
+            "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#92DCE2] bg-[#F2F2F2] transition-opacity",
             activeIndex === events.length - 1 ? "opacity-30 cursor-not-allowed" : "hover:bg-[#E0E0E0] cursor-pointer",
           )}
         >
@@ -210,10 +210,8 @@ function ResearchSection({
   const sectionId = React.useId()
 
   const sectionBg = isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]"
-  const headingColor = isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
-  const bodyColor = isDark ? "text-[#DEF7F9]/75" : "text-[#090E17]/75"
+  const bodyColor = isDark ? "text-[#DEF7F9]" : "text-[#1A6872]"
   const bottomHeadingColor = isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
-  const linkColor = isDark ? "text-[#35BDC8] hover:text-[#2CA0AB]" : "text-[#0B6377] hover:text-[#0B6377]"
 
   return (
     <section
@@ -226,8 +224,11 @@ function ResearchSection({
         <div className="grid grid-cols-1 md:grid-cols-[40%_55%] gap-8 md:gap-16 items-start">
           <h2
             id={sectionId}
-            className={cn("text-[2rem] leading-tight font-normal", headingColor)}
-            style={{ fontFamily: "var(--heading)" }}
+            className="text-[2rem] leading-tight font-normal"
+            style={{
+              fontFamily: "var(--heading)",
+              color: isDark ? "#F2F2F2" : "#090E17",
+            }}
           >
             {heading}
           </h2>
@@ -263,7 +264,7 @@ function ResearchSection({
                     "inline-flex items-center gap-1 text-sm font-medium rounded-full border px-4 py-2 transition-colors w-fit",
                     isDark
                       ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30"
-                      : "border-[#090E17]/20 text-[#090E17] hover:bg-[#090E17]/5",
+                      : "border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9]",
                   )}
                 >
                   {bottomLink.label}

@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { Alert, AlertAction, AlertDescription, AlertTitle } from '@/components/ui/alert'
-import { Button } from '@/components/ui/button'
+import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import {
   InfoIcon,
   TriangleAlertIcon,
@@ -83,11 +82,6 @@ export const WithAction: Story = {
       <AlertDescription>
         Version 3.0 is out with new components and improved performance.
       </AlertDescription>
-      <AlertAction>
-        <Button size="sm" variant="outline">
-          Update now
-        </Button>
-      </AlertAction>
     </Alert>
   ),
 }

@@ -18,30 +18,6 @@ interface CaseStudiesSectionProps {
   className?: string
 }
 
-/** Small 3×3px corner dot marker — appears at all four corners of each card */
-function CornerDots({ dark }: { dark: boolean }) {
-  const color = dark ? "#35BDC8" : "#35BDC8"
-  const dotStyle: React.CSSProperties = {
-    width: 3,
-    height: 3,
-    borderRadius: 1,
-    background: color,
-    flexShrink: 0,
-  }
-  return (
-    <>
-      {/* top-left */}
-      <span style={{ ...dotStyle, position: "absolute", top: 10, left: 10 }} aria-hidden="true" />
-      {/* top-right */}
-      <span style={{ ...dotStyle, position: "absolute", top: 10, right: 10 }} aria-hidden="true" />
-      {/* bottom-left */}
-      <span style={{ ...dotStyle, position: "absolute", bottom: 10, left: 10 }} aria-hidden="true" />
-      {/* bottom-right */}
-      <span style={{ ...dotStyle, position: "absolute", bottom: 10, right: 10 }} aria-hidden="true" />
-    </>
-  )
-}
-
 function CompanyLogo({ company, logoSrc, dark }: { company: string; logoSrc?: string; dark: boolean }) {
   if (logoSrc) {
     return (
@@ -80,8 +56,6 @@ function CaseStudyCard({ item, dark }: { item: CaseStudy; dark: boolean }) {
         "transition-shadow duration-200 hover:shadow-lg"
       )}
     >
-      <CornerDots dark={dark} />
-
       {/* Top row: logo + read more */}
       <div className="flex items-start justify-between gap-3 mb-5">
         <CompanyLogo company={item.company} logoSrc={item.logoSrc} dark={dark} />
