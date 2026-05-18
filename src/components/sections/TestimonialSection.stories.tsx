@@ -62,40 +62,58 @@ const testimonials = [
   },
 ]
 
-export const Cards: Story = {
+export const CardsLight: Story = {
   args: {
     badge: 'Depoimentos',
     title: 'Times que confiam no sistema',
     testimonials,
-    variant: 'cards',
-    dark: false,
+    layout: 'cards',
+    variant: 'light',
   },
 }
 
-export const Minimal: Story = {
+export const CardsDark: Story = {
+  args: {
+    badge: 'Depoimentos',
+    title: 'Times que confiam no sistema',
+    testimonials,
+    layout: 'cards',
+    variant: 'dark',
+  },
+}
+
+export const MinimalLight: Story = {
   args: {
     title: 'O que nossos clientes dizem',
     testimonials: testimonials.slice(0, 3),
-    variant: 'minimal',
-    dark: false,
+    layout: 'minimal',
+    variant: 'light',
   },
 }
 
-export const Large: Story = {
+export const MinimalDark: Story = {
+  args: {
+    title: 'O que nossos clientes dizem',
+    testimonials: testimonials.slice(0, 3),
+    layout: 'minimal',
+    variant: 'dark',
+  },
+}
+
+export const LargeLight: Story = {
   args: {
     badge: 'Em destaque',
     testimonials: [testimonials[0]],
-    variant: 'large',
-    dark: false,
+    layout: 'large',
+    variant: 'light',
   },
 }
 
-export const Dark: Story = {
+export const LargeDark: Story = {
   args: {
-    badge: 'Depoimentos',
-    title: 'Times que confiam no sistema',
-    testimonials,
-    variant: 'cards',
-    dark: true,
+    badge: 'Em destaque',
+    testimonials: [testimonials[0]],
+    layout: 'large',
+    variant: 'dark',
   },
 }

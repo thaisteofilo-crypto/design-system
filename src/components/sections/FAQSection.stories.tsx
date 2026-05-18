@@ -40,7 +40,7 @@ const faqs = [
   {
     question: 'Há suporte para modo escuro?',
     answer:
-      'Sim. Os componentes respondem ao prefers-color-scheme do sistema e também suportam classe dark manual via Tailwind. As variáveis CSS são definidas separadamente para cada modo.',
+      'Sim. Os componentes respondem ao prefers-color-scheme do sistema e também suportam a prop variant="dark" nas seções. As variáveis CSS são definidas separadamente para cada modo.',
   },
   {
     question: 'Posso usar apenas alguns componentes sem importar o sistema todo?',
@@ -54,7 +54,7 @@ const faqs = [
   },
 ]
 
-export const SingleColumn: Story = {
+export const SingleColumnLight: Story = {
   args: {
     badge: 'FAQ',
     title: 'Perguntas frequentes',
@@ -65,7 +65,18 @@ export const SingleColumn: Story = {
   },
 }
 
-export const TwoColumn: Story = {
+export const SingleColumnDark: Story = {
+  args: {
+    badge: 'FAQ',
+    title: 'Perguntas frequentes',
+    subtitle: 'Não encontrou o que procura? Fale com nosso time.',
+    faqs,
+    variant: 'dark',
+    layout: 'single',
+  },
+}
+
+export const TwoColumnLight: Story = {
   args: {
     badge: 'FAQ',
     title: 'Tudo que você precisa saber',
@@ -77,12 +88,22 @@ export const TwoColumn: Story = {
   },
 }
 
-export const Dark: Story = {
+export const TwoColumnDark: Story = {
   args: {
     badge: 'FAQ',
-    title: 'Perguntas frequentes',
+    title: 'Tudo que você precisa saber',
+    subtitle:
+      'Respondemos as dúvidas mais comuns sobre instalação, customização e suporte.',
     faqs,
     variant: 'dark',
     layout: 'two-column',
+  },
+}
+
+export const NoHeaderLight: Story = {
+  args: {
+    faqs: faqs.slice(0, 4),
+    variant: 'light',
+    layout: 'single',
   },
 }

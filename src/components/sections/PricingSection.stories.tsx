@@ -93,7 +93,7 @@ const twoPlans = [
   },
 ]
 
-export const ThreePlans: Story = {
+export const ThreePlansLight: Story = {
   args: {
     badge: 'Preços',
     title: 'Comece grátis, escale quando precisar',
@@ -103,7 +103,17 @@ export const ThreePlans: Story = {
   },
 }
 
-export const TwoPlans: Story = {
+export const ThreePlansDark: Story = {
+  args: {
+    badge: 'Preços',
+    title: 'Investimento que se paga',
+    subtitle: 'Reduza seu custo de infraestrutura em até 40% no primeiro mês.',
+    plans: threePlans,
+    variant: 'dark',
+  },
+}
+
+export const TwoPlansLight: Story = {
   args: {
     badge: 'Planos',
     title: 'Escolha o plano ideal',
@@ -112,12 +122,11 @@ export const TwoPlans: Story = {
   },
 }
 
-export const Dark: Story = {
+export const TwoPlansDark: Story = {
   args: {
-    badge: 'Preços',
-    title: 'Investimento que se paga',
-    subtitle: 'Reduza seu custo de infraestrutura em até 40% no primeiro mês.',
-    plans: threePlans,
+    badge: 'Planos',
+    title: 'Escolha o plano ideal',
+    plans: twoPlans,
     variant: 'dark',
   },
 }
