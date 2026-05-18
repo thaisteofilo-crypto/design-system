@@ -20,7 +20,7 @@ type Story = StoryObj<typeof meta>
 
 export const Default: Story = {
   render: () => (
-    <Accordion type="single" collapsible className="w-96">
+    <Accordion className="w-96">
       <AccordionItem value="item-1">
         <AccordionTrigger>What is a design system?</AccordionTrigger>
         <AccordionContent>
@@ -49,16 +49,16 @@ export const Default: Story = {
 
 export const MultipleOpen: Story = {
   render: () => (
-    <Accordion type="multiple" className="w-96">
+    <Accordion multiple className="w-96">
       <AccordionItem value="shipping">
-        <AccordionTrigger>Shipping & delivery</AccordionTrigger>
+        <AccordionTrigger>Shipping &amp; delivery</AccordionTrigger>
         <AccordionContent>
           We offer free standard shipping on orders over $50. Express delivery
           is available for an additional fee at checkout.
         </AccordionContent>
       </AccordionItem>
       <AccordionItem value="returns">
-        <AccordionTrigger>Returns & refunds</AccordionTrigger>
+        <AccordionTrigger>Returns &amp; refunds</AccordionTrigger>
         <AccordionContent>
           Items can be returned within 30 days of purchase in their original
           condition. Refunds are processed within 5–7 business days.
@@ -77,7 +77,7 @@ export const MultipleOpen: Story = {
 
 export const DefaultOpen: Story = {
   render: () => (
-    <Accordion type="single" defaultValue="setup" collapsible className="w-96">
+    <Accordion defaultValue={['setup']} className="w-96">
       <AccordionItem value="setup">
         <AccordionTrigger>Initial setup</AccordionTrigger>
         <AccordionContent>

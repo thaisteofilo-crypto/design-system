@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from '@storybook/react'
+import type { Meta, StoryObj } from '@storybook/react-vite'
 import {
   Accordion,
   AccordionContent,
@@ -53,7 +53,7 @@ export const MultipleOpen: Story = {
       <AccordionItem value="item-1">
         <AccordionTrigger>Seção 1 — Introdução</AccordionTrigger>
         <AccordionContent>
-          Conteúdo da primeira seção. Com openMultiple ativado, várias seções
+          Conteúdo da primeira seção. Com multiple ativado, várias seções
           podem ficar abertas ao mesmo tempo, sem fechar as outras.
         </AccordionContent>
       </AccordionItem>
