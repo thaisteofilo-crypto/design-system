@@ -21,19 +21,19 @@ function FAQSection({ badge, title, subtitle, faqs, variant = "light", layout = 
   const accordionNode = (
     <Accordion className={cn("w-full", isDark && [
       "[&_[data-slot=accordion-item]]:border-[#1A6872]",
-      "[&_[data-slot=accordion-trigger]]:text-[#F7F2E6]",
+      "[&_[data-slot=accordion-trigger]]:text-[#F2F2F2]",
       "[&_[data-slot=accordion-content]]:text-[#DEF7F9]",
     ].join(" "))}>
       {faqs.map((faq, index) => (
         <AccordionItem key={index} value={`item-${index}`}>
           <AccordionTrigger className={cn(
             "text-sm font-semibold py-4 text-left hover:no-underline",
-            isDark ? "text-[#F7F2E6]" : "text-[#091717]"
+            isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
           )}>
             {faq.question}
           </AccordionTrigger>
           <AccordionContent>
-            <p className={cn("text-sm leading-relaxed pb-2", isDark ? "text-[#DEF7F9]" : "text-[#091717]")}>
+            <p className={cn("text-sm leading-relaxed pb-2", isDark ? "text-[#DEF7F9]" : "text-[#090E17]")}>
               {faq.answer}
             </p>
           </AccordionContent>
@@ -47,7 +47,7 @@ function FAQSection({ badge, title, subtitle, faqs, variant = "light", layout = 
       {badge && (
         <Badge variant="outline" className={cn(
           "w-fit text-xs tracking-widest uppercase px-3 font-medium",
-          isDark ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]" : "border-[#114F56] text-[#114F56] bg-white"
+          isDark ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]" : "border-[#0B6377] text-[#0B6377] bg-white"
         )}>
           {badge}
         </Badge>
@@ -55,14 +55,14 @@ function FAQSection({ badge, title, subtitle, faqs, variant = "light", layout = 
       {title && (
         <h2
           id={titleId}
-          className={cn("text-3xl md:text-4xl font-bold tracking-tight", isDark ? "text-[#F7F2E6]" : "text-[#114F56]")}
+          className={cn("text-3xl md:text-4xl font-bold tracking-tight", isDark ? "text-[#F2F2F2]" : "text-[#0B6377]")}
           style={{ fontFamily: "var(--heading)" }}
         >
           {title}
         </h2>
       )}
       {subtitle && (
-        <p className={cn("text-base leading-relaxed", isDark ? "text-[#92DCE2]" : "text-[#091717]/70")}>
+        <p className={cn("text-base leading-relaxed", isDark ? "text-[#92DCE2]" : "text-[#090E17]/70")}>
           {subtitle}
         </p>
       )}
@@ -71,7 +71,7 @@ function FAQSection({ badge, title, subtitle, faqs, variant = "light", layout = 
 
   return (
     <section
-      className={cn("w-full px-6 py-20 md:py-28", isDark ? "bg-[#091717]" : "bg-[#F7F2E6]", className)}
+      className={cn("w-full px-6 py-20 md:py-28", isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]", className)}
       aria-labelledby={title ? titleId : undefined}
     >
       <div className="mx-auto max-w-6xl">

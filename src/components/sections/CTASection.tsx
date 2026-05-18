@@ -21,11 +21,11 @@ function CTASection({ badge, title, titleHighlight, description, primaryCta, sec
 
   const sectionClasses = cn(
     "w-full px-6 py-20 md:py-28",
-    variant === "light" && "bg-[#F7F2E6]",
-    variant === "dark" && "bg-[#091717]",
+    variant === "light" && "bg-[#F2F2F2]",
+    variant === "dark" && "bg-[#090E17]",
     // Darkened teal bg for AAA contrast with #DEF7F9 text
-    variant === "teal" && "bg-[#0A5460]",
-    variant === "glass" && "bg-gradient-to-br from-[#091717] via-[#0B363C] to-[#114F56]/30",
+    variant === "teal" && "bg-[#0B6377]",
+    variant === "glass" && "bg-gradient-to-br from-[#090E17] via-[#0B363C] to-[#0B6377]/30",
     className
   )
 
@@ -37,7 +37,7 @@ function CTASection({ badge, title, titleHighlight, description, primaryCta, sec
             ? "border-[#DEF7F9]/40 text-[#DEF7F9] bg-white/10"
             : isDark
             ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-            : "border-[#114F56] text-[#114F56] bg-white"
+            : "border-[#0B6377] text-[#0B6377] bg-white"
         )}>
           {badge}
         </Badge>
@@ -46,14 +46,14 @@ function CTASection({ badge, title, titleHighlight, description, primaryCta, sec
       <h2
         id={titleId}
         className={cn("text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight",
-          isDark ? "text-[#F7F2E6]" : "text-[#114F56]"
+          isDark ? "text-[#F2F2F2]" : "text-[#0B6377]"
         )}
         style={{ fontFamily: "var(--heading)" }}
       >
         {title}
         {titleHighlight && (
           <> {" "}
-            <em className="not-italic italic font-normal" style={{ fontFamily: "var(--heading)", color: isDark ? "#92DCE2" : "#114F56" }}>
+            <em className="not-italic italic font-normal" style={{ fontFamily: "var(--heading)", color: isDark ? "#92DCE2" : "#0B6377" }}>
               {titleHighlight}
             </em>
           </>
@@ -62,7 +62,7 @@ function CTASection({ badge, title, titleHighlight, description, primaryCta, sec
 
       {description && (
         <p className={cn("text-base md:text-lg leading-relaxed max-w-xl",
-          variant === "teal" ? "text-[#DEF7F9]" : isDark ? "text-[#92DCE2]" : "text-[#091717]/70"
+          variant === "teal" ? "text-[#DEF7F9]" : isDark ? "text-[#92DCE2]" : "text-[#090E17]/70"
         )}>
           {description}
         </p>
@@ -72,10 +72,10 @@ function CTASection({ badge, title, titleHighlight, description, primaryCta, sec
         <Button size="lg"
           className={cn("px-7 h-11 text-sm font-semibold",
             variant === "teal"
-              ? "bg-[#F7F2E6] text-[#0A5460] hover:bg-[#DEF7F9]"
+              ? "bg-[#F2F2F2] text-[#0B6377] hover:bg-[#DEF7F9]"
               : isDark
-              ? "bg-[#35BDC8] text-[#091717] hover:bg-[#2CA0AB]"
-              : "bg-[#114F56] text-[#F7F2E6] hover:bg-[#1A6872]"
+              ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB]"
+              : "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872]"
           )}
           nativeButton={!primaryCta.href}
           render={primaryCta.href ? <a href={primaryCta.href} /> : undefined}
@@ -89,7 +89,7 @@ function CTASection({ badge, title, titleHighlight, description, primaryCta, sec
                 ? "border-[#DEF7F9]/50 text-[#DEF7F9] hover:bg-white/10"
                 : isDark
                 ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30"
-                : "border-[#114F56] text-[#0A5460] hover:bg-[#DEF7F9]"
+                : "border-[#0B6377] text-[#0B6377] hover:bg-[#DEF7F9]"
             )}
             nativeButton={!secondaryCta.href}
             render={secondaryCta.href ? <a href={secondaryCta.href} /> : undefined}
@@ -104,7 +104,7 @@ function CTASection({ badge, title, titleHighlight, description, primaryCta, sec
   return (
     <section className={sectionClasses} aria-labelledby={titleId}>
       {variant === "light" ? (
-        <div className="mx-auto max-w-5xl border border-[#92DCE2] rounded-2xl px-8 py-16 bg-[#F7F2E6]">
+        <div className="mx-auto max-w-5xl border border-[#92DCE2] rounded-2xl px-8 py-16 bg-[#F2F2F2]">
           {inner}
         </div>
       ) : variant === "glass" ? (

@@ -5,13 +5,13 @@ import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/ca
 
 // Rotates through primary + all secondary brand colors for visual variety
 const ICON_PALETTE = [
-  { bg: "#114F56", text: "#F7F2E6" }, // teal primary
-  { bg: "#8B3D17", text: "#F7F2E6" }, // rust
-  { bg: "#9B6C22", text: "#F7F2E6" }, // amber
-  { bg: "#707C36", text: "#F7F2E6" }, // olive
-  { bg: "#C0392B", text: "#F7F2E6" }, // crimson
-  { bg: "#BF505C", text: "#F7F2E6" }, // rose
-  { bg: "#DD560D", text: "#F7F2E6" }, // orange
+  { bg: "#0B6377", text: "#F2F2F2" }, // teal primary
+  { bg: "#8B3D17", text: "#F2F2F2" }, // rust
+  { bg: "#9B6C22", text: "#F2F2F2" }, // amber
+  { bg: "#707C36", text: "#F2F2F2" }, // olive
+  { bg: "#C72211", text: "#F2F2F2" }, // crimson
+  { bg: "#BF505C", text: "#F2F2F2" }, // rose
+  { bg: "#DD560D", text: "#F2F2F2" }, // orange
 ]
 
 interface Feature {
@@ -43,19 +43,19 @@ function FeatureSection({
   const titleId = React.useId()
 
   return (
-    <section className={cn("w-full bg-[#F7F2E6] px-6 py-20 md:py-28", className)} aria-labelledby={titleId}>
+    <section className={cn("w-full bg-[#F2F2F2] px-6 py-20 md:py-28", className)} aria-labelledby={titleId}>
       <div className="mx-auto max-w-6xl">
         <div className="mb-12 flex flex-col items-center text-center gap-4">
           {badge && (
-            <Badge variant="outline" className="border-[#114F56] text-[#114F56] bg-white text-xs tracking-widest uppercase px-3 font-medium">
+            <Badge variant="outline" className="border-[#0B6377] text-[#0B6377] bg-white text-xs tracking-widest uppercase px-3 font-medium">
               {badge}
             </Badge>
           )}
-          <h2 id={titleId} className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#114F56] tracking-tight" style={{ fontFamily: "var(--heading)" }}>
+          <h2 id={titleId} className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B6377] tracking-tight" style={{ fontFamily: "var(--heading)" }}>
             {title}
           </h2>
           {subtitle && (
-            <p className="text-base md:text-lg text-[#091717]/75 max-w-2xl leading-relaxed">{subtitle}</p>
+            <p className="text-base md:text-lg text-[#090E17]/75 max-w-2xl leading-relaxed">{subtitle}</p>
           )}
         </div>
 
@@ -73,8 +73,8 @@ function FeatureSection({
                         <Icon className="h-5 w-5" style={{ color: palette.text }} aria-hidden="true" />
                       </div>
                     )}
-                    <CardTitle className="text-base font-semibold text-[#091717]">{feature.title}</CardTitle>
-                    <CardDescription className="text-sm text-[#091717]/75 leading-relaxed">{feature.description}</CardDescription>
+                    <CardTitle className="text-base font-semibold text-[#090E17]">{feature.title}</CardTitle>
+                    <CardDescription className="text-sm text-[#090E17]/75 leading-relaxed">{feature.description}</CardDescription>
                   </CardHeader>
                 </Card>
               )
@@ -89,8 +89,8 @@ function FeatureSection({
                     </div>
                   )}
                   <div className="flex flex-col gap-1">
-                    <p className="text-sm font-semibold text-[#091717]">{feature.title}</p>
-                    <p className="text-sm text-[#091717]/75 leading-relaxed">{feature.description}</p>
+                    <p className="text-sm font-semibold text-[#090E17]">{feature.title}</p>
+                    <p className="text-sm text-[#090E17]/75 leading-relaxed">{feature.description}</p>
                   </div>
                 </div>
               )
@@ -112,8 +112,8 @@ function FeatureSection({
                         <Icon className="h-4 w-4" style={{ color: palette.text }} aria-hidden="true" />
                       </div>
                     )}
-                    <p className="text-base font-semibold text-[#091717]">{feature.title}</p>
-                    <p className="text-sm text-[#091717]/75 leading-relaxed">{feature.description}</p>
+                    <p className="text-base font-semibold text-[#090E17]">{feature.title}</p>
+                    <p className="text-sm text-[#090E17]/75 leading-relaxed">{feature.description}</p>
                   </div>
                 </div>
               )

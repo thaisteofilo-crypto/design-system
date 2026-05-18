@@ -34,9 +34,9 @@ function HeroSection({
 
   const sectionClasses = cn(
     "w-full px-6 py-24 md:py-32",
-    variant === "light" && "bg-[#F7F2E6]",
-    variant === "dark" && "bg-[#091717]",
-    variant === "glass" && "bg-gradient-to-br from-[#091717] via-[#0B363C] to-[#114F56]/30",
+    variant === "light" && "bg-[#F2F2F2]",
+    variant === "dark" && "bg-[#090E17]",
+    variant === "glass" && "bg-gradient-to-br from-[#090E17] via-[#0B363C] to-[#0B6377]/30",
     className
   )
 
@@ -55,7 +55,7 @@ function HeroSection({
             "text-xs tracking-widest uppercase px-3 py-1 font-medium",
             isDark
               ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-              : "border-[#114F56] text-[#114F56] bg-white"
+              : "border-[#0B6377] text-[#0B6377] bg-white"
           )}
         >
           {badge}
@@ -66,7 +66,7 @@ function HeroSection({
         id={titleId}
         className={cn(
           "text-4xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight",
-          isDark ? "text-[#F7F2E6]" : "text-[#114F56]"
+          isDark ? "text-[#F2F2F2]" : "text-[#0B6377]"
         )}
         style={{ fontFamily: "var(--heading)" }}
       >
@@ -76,7 +76,7 @@ function HeroSection({
             {" "}
             <em
               className="font-normal not-italic italic"
-              style={{ fontFamily: "var(--heading)", color: isDark ? "#92DCE2" : "#114F56" }}
+              style={{ fontFamily: "var(--heading)", color: isDark ? "#92DCE2" : "#0B6377" }}
             >
               {titleHighlight}
             </em>
@@ -89,7 +89,7 @@ function HeroSection({
           className={cn("text-xl md:text-2xl font-medium")}
           style={{
             fontFamily: "var(--heading)",
-            color: isDark ? "#DEF7F9" : "#114F56",
+            color: isDark ? "#DEF7F9" : "#0B6377",
           }}
         >
           {subtitle}
@@ -100,7 +100,7 @@ function HeroSection({
         <p
           className={cn(
             "text-base md:text-lg max-w-2xl leading-relaxed",
-            isDark ? "text-[#92DCE2]" : "text-[#091717]"
+            isDark ? "text-[#92DCE2]" : "text-[#090E17]"
           )}
         >
           {description}
@@ -116,8 +116,8 @@ function HeroSection({
               className={cn(
                 "px-7 h-11 text-sm font-semibold",
                 isDark
-                  ? "bg-[#35BDC8] text-[#091717] hover:bg-[#2CA0AB]"
-                  : "bg-[#114F56] text-[#F7F2E6] hover:bg-[#1A6872]"
+                  ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB]"
+                  : "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872]"
               )}
               render={primaryCta.href ? <a href={primaryCta.href} /> : undefined}
             >
@@ -133,7 +133,7 @@ function HeroSection({
                 "px-7 h-11 text-sm font-semibold",
                 isDark
                   ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30 bg-transparent"
-                  : "border-[#114F56] text-[#114F56] hover:bg-[#DEF7F9] bg-white"
+                  : "border-[#0B6377] text-[#0B6377] hover:bg-[#DEF7F9] bg-white"
               )}
               render={secondaryCta.href ? <a href={secondaryCta.href} /> : undefined}
             >

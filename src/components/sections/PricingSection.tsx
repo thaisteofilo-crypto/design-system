@@ -24,7 +24,7 @@ interface PricingSectionProps {
 }
 
 // Secondary brand colors for plan accents
-const PLAN_ACCENTS = ["#114F56", "#8B3D17", "#9B6C22", "#707C36", "#BF505C"]
+const PLAN_ACCENTS = ["#0B6377", "#8B3D17", "#9B6C22", "#707C36", "#BF505C"]
 
 // Perceived luminance — light accents get dark text for AAA contrast
 function pickReadableText(hex: string): string {
@@ -32,7 +32,7 @@ function pickReadableText(hex: string): string {
   const r = parseInt(h.slice(0, 2), 16)
   const g = parseInt(h.slice(2, 4), 16)
   const b = parseInt(h.slice(4, 6), 16)
-  return (r * 0.299 + g * 0.587 + b * 0.114) > 140 ? "#091717" : "#F7F2E6"
+  return (r * 0.299 + g * 0.587 + b * 0.114) > 140 ? "#090E17" : "#F2F2F2"
 }
 
 function PricingSection({ badge, title, subtitle, plans, variant = "light", className }: PricingSectionProps) {
@@ -40,25 +40,25 @@ function PricingSection({ badge, title, subtitle, plans, variant = "light", clas
   const titleId = React.useId()
 
   return (
-    <section className={cn("w-full px-6 py-20 md:py-28", isDark ? "bg-[#091717]" : "bg-[#F7F2E6]", className)} aria-labelledby={titleId}>
+    <section className={cn("w-full px-6 py-20 md:py-28", isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]", className)} aria-labelledby={titleId}>
       <div className="mx-auto max-w-6xl">
         <div className="mb-12 flex flex-col items-center text-center gap-4">
           {badge && (
             <Badge variant="outline" className={cn("text-xs tracking-widest uppercase px-3 font-medium",
-              isDark ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]" : "border-[#114F56] text-[#114F56] bg-white"
+              isDark ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]" : "border-[#0B6377] text-[#0B6377] bg-white"
             )}>
               {badge}
             </Badge>
           )}
           <h2
             id={titleId}
-            className={cn("text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight", isDark ? "text-[#F7F2E6]" : "text-[#114F56]")}
+            className={cn("text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight", isDark ? "text-[#F2F2F2]" : "text-[#0B6377]")}
             style={{ fontFamily: "var(--heading)" }}
           >
             {title}
           </h2>
           {subtitle && (
-            <p className={cn("text-base md:text-lg max-w-2xl leading-relaxed", isDark ? "text-[#92DCE2]" : "text-[#091717]/70")}>
+            <p className={cn("text-base md:text-lg max-w-2xl leading-relaxed", isDark ? "text-[#92DCE2]" : "text-[#090E17]/70")}>
               {subtitle}
             </p>
           )}
@@ -91,7 +91,7 @@ function PricingSection({ badge, title, subtitle, plans, variant = "light", clas
                 <div className="p-6 flex flex-col gap-1">
                   <p
                     className={cn("text-xs font-bold uppercase tracking-widest",
-                      isFeatured ? "" : isDark ? "text-[#F7F2E6]" : "text-[#091717]"
+                      isFeatured ? "" : isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                     )}
                     style={isFeatured ? { color: pickReadableText(accent), opacity: 0.85 } : undefined}
                   >
@@ -101,7 +101,7 @@ function PricingSection({ badge, title, subtitle, plans, variant = "light", clas
                   <div className="mt-4 flex items-end gap-1">
                     <span
                       className={cn("text-4xl md:text-5xl font-normal leading-none",
-                        isFeatured ? "" : isDark ? "text-[#DEF7F9]" : "text-[#091717]"
+                        isFeatured ? "" : isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
                       )}
                       style={isFeatured
                         ? { fontFamily: "var(--heading)", color: pickReadableText(accent) }
@@ -113,7 +113,7 @@ function PricingSection({ badge, title, subtitle, plans, variant = "light", clas
                     {plan.period && (
                       <span
                         className={cn("text-sm mb-1",
-                          isFeatured ? "" : isDark ? "text-[#92DCE2]" : "text-[#091717]/75"
+                          isFeatured ? "" : isDark ? "text-[#92DCE2]" : "text-[#090E17]/75"
                         )}
                         style={isFeatured ? { color: pickReadableText(accent), opacity: 0.85 } : undefined}
                         aria-hidden="true"
@@ -126,7 +126,7 @@ function PricingSection({ badge, title, subtitle, plans, variant = "light", clas
                   {plan.description && (
                     <p
                       className={cn("mt-2 text-sm leading-relaxed",
-                        isFeatured ? "" : isDark ? "text-[#92DCE2]" : "text-[#091717]/75"
+                        isFeatured ? "" : isDark ? "text-[#92DCE2]" : "text-[#090E17]/75"
                       )}
                       style={isFeatured ? { color: pickReadableText(accent), opacity: 0.85 } : undefined}
                     >
@@ -136,7 +136,7 @@ function PricingSection({ badge, title, subtitle, plans, variant = "light", clas
                 </div>
 
                 <div className={cn("mx-6 border-t",
-                  isFeatured ? "border-[#F7F2E6]/15" : isDark ? "border-[#1A6872]" : "border-[#92DCE2]/50"
+                  isFeatured ? "border-[#F2F2F2]/15" : isDark ? "border-[#1A6872]" : "border-[#92DCE2]/50"
                 )} />
 
                 <div className="p-6 flex flex-col gap-3 flex-1">
@@ -145,14 +145,14 @@ function PricingSection({ badge, title, subtitle, plans, variant = "light", clas
                       <li key={fi} className="flex items-start gap-2.5 text-sm">
                         <span
                           className={cn("mt-0.5 text-xs font-bold shrink-0",
-                            isFeatured ? "" : isDark ? "text-[#F7F2E6]" : "text-[#091717]"
+                            isFeatured ? "" : isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                           )}
                           style={isFeatured ? { color: pickReadableText(accent) } : undefined}
                           aria-hidden="true"
                         >✓</span>
                         <span
                           className={cn(
-                            isFeatured ? "" : isDark ? "text-[#DEF7F9]" : "text-[#091717]"
+                            isFeatured ? "" : isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
                           )}
                           style={isFeatured ? { color: pickReadableText(accent), opacity: 0.92 } : undefined}
                         >
@@ -167,7 +167,7 @@ function PricingSection({ badge, title, subtitle, plans, variant = "light", clas
                   <Button
                     className={cn("w-full h-10 text-sm font-semibold")}
                     style={isFeatured
-                      ? { background: "#F7F2E6", color: pickReadableText("#F7F2E6") }
+                      ? { background: "#F2F2F2", color: pickReadableText("#F2F2F2") }
                       : { background: accent, color: pickReadableText(accent) }
                     }
                   >

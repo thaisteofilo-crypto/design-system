@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils"
 import { Badge } from "@/components/ui/badge"
 
 // Darkened amber/orange for AAA on cream; clarified olive for AAA large on dark
-const STAT_COLORS_LIGHT = ["#114F56", "#8B3D17", "#C0392B", "#707C36", "#7A5519", "#9B3C09"]
+const STAT_COLORS_LIGHT = ["#0B6377", "#8B3D17", "#C72211", "#707C36", "#7A5519", "#9B3C09"]
 const STAT_COLORS_DARK  = ["#35BDC8", "#DD560D", "#92DCE2", "#9B6C22", "#BF505C", "#A6B850"]
 
 interface Stat { value: string; label: string; description?: string }
@@ -23,9 +23,9 @@ function StatsSection({ badge, title, stats, variant = "light", className }: Sta
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        variant === "light" && "bg-[#F7F2E6]",
-        variant === "dark" && "bg-[#091717]",
-        variant === "bordered" && "bg-[#F7F2E6]",
+        variant === "light" && "bg-[#F2F2F2]",
+        variant === "dark" && "bg-[#090E17]",
+        variant === "bordered" && "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={title ? titleId : undefined}
@@ -35,7 +35,7 @@ function StatsSection({ badge, title, stats, variant = "light", className }: Sta
           <div className="mb-14 flex flex-col items-center text-center gap-4">
             {badge && (
               <Badge variant="outline" className={cn("text-xs tracking-widest uppercase px-3 font-medium",
-                isDark ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]" : "border-[#114F56] text-[#114F56] bg-white"
+                isDark ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]" : "border-[#0B6377] text-[#0B6377] bg-white"
               )}>
                 {badge}
               </Badge>
@@ -43,7 +43,7 @@ function StatsSection({ badge, title, stats, variant = "light", className }: Sta
             {title && (
               <h2
                 id={titleId}
-                className={cn("text-3xl md:text-4xl font-bold tracking-tight", isDark ? "text-[#F7F2E6]" : "text-[#091717]")}
+                className={cn("text-3xl md:text-4xl font-bold tracking-tight", isDark ? "text-[#F2F2F2]" : "text-[#090E17]")}
                 style={{ fontFamily: "var(--heading)" }}
               >
                 {title}
@@ -67,8 +67,8 @@ function StatsSection({ badge, title, stats, variant = "light", className }: Sta
                 >
                   {stat.value}
                 </span>
-                <span className="mt-3 text-xs font-semibold uppercase tracking-widest text-[#091717]" aria-hidden="true">{stat.label}</span>
-                {stat.description && <span className="text-sm text-[#091717]/70 mt-1 max-w-[180px]">{stat.description}</span>}
+                <span className="mt-3 text-xs font-semibold uppercase tracking-widest text-[#090E17]" aria-hidden="true">{stat.label}</span>
+                {stat.description && <span className="text-sm text-[#090E17]/70 mt-1 max-w-[180px]">{stat.description}</span>}
               </div>
             ))}
           </div>
@@ -90,13 +90,13 @@ function StatsSection({ badge, title, stats, variant = "light", className }: Sta
                     {stat.value}
                   </span>
                   <span
-                    className={cn("mt-3 text-xs font-semibold uppercase tracking-widest", isDark ? "text-[#92DCE2]" : "text-[#091717]")}
+                    className={cn("mt-3 text-xs font-semibold uppercase tracking-widest", isDark ? "text-[#92DCE2]" : "text-[#090E17]")}
                     aria-hidden="true"
                   >
                     {stat.label}
                   </span>
                   {stat.description && (
-                    <span className={cn("text-sm mt-1 max-w-[200px]", isDark ? "text-[#DEF7F9]/60" : "text-[#091717]/70")}>
+                    <span className={cn("text-sm mt-1 max-w-[200px]", isDark ? "text-[#DEF7F9]/60" : "text-[#090E17]/70")}>
                       {stat.description}
                     </span>
                   )}
