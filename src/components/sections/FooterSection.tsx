@@ -36,15 +36,15 @@ function FooterSection({
 
   const accentColor = isDark ? "#35BDC8" : "#0B6377"
   const textColor = isDark ? "#F2F2F2" : "#090E17"
-  const mutedColor = isDark ? "#92DCE2" : "#1A6872"
-  const borderColor = isDark ? "#1A6872" : "#92DCE2"
+  const mutedColor = isDark ? "#92DCE2" : "#114F56"
+  const borderColor = isDark ? "#35BDC8" : "#0B6377"
   const hoverStyle = { color: accentColor }
 
   return (
     <footer
       className={cn(
         "w-full",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
     >

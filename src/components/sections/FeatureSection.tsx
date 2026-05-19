@@ -53,7 +53,7 @@ function FeatureSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -108,7 +108,7 @@ function FeatureSection({
                     "flex flex-col gap-4 rounded-2xl border p-6 transition-colors",
                     isDark
                       ? "border-white/10 bg-white/5 hover:bg-white/[0.07]"
-                      : "border-[#92DCE2] bg-white hover:bg-[#DEF7F9]/40"
+                      : "border-[#0B6377]/40 bg-[#F2F2F2] hover:bg-[#DEF7F9]/40"
                   )}
                 >
                   {Icon && (

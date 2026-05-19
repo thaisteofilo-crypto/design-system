@@ -32,11 +32,11 @@ function ProductSpecSection({
 
   const isDark = variant === "dark"
 
-  const sectionBg = isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]"
+  const sectionBg = isDark ? "bg-black" : "bg-white"
   const headingColor = isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
   const specsHeadingColor = isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
   const labelColor = isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
-  const valueColor = isDark ? "text-[#92DCE2]" : "text-[#090E17]/70"
+  const valueColor = isDark ? "text-[#92DCE2]" : "text-[#114F56]"
   const dividerColor = isDark ? "border-[#1A6872]" : "border-[#D4D4D4]"
 
   // Pair specs into rows of 2 columns

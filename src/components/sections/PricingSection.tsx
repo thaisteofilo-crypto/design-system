@@ -47,7 +47,7 @@ function PricingSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -62,7 +62,7 @@ function PricingSection({
                 "text-xs tracking-widest uppercase px-3 font-medium font-mono",
                 isDark
                   ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-                  : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
+                  : "border-[#0B6377] text-[#0B6377] bg-[#DEF7F9]"
               )}
             >
               {badge}
@@ -177,7 +177,7 @@ function PricingSection({
                   "relative flex flex-col rounded-2xl border overflow-hidden transition-shadow",
                   isDark
                     ? "bg-[#0B363C] border-[#1A6872] hover:bg-[#114F56]"
-                    : "bg-[#F2F2F2] border-[#92DCE2] shadow-sm hover:shadow-md"
+                    : "bg-[#F2F2F2] border-[#0B6377] shadow-sm hover:shadow-md"
                 )}
               >
                 <div className="p-6 flex flex-col gap-1">
@@ -227,7 +227,7 @@ function PricingSection({
                 <div
                   className={cn(
                     "mx-6 border-t",
-                    isDark ? "border-[#1A6872]" : "border-[#92DCE2]"
+                    isDark ? "border-[#1A6872]" : "border-[#0B6377]"
                   )}
                 />
 

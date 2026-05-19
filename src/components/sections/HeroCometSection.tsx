@@ -38,7 +38,7 @@ function HeroCometSection({
   return (
     <section
       className={cn(
-        "relative w-full overflow-hidden bg-[#F2F2F2] px-6 pb-24 pt-20",
+        "relative w-full overflow-hidden bg-white px-6 pb-24 pt-20",
         className
       )}
       aria-labelledby={titleId}

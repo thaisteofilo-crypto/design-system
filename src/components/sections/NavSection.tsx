@@ -45,8 +45,8 @@ function NavSection({
         className={cn(
           "w-full sticky top-0 z-50 backdrop-blur-md border-b",
           isDark
-            ? "bg-[#090E17]/95 border-[#1A6872]"
-            : "bg-[#F2F2F2]/95 border-[#92DCE2]",
+            ? "bg-black/95 border-[#35BDC8]"
+            : "bg-white/95 border-[#0B6377]",
           className
         )}
       >

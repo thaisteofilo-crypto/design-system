@@ -49,7 +49,7 @@ function StatsTickerSection({
     <section
       className={cn(
         "w-full overflow-hidden py-12 md:py-16",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-label="Statistics ticker"
@@ -174,7 +174,7 @@ function TickerItem({ stat, color, isDark }: TickerItemProps) {
       <span
         className={cn(
           "inline-block w-px h-10 shrink-0",
-          isDark ? "bg-white/15" : "bg-[#92DCE2]"
+          isDark ? "bg-white/15" : "bg-[#0B6377]/40"
         )}
         aria-hidden="true"
       />

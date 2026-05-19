@@ -117,7 +117,7 @@ function TestimonialSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={title ? titleId : undefined}
@@ -132,7 +132,7 @@ function TestimonialSection({
                   "text-xs tracking-widest uppercase px-3 font-medium font-mono",
                   isDark
                     ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-                    : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
+                    : "border-[#0B6377] text-[#0B6377] bg-[#DEF7F9]"
                 )}
               >
                 {badge}
@@ -163,7 +163,7 @@ function TestimonialSection({
                   "relative flex flex-col gap-4 rounded-2xl border p-6 transition-shadow",
                   isDark
                     ? "border-[#1A6872] bg-[#0B363C] hover:bg-[#114F56]"
-                    : "border-[#92DCE2] bg-[#F2F2F2] shadow-sm hover:shadow-md"
+                    : "border-[#0B6377] bg-[#F2F2F2] shadow-sm hover:shadow-md"
                 )}
               >
                 {t.rating !== undefined && (
@@ -180,7 +180,7 @@ function TestimonialSection({
                 </blockquote>
 
                 <div className="flex items-center gap-3 pt-2 border-t mt-auto"
-                  style={{ borderColor: isDark ? "#1A6872" : "#92DCE2" }}
+                  style={{ borderColor: isDark ? "#1A6872" : "#0B6377" }}
                 >
                   <AvatarEl
                     avatar={t.avatar}
@@ -218,7 +218,7 @@ function TestimonialSection({
           <div
             className={cn(
               "flex flex-col divide-y",
-              isDark ? "divide-white/10" : "divide-[#090E17]/10"
+              isDark ? "divide-white/10" : "divide-[#0B6377]/20"
             )}
           >
             {testimonials.map((t, index) => (

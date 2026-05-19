@@ -44,7 +44,7 @@ function HowItWorksSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -59,7 +59,7 @@ function HowItWorksSection({
                 "text-xs tracking-widest uppercase px-3 font-medium font-mono",
                 isDark
                   ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-                  : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
+                  : "border-[#0B6377] text-[#0B6377] bg-[#DEF7F9]"
               )}
             >
               {badge}
@@ -115,7 +115,7 @@ function HowItWorksSection({
                     aria-hidden="true"
                     className={cn(
                       "hidden lg:block absolute top-6 left-[calc(50%+24px)] right-[calc(-50%+24px)] h-px",
-                      isDark ? "bg-[#1A6872]" : "bg-[#92DCE2]"
+                      isDark ? "bg-[#1A6872]" : "bg-[#0B6377]"
                     )}
                   />
                 )}
@@ -126,7 +126,7 @@ function HowItWorksSection({
                     aria-hidden="true"
                     className={cn(
                       "absolute left-6 top-12 bottom-[-40px] w-px",
-                      isDark ? "bg-[#1A6872]" : "bg-[#92DCE2]"
+                      isDark ? "bg-[#1A6872]" : "bg-[#0B6377]"
                     )}
                   />
                 )}

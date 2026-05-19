@@ -83,33 +83,55 @@ STAT_COLORS_DARK  = [#35BDC8, #DD560D, #92DCE2, #9B6C22, #BF505C, #C72211]
 ### CSS tokens Tailwind (HSL) — em `src/index.css`
 Light mode (`@layer base :root`):
 - `--primary: 191 83% 25%` (Iara #0B6377)
-- `--background: 0 0% 95%` (#F2F2F2)
-- `--muted-foreground: 187 63% 27%` (Omi #1A6872)
-- `--border-shadcn: 185 59% 42%` (Mara #2CA0AB — ~4.5:1 AAA UI)
+- `--background: 0 0% 100%` (#FFFFFF — branco)
+- `--muted-foreground: 187 57% 20%` (Pego #114F56 — 8.5:1 AAA sobre branco)
+- `--border-shadcn: 191 83% 25%` (Iara #0B6377 — 6.3:1 visível sobre branco)
 
 Dark mode (`@media (prefers-color-scheme: dark)`):
 - `--primary: 185 58% 50%` (Jala #35BDC8)
-- `--background: 219 44% 6%` (Una #090E17)
+- `--background: 0 0% 0%` (#000000 — preto)
 - `--muted-foreground: 184 55% 73%` (Maré #92DCE2)
-- `--border-shadcn: 191 70% 34%`
+- `--border-shadcn: 185 58% 50%` (Jala #35BDC8 — 9.4:1 visível sobre preto)
 
 ### Padrão de cores inline (seções)
-Nunca usar `#000`, `#fff`, `bg-black`, `bg-white` no design system.
+Backgrounds de seção: `bg-white` (light) e `bg-black` (dark). Nunca cinza de fundo.
+Cores da marca e secundárias: apenas em componentes interativos, ícones, badges, destaques.
+
 ```
-light bg         bg-[#F2F2F2]
-dark bg          bg-[#090E17]
-heading light    text-[#090E17]
-heading dark     text-[#F2F2F2]
-body light       text-[#090E17]
-body dark        text-[#DEF7F9]          (Orvalho — alta legibilidade)
-muted light      text-[#090E17]/75
-muted dark       text-[#92DCE2]          (Maré — 10.2:1 contraste)
-border light     border-[#92DCE2]
-border dark      border-[#1A6872]
-btn primary lgt  bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872]
-btn primary drk  bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB]
-btn outline lgt  border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9]
-btn outline drk  border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30
+── LIGHT MODE (bg-white / #FFFFFF) ───────────────────────────────────────────
+section bg       bg-white                              (#FFFFFF)
+card bg          bg-[#F2F2F2]                          (gray-50 — distinguível do branco)
+heading          text-[#090E17]                        (19.8:1 AAA ✓)
+body text        text-[#090E17]                        (19.8:1 AAA ✓)
+muted/subtitle   text-[#114F56]                        (Pego — 8.5:1 AAA ✓)
+link/accent      text-[#0B6377]                        (Iara — 6.3:1 AA ✓)
+border (UI)      border-[#0B6377]                      (Iara — 6.3:1 ✓, visível sobre branco)
+border (subtle)  border-[#1A6872]                      (Omi — 5.97:1 ✓)
+pill/badge bg    bg-[#DEF7F9] border border-[#0B6377]  (Orvalho + Iara border)
+input bg         bg-[#F2F2F2] border-[#0B6377]
+btn primary      bg-[#0B6377] text-white hover:bg-[#114F56]   (Iara → Pego hover)
+btn outline      border-[#0B6377] text-[#0B6377] hover:bg-[#DEF7F9]
+btn outline txt  (nunca border-[#92DCE2] no light — ratio 1.75:1 sobre branco ✗)
+
+── DARK MODE (bg-black / #000000) ────────────────────────────────────────────
+section bg       bg-black                              (#000000)
+card bg          bg-[#0B363C]                          (Ibu — dark teal, distinguível do preto)
+heading          text-[#F2F2F2]                        (18.9:1 AAA ✓)
+body text        text-[#DEF7F9]                        (Orvalho — 17.7:1 AAA ✓)
+muted/subtitle   text-[#92DCE2]                        (Maré — 13.5:1 AAA ✓)
+link/accent      text-[#35BDC8]                        (Jala — 9.4:1 AAA ✓)
+border (UI)      border-[#35BDC8]                      (Jala — 9.4:1 ✓, visível sobre preto)
+border (subtle)  border-[#1A6872]                      (Omi — 3.5:1 ✓)
+pill/badge bg    bg-[#0B363C] border border-[#35BDC8] text-[#DEF7F9]
+input bg         bg-[#0B363C] border-[#35BDC8]
+btn primary      bg-[#35BDC8] text-black hover:bg-[#2CA0AB]
+btn outline      border-[#35BDC8] text-[#DEF7F9] hover:bg-[#1A6872]/30
+
+── REGRAS ABSOLUTAS ───────────────────────────────────────────────────────────
+✗ NUNCA border-[#92DCE2] em light mode (ratio 1.75:1 sobre branco — invisível)
+✗ NUNCA text-[#090E17]/75 como muted (pode cair < 4.5:1) — use #114F56 sólido
+✗ NUNCA bg-[#F2F2F2] como section bg — é exclusivo de card/input sobre bg-white
+✓ SEMPRE inline style nos headings: style={{ color: "#090E17" }} (light) / "#F2F2F2" (dark)
 ```
 
 ### Tailwind utilities disponíveis (via @theme)

@@ -85,13 +85,13 @@ function PricingCompareSection({
   const gridTemplateColumns = `minmax(160px,1fr) repeat(${planCount}, minmax(120px,1fr))`
 
   const checkColor = isDark ? "#35BDC8" : "#0B6377"
-  const dashColor = isDark ? "#1A6872" : "#92DCE2"
+  const dashColor = isDark ? "#1A6872" : "#BCBCBC"
 
   return (
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={title ? titleId : undefined}
@@ -107,7 +107,7 @@ function PricingCompareSection({
                   "text-xs tracking-widest uppercase px-3 font-medium font-mono",
                   isDark
                     ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-                    : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
+                    : "border-[#0B6377] text-[#0B6377] bg-[#DEF7F9]"
                 )}
               >
                 {badge}
@@ -146,7 +146,7 @@ function PricingCompareSection({
             <div
               className={cn(
                 "grid sticky top-0 z-10 rounded-t-2xl border-b",
-                isDark ? "bg-[#090E17] border-[#1A6872]" : "bg-[#F2F2F2] border-[#92DCE2]"
+                isDark ? "bg-black border-[#35BDC8]" : "bg-white border-[#0B6377]"
               )}
               style={{ gridTemplateColumns }}
             >
@@ -167,7 +167,7 @@ function PricingCompareSection({
                           : "bg-[#0B6377]/5 border-[#0B6377]/15"
                         : isDark
                         ? "border-white/8"
-                        : "border-[#090E17]/8"
+                        : "border-[#0B6377]/20"
                     )}
                   >
                     <span
@@ -229,7 +229,7 @@ function PricingCompareSection({
                     "grid border-b",
                     isDark
                       ? "bg-[#0B363C]/60 border-[#1A6872]"
-                      : "bg-[#E7E7E7] border-[#92DCE2]"
+                      : "bg-[#F2F2F2] border-[#0B6377]"
                   )}
                   style={{ gridTemplateColumns }}
                 >
@@ -258,8 +258,8 @@ function PricingCompareSection({
                             ? "border-[#1A6872] hover:bg-[#0B363C]/40"
                             : "bg-[#0B363C]/30 border-[#1A6872] hover:bg-[#0B363C]/60"
                           : isEven
-                          ? "border-[#92DCE2] hover:bg-[#E7E7E7]"
-                          : "bg-[#DEF7F9]/30 border-[#92DCE2] hover:bg-[#DEF7F9]/60"
+                          ? "border-[#0B6377]/30 hover:bg-[#F2F2F2]"
+                          : "bg-[#DEF7F9]/30 border-[#0B6377]/30 hover:bg-[#DEF7F9]/60"
                       )}
                       style={{ gridTemplateColumns }}
                     >
@@ -289,7 +289,7 @@ function PricingCompareSection({
                                   : "bg-[#0B6377]/[0.03] border-[#0B6377]/10"
                                 : isDark
                                 ? "border-white/8"
-                                : "border-[#090E17]/8"
+                                : "border-[#0B6377]/20"
                             )}
                           >
                             {val === true ? (
@@ -324,8 +324,8 @@ function PricingCompareSection({
               className={cn(
                 "grid rounded-b-2xl border-t",
                 isDark
-                  ? "bg-[#090E17] border-[#1A6872]"
-                  : "bg-[#F2F2F2] border-[#92DCE2]"
+                  ? "bg-black border-[#35BDC8]"
+                  : "bg-white border-[#0B6377]"
               )}
               style={{ gridTemplateColumns }}
             >
@@ -346,7 +346,7 @@ function PricingCompareSection({
                           : "bg-[#0B6377]/5 border-[#0B6377]/15"
                         : isDark
                         ? "border-white/8"
-                        : "border-[#090E17]/8"
+                        : "border-[#0B6377]/20"
                     )}
                   >
                     {plan.cta && (
@@ -360,7 +360,7 @@ function PricingCompareSection({
                               : "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]"
                             : isDark
                             ? "border border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#35BDC8]"
-                            : "border border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]"
+                            : "border border-[#0B6377] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]"
                         )}
                       >
                         {plan.cta}

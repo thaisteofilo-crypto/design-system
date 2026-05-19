@@ -39,11 +39,15 @@ function FAQSection({
     <Accordion
       className={cn(
         "w-full",
-        isDark && [
-          "[&_[data-slot=accordion-item]]:border-white/10",
-          "[&_[data-slot=accordion-trigger]]:text-[#F2F2F2]",
-          "[&_[data-slot=accordion-content]]:text-[#92DCE2]",
-        ].join(" ")
+        isDark
+          ? [
+              "[&_[data-slot=accordion-item]]:border-[#35BDC8]/30",
+              "[&_[data-slot=accordion-trigger]]:text-[#F2F2F2]",
+              "[&_[data-slot=accordion-content]]:text-[#92DCE2]",
+            ].join(" ")
+          : [
+              "[&_[data-slot=accordion-item]]:border-[#0B6377]/40",
+            ].join(" ")
       )}
     >
       {faqs.map((faq, index) => (
@@ -80,7 +84,7 @@ function FAQSection({
             "w-fit text-xs tracking-widest uppercase px-3 font-medium font-mono",
             isDark
               ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-              : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
+              : "border-[#0B6377] text-[#0B6377] bg-[#DEF7F9]"
           )}
         >
           {badge}
@@ -115,7 +119,7 @@ function FAQSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={title ? titleId : undefined}

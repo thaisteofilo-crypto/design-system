@@ -39,7 +39,7 @@ function TimelineSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -56,7 +56,7 @@ function TimelineSection({
                   "w-fit text-xs tracking-widest uppercase px-3 py-1 font-medium",
                   isDark
                     ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-                    : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
+                    : "border-[#0B6377] text-[#0B6377] bg-[#DEF7F9]"
                 )}
               >
                 {badge}
@@ -159,7 +159,7 @@ function TimelineSection({
               <div
                 className={cn(
                   "relative h-px w-full rounded-full",
-                  isDark ? "bg-[#1A6872]" : "bg-[#92DCE2]"
+                  isDark ? "bg-[#1A6872]" : "bg-[#0B6377]/30"
                 )}
               >
                 {/* Filled progress */}
@@ -184,15 +184,15 @@ function TimelineSection({
                       "-mt-2 h-4 w-4 rounded-full border-2 transition-all duration-200 cursor-pointer outline-none",
                       "focus-visible:ring-2 focus-visible:ring-offset-2",
                       isDark
-                        ? "focus-visible:ring-[#35BDC8] focus-visible:ring-offset-[#090E17]"
+                        ? "focus-visible:ring-[#35BDC8] focus-visible:ring-offset-black"
                         : "focus-visible:ring-[#0B6377] focus-visible:ring-offset-white",
                       index <= activeIndex
                         ? isDark
                           ? "border-[#35BDC8] bg-[#35BDC8]"
                           : "border-[#0B6377] bg-[#0B6377]"
                         : isDark
-                        ? "border-[#1A6872] bg-[#090E17]"
-                        : "border-[#92DCE2] bg-[#F2F2F2]"
+                        ? "border-[#1A6872] bg-black"
+                        : "border-[#0B6377]/40 bg-white"
                     )}
                     aria-label={`Ir para evento: ${event.date} — ${event.title}`}
                     aria-pressed={activeIndex === index}
@@ -244,7 +244,7 @@ function TimelineSection({
               <div
                 className={cn(
                   "absolute left-[7px] top-2 bottom-2 w-px",
-                  isDark ? "bg-[#1A6872]" : "bg-[#92DCE2]"
+                  isDark ? "bg-[#1A6872]" : "bg-[#0B6377]/30"
                 )}
                 aria-hidden="true"
               />
@@ -260,15 +260,15 @@ function TimelineSection({
                         "absolute left-0 top-1.5 h-4 w-4 rounded-full border-2 transition-all duration-200 outline-none cursor-pointer",
                         "focus-visible:ring-2 focus-visible:ring-offset-2",
                         isDark
-                          ? "focus-visible:ring-[#35BDC8] focus-visible:ring-offset-[#090E17]"
+                          ? "focus-visible:ring-[#35BDC8] focus-visible:ring-offset-black"
                           : "focus-visible:ring-[#0B6377] focus-visible:ring-offset-white",
                         isActive
                           ? isDark
                             ? "border-[#35BDC8] bg-[#35BDC8]"
                             : "border-[#0B6377] bg-[#0B6377]"
                           : isDark
-                          ? "border-[#1A6872] bg-[#090E17]"
-                          : "border-[#92DCE2] bg-[#F2F2F2]"
+                          ? "border-[#1A6872] bg-black"
+                          : "border-[#0B6377]/40 bg-white"
                       )}
                       aria-label={`${event.date} — ${event.title}`}
                       aria-pressed={isActive}

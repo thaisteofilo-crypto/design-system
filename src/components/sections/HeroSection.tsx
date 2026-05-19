@@ -35,7 +35,7 @@ function HeroSection({
     <section
       className={cn(
         "w-full px-6 py-24 md:py-32",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -137,7 +137,7 @@ function HeroSection({
                   "px-7 h-11 text-sm font-semibold rounded-lg bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2",
                   isDark
                     ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30 focus-visible:outline-[#35BDC8]"
-                    : "border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-[#0B6377]"
+                    : "border-[#0B6377] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-[#0B6377]"
                 )}
                 render={secondaryCta.href ? <a href={secondaryCta.href} /> : undefined}
               >

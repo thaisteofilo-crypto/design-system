@@ -17,7 +17,7 @@ function AccordionItem({ className, ...props }: AccordionPrimitive.Item.Props) {
   return (
     <AccordionPrimitive.Item
       data-slot="accordion-item"
-      className={cn("not-last:border-b not-last:border-[#92DCE2] dark:not-last:border-[#1A6872]", className)}
+      className={cn("not-last:border-b not-last:border-[#0B6377] dark:not-last:border-[#35BDC8]", className)}
       {...props}
     />
   )

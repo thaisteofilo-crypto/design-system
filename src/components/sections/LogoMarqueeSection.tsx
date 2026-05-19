@@ -31,7 +31,7 @@ function LogoCard({
         "flex-shrink-0 flex flex-col items-center justify-center gap-1 rounded-xl border select-none",
         isDark
           ? "bg-white/5 border-white/10"
-          : "bg-[#E7E7E7] border-[#090E17]/[0.12]"
+          : "bg-[#F2F2F2] border-[#0B6377]/20"
       )}
       style={{ width: 120, height: 48 }}
       aria-hidden="true"
@@ -72,7 +72,7 @@ function LogoMarqueeSection({
     <section
       className={cn(
         "w-full py-16 overflow-hidden",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={title ? titleId : undefined}

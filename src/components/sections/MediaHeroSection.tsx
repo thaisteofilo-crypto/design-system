@@ -37,7 +37,7 @@ function MediaHeroSection({
     <section
       className={cn(
         "relative w-full min-h-[85vh] flex flex-col overflow-hidden",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -51,7 +51,7 @@ function MediaHeroSection({
             className={cn(
               "absolute inset-0",
               isDark
-                ? "bg-gradient-to-b from-[#090E17]/70 via-[#090E17]/40 to-[#090E17]/90"
+                ? "bg-gradient-to-b from-black/70 via-black/40 to-black/90"
                 : "bg-gradient-to-b from-white/60 via-white/30 to-white/80"
             )}
           />
@@ -63,7 +63,7 @@ function MediaHeroSection({
             <>
               <div
                 className="absolute inset-0"
-                style={{ background: "radial-gradient(ellipse 80% 60% at 50% 20%, #0B363C 0%, #090E17 60%)" }}
+                style={{ background: "radial-gradient(ellipse 80% 60% at 50% 20%, #0B363C 0%, #000000 60%)" }}
               />
               <div
                 className="absolute inset-0 opacity-30"
@@ -78,7 +78,7 @@ function MediaHeroSection({
             <>
               <div
                 className="absolute inset-0"
-                style={{ background: "radial-gradient(ellipse 80% 60% at 50% 20%, #DEF7F9 0%, #F2F2F2 60%)" }}
+                style={{ background: "radial-gradient(ellipse 80% 60% at 50% 20%, #DEF7F9 0%, #ffffff 60%)" }}
               />
               <div
                 className="absolute inset-0 opacity-40"
@@ -149,7 +149,7 @@ function MediaHeroSection({
         <div
           className={cn(
             "relative z-10 flex items-center justify-center gap-1 px-6 py-5 border-t",
-            isDark ? "border-[#1A6872]/50" : "border-[#92DCE2]/50"
+            isDark ? "border-[#1A6872]/50" : "border-[#0B6377]/30"
           )}
         >
           <span

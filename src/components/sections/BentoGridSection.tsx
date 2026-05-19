@@ -35,7 +35,7 @@ function BentoGridSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -99,7 +99,7 @@ function BentoGridSection({
                   hasStat && !isWide && !isFull ? "p-6" : isWide || isFull ? "p-8" : "p-6",
                   isDark
                     ? "bg-white/5 border-white/10 hover:bg-white/[0.08]"
-                    : "bg-white border-[#92DCE2] shadow-sm hover:shadow-md"
+                    : "bg-[#F2F2F2] border-[#0B6377]/30 shadow-sm hover:shadow-md"
                 )}
               >
                 {/* Stat — displayed prominently at top when present */}

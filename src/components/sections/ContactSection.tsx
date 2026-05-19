@@ -56,7 +56,7 @@ function ContactSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -72,7 +72,7 @@ function ContactSection({
                   "w-fit text-xs tracking-widest uppercase px-3 font-medium font-mono",
                   isDark
                     ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-                    : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
+                    : "border-[#0B6377] text-[#0B6377] bg-[#DEF7F9]"
                 )}
               >
                 {badge}
@@ -166,7 +166,7 @@ function ContactSection({
               "flex flex-col gap-5 rounded-2xl border p-6 md:p-8",
               isDark
                 ? "border-[#1A6872] bg-[#0B363C]"
-                : "border-[#92DCE2] bg-[#F2F2F2]"
+                : "border-[#0B6377] bg-[#F2F2F2]"
             )}
             aria-describedby={submitted ? statusId : undefined}
           >

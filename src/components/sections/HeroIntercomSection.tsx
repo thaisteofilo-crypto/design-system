@@ -27,7 +27,7 @@ function ScreenshotPlaceholder({ isDark, activeTab }: { isDark: boolean; activeT
     <div
       className={cn(
         "relative w-full rounded-2xl overflow-hidden border",
-        isDark ? "border-[#1A6872] bg-[#0B363C]" : "border-[#92DCE2]/70 bg-[#F2F2F2]"
+        isDark ? "border-[#1A6872] bg-[#0B363C]" : "border-[#0B6377]/40 bg-[#F2F2F2]"
       )}
       style={{ aspectRatio: "4/3" }}
       aria-hidden="true"
@@ -130,7 +130,7 @@ function HeroIntercomSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -179,7 +179,7 @@ function HeroIntercomSection({
                 className={cn(
                   "px-7 h-11 text-sm font-semibold rounded-lg",
                   isDark
-                    ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB]"
+                    ? "bg-[#35BDC8] text-black hover:bg-[#2CA0AB]"
                     : "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872]"
                 )}
                 nativeButton={!primaryCta.href}
@@ -216,7 +216,7 @@ function HeroIntercomSection({
                 aria-label="Feature tabs"
                 className={cn(
                   "flex gap-0 border-b",
-                  isDark ? "border-[#1A6872]" : "border-[#92DCE2]/60"
+                  isDark ? "border-[#1A6872]" : "border-[#0B6377]/30"
                 )}
               >
                 {tabs.map((tab, index) => (

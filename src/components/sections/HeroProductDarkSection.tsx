@@ -26,7 +26,7 @@ function HeroProductDarkSection({
 
   return (
     <section
-      className={cn("w-full bg-[#F2F2F2] px-6 py-10 md:py-14", className)}
+      className={cn("w-full bg-white px-6 py-10 md:py-14", className)}
       aria-labelledby={titleId}
     >
       <div className="mx-auto max-w-5xl flex flex-col gap-8">

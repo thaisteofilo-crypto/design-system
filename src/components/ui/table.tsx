@@ -44,7 +44,7 @@ function TableFooter({ className, ...props }: React.ComponentProps<"tfoot">) {
     <tfoot
       data-slot="table-footer"
       className={cn(
-        "border-t border-[#92DCE2] dark:border-[#1A6872] bg-[#DEF7F9]/40 dark:bg-[#0B363C]/40 font-medium text-[#090E17] dark:text-[#F2F2F2] [&>tr]:last:border-b-0",
+        "border-t border-[#0B6377] dark:border-[#35BDC8] bg-[#DEF7F9]/40 dark:bg-[#0B363C]/40 font-medium text-[#090E17] dark:text-[#F2F2F2] [&>tr]:last:border-b-0",
         className
       )}
       {...props}
@@ -57,7 +57,7 @@ function TableRow({ className, ...props }: React.ComponentProps<"tr">) {
     <tr
       data-slot="table-row"
       className={cn(
-        "border-b border-[#92DCE2] dark:border-[#1A6872] transition-colors hover:bg-[#DEF7F9]/50 dark:hover:bg-[#0B363C]/40 has-aria-expanded:bg-[#DEF7F9]/50 dark:has-aria-expanded:bg-[#0B363C]/40 data-[state=selected]:bg-[#DEF7F9] dark:data-[state=selected]:bg-[#0B363C]",
+        "border-b border-[#0B6377] dark:border-[#35BDC8] transition-colors hover:bg-[#DEF7F9]/50 dark:hover:bg-[#0B363C]/40 has-aria-expanded:bg-[#DEF7F9]/50 dark:has-aria-expanded:bg-[#0B363C]/40 data-[state=selected]:bg-[#DEF7F9] dark:data-[state=selected]:bg-[#0B363C]",
         className
       )}
       {...props}

@@ -40,7 +40,7 @@ function HeroSplitProductSection({
     <section
       aria-labelledby={titleId}
       className={cn(
-        "relative w-full bg-[#F2F2F2] px-6 py-16 md:py-24",
+        "relative w-full bg-white px-6 py-16 md:py-24",
         className
       )}
     >
@@ -88,7 +88,7 @@ function HeroSplitProductSection({
                   size="lg"
                   variant="outline"
                   nativeButton={!secondaryCta.href}
-                  className="w-full justify-center px-6 h-11 text-sm font-semibold border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9] bg-transparent rounded-lg"
+                  className="w-full justify-center px-6 h-11 text-sm font-semibold border-[#0B6377] text-[#0B6377] hover:bg-[#DEF7F9] bg-transparent rounded-lg"
                   render={secondaryCta.href ? <a href={secondaryCta.href} /> : undefined}
                 >
                   {secondaryCta.label}
@@ -99,10 +99,10 @@ function HeroSplitProductSection({
         </div>
 
         {/* BOTTOM: Full-width product screenshot area */}
-        <div className="w-full rounded-2xl overflow-hidden border border-[#92DCE2]">
+        <div className="w-full rounded-2xl overflow-hidden border border-[#0B6377]/40">
           {/* Tabs bar */}
           <div
-            className="flex items-end gap-0 bg-[#F2F2F2] border-b border-[#92DCE2] px-4"
+            className="flex items-end gap-0 bg-[#F2F2F2] border-b border-[#0B6377]/30 px-4"
             role="tablist"
             aria-label="Product sections"
           >

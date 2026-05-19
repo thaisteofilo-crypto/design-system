@@ -167,7 +167,7 @@ export const Black: Story = {
           </ul>
         </GlassCardContent>
         <GlassCardFooter>
-          <Button size="sm" className="w-full bg-[#F2F2F2] text-[#090E17] hover:bg-[#DEF7F9]">
+          <Button size="sm" className="w-full bg-white text-[#090E17] hover:bg-[#DEF7F9]">
             Get started
           </Button>
         </GlassCardFooter>

@@ -40,12 +40,12 @@ function CompanyLogo({ company, logoSrc, dark }: { company: string; logoSrc?: st
 }
 
 function CaseStudyCard({ item, dark }: { item: CaseStudy; dark: boolean }) {
-  const cardBg = dark ? "bg-[#0B363C]" : "bg-[#E7E7E7]"
+  const cardBg = dark ? "bg-[#0B363C]" : "bg-[#F2F2F2]"
   const statColor = dark ? "#35BDC8" : "#0B6377"
-  const statLabelColor = dark ? "#92DCE2" : "#1A6872"
+  const statLabelColor = dark ? "#92DCE2" : "#114F56"
   const descriptionColor = dark ? "#DEF7F9" : "#090E17"
   const readMoreColor = dark ? "#35BDC8" : "#0B6377"
-  const readMoreBorder = dark ? "#1A6872" : "#92DCE2"
+  const readMoreBorder = dark ? "#1A6872" : "#0B6377"
   const readMoreHoverBg = dark ? "#1A6872" : "#DEF7F9"
 
   return (
@@ -134,7 +134,7 @@ function CaseStudiesSection({
   className,
 }: CaseStudiesSectionProps) {
   const dark = variant === "dark"
-  const sectionBg = dark ? "bg-[#090E17]" : "bg-[#F2F2F2]"
+  const sectionBg = dark ? "bg-black" : "bg-white"
   const headingColor = dark ? "#F2F2F2" : "#090E17"
   const subtitleColor = dark ? "#92DCE2" : "#1A6872"
   const titleId = React.useId()

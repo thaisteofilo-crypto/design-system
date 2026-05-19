@@ -20,7 +20,7 @@ function Separator({
       role={decorative ? "none" : "separator"}
       aria-orientation={!decorative ? orientation : undefined}
       className={cn(
-        "shrink-0 bg-[#92DCE2] dark:bg-[#1A6872] data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:self-stretch",
+        "shrink-0 bg-[#0B6377] dark:bg-[#35BDC8] data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:self-stretch",
         className
       )}
       {...props}

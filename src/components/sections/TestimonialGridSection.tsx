@@ -52,7 +52,7 @@ function TestimonialGridItem({
     ? "bg-[#0B6377] border-transparent shadow-xl"
     : isDark
     ? "bg-[#0B363C] border-[#1A6872] hover:bg-[#114F56]"
-    : "bg-[#E7E7E7] border-[#92DCE2] shadow-sm hover:shadow-md"
+    : "bg-[#F2F2F2] border-[#0B6377] shadow-sm hover:shadow-md"
 
   // Company logo initial box — featured: lighter teal bg with F2F2F2 text; non-featured: accent bg with F2F2F2 text
   const logoBoxBg = isFeatured ? "#1A6872" : accent
@@ -182,7 +182,7 @@ function TestimonialGridSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={title ? titleId : undefined}
@@ -198,7 +198,7 @@ function TestimonialGridSection({
                   "text-xs tracking-widest uppercase px-3 font-medium font-mono",
                   isDark
                     ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-                    : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
+                    : "border-[#0B6377] text-[#0B6377] bg-[#DEF7F9]"
                 )}
               >
                 {badge}

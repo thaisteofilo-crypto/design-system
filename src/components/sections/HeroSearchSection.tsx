@@ -27,7 +27,7 @@ function HeroSearchSection({
     <section
       className={cn(
         "w-full px-6 py-24 md:py-36",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -73,7 +73,7 @@ function HeroSearchSection({
             "w-full flex items-center gap-3 px-4 rounded-xl border h-14 transition-colors",
             isDark
               ? "bg-[#0B363C]/60 border-[#1A6872] hover:border-[#35BDC8]/60"
-              : "bg-[#F2F2F2] border-[#92DCE2] hover:border-[#0B6377]/60 shadow-sm"
+              : "bg-[#F2F2F2] border-[#0B6377] hover:border-[#1A6872] shadow-sm"
           )}
           role="search"
           aria-label="Search bar (visual)"
@@ -119,7 +119,7 @@ function HeroSearchSection({
                   "flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium cursor-default transition-colors",
                   isDark
                     ? "border-[#1A6872] bg-[#0B363C]/50 text-[#DEF7F9] hover:bg-[#1A6872]/40 hover:border-[#35BDC8]/50"
-                    : "border-[#92DCE2] bg-[#F2F2F2] text-[#0B6377] hover:bg-[#DEF7F9] hover:border-[#0B6377]/60"
+                    : "border-[#0B6377] bg-[#F2F2F2] text-[#0B6377] hover:bg-[#DEF7F9] hover:border-[#1A6872]"
                 )}
               >
                 <Search

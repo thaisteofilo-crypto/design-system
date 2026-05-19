@@ -31,7 +31,7 @@ function CTASection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -42,7 +42,7 @@ function CTASection({
           "mx-auto max-w-4xl rounded-2xl px-8 py-16 md:py-20 flex flex-col items-center text-center gap-6",
           isDark
             ? "border border-[#1A6872] bg-[#0B363C]"
-            : "border border-[#92DCE2] bg-[#DEF7F9]/20"
+            : "border border-[#0B6377] bg-[#F2F2F2]"
         )}
       >
         {badge && (
@@ -52,7 +52,7 @@ function CTASection({
               "text-xs tracking-widest uppercase px-3 font-medium font-mono",
               isDark
                 ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-                : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
+                : "border-[#0B6377] text-[#0B6377] bg-[#DEF7F9]"
             )}
           >
             {badge}
@@ -115,7 +115,7 @@ function CTASection({
                 "px-7 h-11 text-sm font-semibold rounded-lg bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2",
                 isDark
                   ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30 focus-visible:outline-[#35BDC8]"
-                  : "border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-[#0B6377]"
+                  : "border-[#0B6377] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-[#0B6377]"
               )}
               nativeButton={!secondaryCta.href}
               render={secondaryCta.href ? <a href={secondaryCta.href} /> : undefined}

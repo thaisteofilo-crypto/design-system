@@ -41,7 +41,7 @@ function FeatureGlanceSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
@@ -88,7 +88,7 @@ function FeatureGlanceSection({
                 <div
                   className={cn(
                     "w-full rounded-xl overflow-hidden",
-                    isDark ? "ring-1 ring-[#1A6872]/60" : "ring-1 ring-[#92DCE2]/50"
+                    isDark ? "ring-1 ring-[#1A6872]/60" : "ring-1 ring-[#0B6377]/30"
                   )}
                   style={{ aspectRatio: "3/4" }}
                 >

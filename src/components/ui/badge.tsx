@@ -19,7 +19,7 @@ const badgeVariants = cva(
         warning:
           "bg-[#7A5519] text-[#F2F2F2] focus-visible:ring-[#7A5519]/30 [a]:hover:bg-[#5E4113] dark:bg-[#E8D4A8] dark:text-[#2A1D08] dark:focus-visible:ring-[#E8D4A8]/40",
         outline:
-          "border-[#92DCE2] text-[#090E17] dark:border-[#1A6872] dark:text-[#F2F2F2] [a]:hover:bg-[#DEF7F9] dark:[a]:hover:bg-[#1A6872]/30",
+          "border-[#0B6377] text-[#090E17] dark:border-[#35BDC8] dark:text-[#DEF7F9] [a]:hover:bg-[#DEF7F9] dark:[a]:hover:bg-[#1A6872]/30",
         ghost:
           "text-[#090E17] dark:text-[#F2F2F2] hover:bg-[#DEF7F9] dark:hover:bg-[#1A6872]/30",
         link: "text-[#0B6377] dark:text-[#35BDC8] underline-offset-4 hover:underline",

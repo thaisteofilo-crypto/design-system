@@ -48,7 +48,7 @@ function StatsSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
+        isDark ? "bg-black" : "bg-white",
         className
       )}
       aria-labelledby={title ? titleId : undefined}
@@ -85,7 +85,7 @@ function StatsSection({
         )}
 
         {variant === "bordered" ? (
-          <div className="flex flex-col md:flex-row divide-y md:divide-y-0 md:divide-x divide-[#090E17]/10">
+          <div className="flex flex-col md:flex-row divide-y md:divide-y-0 md:divide-x divide-[#0B6377]/20">
             {stats.map((stat, i) => (
               <div
                 key={i}
@@ -109,7 +109,7 @@ function StatsSection({
                   {stat.label}
                 </span>
                 {stat.description && (
-                  <span className="text-sm text-[#090E17]/60 mt-1 max-w-[180px]">
+                  <span className="text-sm text-[#114F56] mt-1 max-w-[180px]">
                     {stat.description}
                   </span>
                 )}
@@ -148,7 +148,7 @@ function StatsSection({
                     <span
                       className={cn(
                         "text-sm mt-1 max-w-[200px]",
-                        isDark ? "text-[#92DCE2]/70" : "text-[#090E17]/60"
+                        isDark ? "text-[#92DCE2]/70" : "text-[#114F56]"
                       )}
                     >
                       {stat.description}

@@ -78,7 +78,7 @@ function TimelineCard({
           disabled={activeIndex === 0}
           aria-label="Previous timeline event"
           className={cn(
-            "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#92DCE2] bg-[#F2F2F2] transition-opacity",
+            "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#0B6377]/40 bg-[#F2F2F2] transition-opacity",
             "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]",
             activeIndex === 0 ? "opacity-30 cursor-not-allowed" : "hover:bg-[#E0E0E0] cursor-pointer",
           )}
@@ -95,7 +95,7 @@ function TimelineCard({
             aria-live="polite"
           >
             {/* Tooltip card */}
-            <div className="rounded-xl bg-[#F2F2F2] border border-[#92DCE2] shadow-sm px-4 py-2.5 text-center min-w-[180px] max-w-[240px]">
+            <div className="rounded-xl bg-[#F2F2F2] border border-[#0B6377]/40 shadow-sm px-4 py-2.5 text-center min-w-[180px] max-w-[240px]">
               <p className="text-sm font-semibold text-[#090E17] leading-snug">{active.title}</p>
               {active.description && (
                 <p className="mt-1 text-xs text-[#1A6872] leading-snug">{active.description}</p>
@@ -133,7 +133,7 @@ function TimelineCard({
           disabled={activeIndex === events.length - 1}
           aria-label="Next timeline event"
           className={cn(
-            "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#92DCE2] bg-[#F2F2F2] transition-opacity",
+            "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#0B6377]/40 bg-[#F2F2F2] transition-opacity",
             "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]",
             activeIndex === events.length - 1 ? "opacity-30 cursor-not-allowed" : "hover:bg-[#E0E0E0] cursor-pointer",
           )}
@@ -211,7 +211,7 @@ function ResearchSection({
   const isDark = variant === "dark"
   const sectionId = React.useId()
 
-  const sectionBg = isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]"
+  const sectionBg = isDark ? "bg-black" : "bg-white"
   const bodyColor = isDark ? "text-[#DEF7F9]" : "text-[#1A6872]"
   const bottomHeadingColor = isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
 
@@ -266,7 +266,7 @@ function ResearchSection({
                     "inline-flex items-center gap-1 text-sm font-medium rounded-full border px-4 py-2 transition-colors w-fit focus-visible:outline-2 focus-visible:outline-offset-2",
                     isDark
                       ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30 focus-visible:outline-[#35BDC8]"
-                      : "border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-[#0B6377]",
+                      : "border-[#0B6377] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-[#0B6377]",
                   )}
                 >
                   {bottomLink.label}
