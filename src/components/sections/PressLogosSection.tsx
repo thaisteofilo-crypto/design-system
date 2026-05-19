@@ -50,7 +50,7 @@ function PressLogosSection({
     <section
       className={cn(
         "w-full px-6 py-16 md:py-20",
-        isDark ? "bg-black" : "bg-white",
+        isDark ? "bg-black dark" : "bg-white",
         className
       )}
       aria-labelledby={eyebrow ? eyebrowId : undefined}

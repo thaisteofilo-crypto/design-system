@@ -138,7 +138,7 @@ function HeroPromptSection({
       aria-labelledby={titleId}
       className={cn(
         "relative w-full min-h-[600px] md:min-h-[700px] overflow-hidden px-6 py-20",
-        isDark ? "bg-black" : "bg-white",
+        isDark ? "bg-black dark" : "bg-white",
         className
       )}
     >

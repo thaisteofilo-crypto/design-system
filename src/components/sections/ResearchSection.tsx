@@ -211,7 +211,7 @@ function ResearchSection({
   const isDark = variant === "dark"
   const sectionId = React.useId()
 
-  const sectionBg = isDark ? "bg-black" : "bg-white"
+  const sectionBg = isDark ? "bg-black dark" : "bg-white"
   const bodyColor = isDark ? "text-[#DEF7F9]" : "text-[#1A6872]"
   const bottomHeadingColor = isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
 

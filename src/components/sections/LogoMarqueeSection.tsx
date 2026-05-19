@@ -72,7 +72,7 @@ function LogoMarqueeSection({
     <section
       className={cn(
         "w-full py-16 overflow-hidden",
-        isDark ? "bg-black" : "bg-white",
+        isDark ? "bg-black dark" : "bg-white",
         className
       )}
       aria-labelledby={title ? titleId : undefined}

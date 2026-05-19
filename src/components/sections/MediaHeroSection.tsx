@@ -37,7 +37,7 @@ function MediaHeroSection({
     <section
       className={cn(
         "relative w-full min-h-[85vh] flex flex-col overflow-hidden",
-        isDark ? "bg-black" : "bg-white",
+        isDark ? "bg-black dark" : "bg-white",
         className
       )}
       aria-labelledby={titleId}

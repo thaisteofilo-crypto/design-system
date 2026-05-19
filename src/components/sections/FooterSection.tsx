@@ -44,7 +44,7 @@ function FooterSection({
     <footer
       className={cn(
         "w-full",
-        isDark ? "bg-black" : "bg-white",
+        isDark ? "bg-black dark" : "bg-white",
         className
       )}
     >

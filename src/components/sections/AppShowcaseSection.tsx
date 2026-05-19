@@ -257,7 +257,7 @@ function AppShowcaseSection({
       aria-labelledby={titleId}
       className={cn(
         "w-full px-6 py-20 md:py-32 overflow-hidden",
-        isDark ? "bg-black" : "bg-white",
+        isDark ? "bg-black dark" : "bg-white",
         className
       )}
     >

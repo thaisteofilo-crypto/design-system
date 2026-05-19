@@ -49,7 +49,7 @@ function StatsTickerSection({
     <section
       className={cn(
         "w-full overflow-hidden py-12 md:py-16",
-        isDark ? "bg-black" : "bg-white",
+        isDark ? "bg-black dark" : "bg-white",
         className
       )}
       aria-label="Statistics ticker"

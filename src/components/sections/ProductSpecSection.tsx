@@ -32,7 +32,7 @@ function ProductSpecSection({
 
   const isDark = variant === "dark"
 
-  const sectionBg = isDark ? "bg-black" : "bg-white"
+  const sectionBg = isDark ? "bg-black dark" : "bg-white"
   const headingHex = isDark ? "#F2F2F2" : "#090E17"
   const labelColor = isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
   const valueColor = isDark ? "text-[#92DCE2]" : "text-[#114F56]"

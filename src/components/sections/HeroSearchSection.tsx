@@ -27,7 +27,7 @@ function HeroSearchSection({
     <section
       className={cn(
         "w-full px-6 py-24 md:py-36",
-        isDark ? "bg-black" : "bg-white",
+        isDark ? "bg-black dark" : "bg-white",
         className
       )}
       aria-labelledby={titleId}
