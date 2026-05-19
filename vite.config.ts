@@ -33,9 +33,24 @@ export default defineConfig({
       fileName: 'index',
     },
     rollupOptions: {
-      // React is provided by the consumer (peer dependency) — keep it external
-      // to avoid duplicate React instances at runtime.
-      external: ['react', 'react-dom', 'react/jsx-runtime'],
+      // Externalize every runtime dependency. The consumer (host app) installs
+      // them. This prevents rolldown from generating CJS-interop `require()`
+      // helpers when bundling externalized deps, which crash in browser ESM.
+      external: [
+        /^react($|\/)/,
+        /^react-dom($|\/)/,
+        /^@base-ui\/react($|\/)/,
+        /^framer-motion($|\/)/,
+        /^lucide-react($|\/)/,
+        /^class-variance-authority($|\/)/,
+        /^clsx($|\/)/,
+        /^tailwind-merge($|\/)/,
+        /^next-themes($|\/)/,
+        /^sonner($|\/)/,
+      ],
+      output: {
+        format: 'es',
+      },
     },
     cssCodeSplit: false,
     sourcemap: true,
