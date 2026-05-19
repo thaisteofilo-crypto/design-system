@@ -289,7 +289,7 @@ function OTPVerificationForm({
             aria-describedby={error ? "otp-error" : undefined}
             disabled={loading}
             className={cn(
-              "h-14 w-12 md:h-16 md:w-14 rounded-lg border-2 text-center text-2xl font-medium outline-none transition-all",
+              "h-16 w-14 md:h-20 md:w-16 rounded-lg border-2 text-center text-3xl md:text-4xl font-medium outline-none transition-all",
               "focus-visible:ring-4 disabled:opacity-50 disabled:cursor-not-allowed",
               d ? (isDark ? "border-[#35BDC8]" : "border-[#0B6377]") : (isDark ? "border-[#1A6872]" : "border-[#0B6377]/40"),
               isDark ? "bg-[#0B363C] text-[#F2F2F2]" : "bg-white text-[#090E17]",
