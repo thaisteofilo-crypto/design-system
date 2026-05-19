@@ -54,8 +54,10 @@ function FAQSection({
         <AccordionItem key={index} value={`item-${index}`}>
           <AccordionTrigger
             className={cn(
-              "text-sm font-semibold py-4 text-left hover:no-underline",
-              isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
+              "text-base font-semibold py-4 text-left hover:no-underline",
+              isDark
+                ? "!text-[#F2F2F2] hover:!text-[#92DCE2] aria-expanded:!text-[#35BDC8]"
+                : "!text-[#090E17] hover:!text-[#0B6377] aria-expanded:!text-[#0B6377]"
             )}
           >
             {faq.question}
@@ -64,7 +66,7 @@ function FAQSection({
             <p
               className={cn(
                 "text-sm leading-relaxed pb-2",
-                isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
+                isDark ? "!text-[#92DCE2]" : "!text-[#114F56]"
               )}
             >
               {faq.answer}
