@@ -89,6 +89,34 @@ export const WithEllipsis: Story = {
   ),
 }
 
+/**
+ * Keyboard navigation:
+ * - Tab moves focus through breadcrumb links.
+ * - Enter follows the focused link.
+ * - The current page span is not focusable (not a link).
+ * - The nav element has aria-label="breadcrumb" for screen reader context.
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <Breadcrumb>
+      <BreadcrumbList>
+        <BreadcrumbItem>
+          <BreadcrumbLink href="#">Home</BreadcrumbLink>
+        </BreadcrumbItem>
+        <BreadcrumbSeparator />
+        <BreadcrumbItem>
+          <BreadcrumbLink href="#">Settings</BreadcrumbLink>
+        </BreadcrumbItem>
+        <BreadcrumbSeparator />
+        <BreadcrumbItem>
+          {/* aria-current="page" marks the current location — not focusable */}
+          <BreadcrumbPage>Profile</BreadcrumbPage>
+        </BreadcrumbItem>
+      </BreadcrumbList>
+    </Breadcrumb>
+  ),
+}
+
 export const DeepNavigation: Story = {
   render: () => (
     <Breadcrumb>

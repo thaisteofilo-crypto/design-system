@@ -89,6 +89,37 @@ export const Horizontal: Story = {
   ),
 }
 
+/**
+ * Keyboard navigation:
+ * - Tab moves focus into the radio group (to the selected or first item).
+ * - Arrow keys (↑ ↓ or ← →) move between options and select them.
+ * - Tab from the group moves focus out — arrow keys stay within the group.
+ * - The group has aria-labelledby linking to its visible label.
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <div className="flex flex-col gap-2">
+      <p id="kbd-rg-label" className="text-sm font-medium">
+        Tab into the group, then use arrow keys
+      </p>
+      <RadioGroup defaultValue="option-1" aria-labelledby="kbd-rg-label">
+        <div className="flex items-center gap-2">
+          <RadioGroupItem value="option-1" id="kbd-r1" />
+          <Label htmlFor="kbd-r1">First option</Label>
+        </div>
+        <div className="flex items-center gap-2">
+          <RadioGroupItem value="option-2" id="kbd-r2" />
+          <Label htmlFor="kbd-r2">Second option</Label>
+        </div>
+        <div className="flex items-center gap-2">
+          <RadioGroupItem value="option-3" id="kbd-r3" />
+          <Label htmlFor="kbd-r3">Third option</Label>
+        </div>
+      </RadioGroup>
+    </div>
+  ),
+}
+
 export const WithDisabledItem: Story = {
   render: () => (
     <RadioGroup defaultValue="monthly">

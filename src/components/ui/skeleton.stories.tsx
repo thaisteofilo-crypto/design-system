@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { Skeleton } from '@/components/ui/skeleton'
+import { Skeleton, SkeletonContainer } from '@/components/ui/skeleton'
 
 const meta: Meta<typeof Skeleton> = {
   title: 'Design System/UI/Skeleton',
@@ -76,5 +76,28 @@ export const Table: Story = {
         </div>
       ))}
     </div>
+  ),
+}
+
+/**
+ * WCAG 2.1 SC 4.1.3 — Loading states must be announced to assistive technologies.
+ * Use <SkeletonContainer> to wrap skeleton shapes: it adds role="status",
+ * aria-busy="true" and aria-live="polite" so screen readers announce loading.
+ * Individual <Skeleton> shapes are aria-hidden by default (decorative).
+ */
+export const LoadingState: Story = {
+  name: 'Loading State (WCAG 4.1.3)',
+  render: () => (
+    <SkeletonContainer aria-label="Carregando perfil do usuário" className="gap-3 w-72">
+      <div className="flex items-center gap-3">
+        <Skeleton className="size-14 rounded-full shrink-0" />
+        <div className="flex flex-col gap-2 flex-1">
+          <Skeleton className="h-5 w-1/2" />
+          <Skeleton className="h-4 w-3/4" />
+        </div>
+      </div>
+      <Skeleton className="h-4 w-full" />
+      <Skeleton className="h-4 w-4/5" />
+    </SkeletonContainer>
   ),
 }

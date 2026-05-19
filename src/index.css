@@ -1,10 +1,16 @@
 @import "tailwindcss";
 
+/* Make Tailwind's `dark:` variant respond only to an explicit `.dark` class,
+   not the system's prefers-color-scheme. This prevents light-variant sections
+   from inheriting dark styles when the user's OS is in dark mode. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --font-sans: 'Instrument Sans', system-ui, sans-serif;
   --font-serif: 'Instrument Serif', Georgia, serif;
   --font-mono: 'Space Mono', ui-monospace, Consolas, monospace;
 
+  /* shadcn/ui semantic tokens */
   --color-background: hsl(var(--background));
   --color-foreground: hsl(var(--foreground));
   --color-card: hsl(var(--card));
@@ -23,66 +29,174 @@
   --color-border: hsl(var(--border-shadcn));
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Brand colors — Tailwind utilities: bg-iara, text-una, etc. */
+  --color-iara: #0B6377;
+  --color-una: #090E17;
+  --color-alva: #77C5D5;
+
+  /* Tons da marca */
+  --color-orvalho: #DEF7F9;
+  --color-mare: #92DCE2;
+  --color-jala: #35BDC8;
+  --color-mara: #2CA0AB;
+  --color-omi: #1A6872;
+  --color-pego: #114F56;
+  --color-ibu: #0B363C;
+
+  /* Cores secundárias */
+  --color-barro: #8B3D17;
+  --color-mel: #9B6C22;
+  --color-mata: #707C36;
+  --color-jambo: #BF505C;
+  --color-brasa: #DD560D;
+  --color-urucum: #C72211;
+
+  /* Base gray scale */
+  --color-gray-0: #000000;
+  --color-gray-950: #101010;
+  --color-gray-900: #202020;
+  --color-gray-800: #303030;
+  --color-gray-700: #484848;
+  --color-gray-600: #5E5E5E;
+  --color-gray-400: #A4A4A4;
+  --color-gray-300: #BCBCBC;
+  --color-gray-200: #D4D4D4;
+  --color-gray-100: #E7E7E7;
+  --color-gray-50: #F2F2F2;
+  --color-white: #ffffff;
+
+  /* Radius scale */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 20px;
+
+  /* Spacing scale — 100-series */
+  --spacing-100: 4px;
+  --spacing-200: 8px;
+  --spacing-300: 12px;
+  --spacing-400: 16px;
+  --spacing-500: 24px;
+  --spacing-600: 32px;
+  --spacing-700: 48px;
+  --spacing-800: 64px;
+  --spacing-900: 80px;
+  --spacing-1000: 96px;
+  --spacing-1100: 128px;
+  --spacing-1200: 160px;
+  --spacing-1300: 192px;
+  --spacing-1400: 256px;
+  --spacing-1500: 384px;
+
+  /* Letter-spacing scale */
+  --tracking-tighter: -0.04em;
+  --tracking-tight: -0.03em;
+  --tracking-snug: -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.025em;
+
+  /* Type scale (cosmos-inspired) */
+  --text-base: 0.875rem;
+  --text-lg: 0.9375rem;
+  --text-xl: 1rem;
+  --text-2xl: 1.125rem;
+  --text-3xl: 1.5rem;
+  --text-4xl: 1.625rem;
+  --text-5xl: 2.0625rem;
+  --text-6xl: 3.625rem;
 }
 
 @layer base {
   :root {
-    /* #F7F2E6 cream */
-    --background: 42 52% 94%;
-    /* #091717 near-black — all body text */
-    --foreground: 180 44% 6%;
-    /* #FCFBF8 very light warm cream cards — never pure white */
-    --card: 42 52% 98%;
-    --card-foreground: 180 44% 6%;
-    --popover: 42 52% 98%;
-    --popover-foreground: 180 44% 6%;
-    /* #114F56 dark teal primary — 8.26:1 on cream (WCAG AAA) */
-    --primary: 186 67% 20%;
-    --primary-foreground: 42 52% 94%;
-    /* subtle warm-neutral secondary (not saturated teal) */
-    --secondary: 185 12% 91%;
-    --secondary-foreground: 180 44% 6%;
-    /* barely-teal muted — tabs list bg, hover states */
-    --muted: 185 10% 93%;
-    /* #114F56 for secondary/placeholder text — 8.26:1 on cream (WCAG AAA) */
-    --muted-foreground: 186 67% 20%;
-    --accent-shadcn: 186 67% 20%;
-    --accent-foreground: 42 52% 94%;
-    --destructive: 0 72% 51%;
-    /* #3FA8B2 mid teal border — 3.02:1 on cream (WCAG AAA UI) */
-    --border-shadcn: 184 50% 47%; /* AAA: 3.02:1 */
-    --input: 184 50% 47%; /* AAA: 3.02:1 */
-    --ring: 186 67% 20%;
+    /* #F2F2F2 neutral gray */
+    --background: 0 0% 95%;
+    /* Una #090E17 */
+    --foreground: 219 44% 6%;
+    --card: 0 0% 100%;
+    --card-foreground: 219 44% 6%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 219 44% 6%;
+    /* Iara #0B6377 */
+    --primary: 191 83% 25%;
+    --primary-foreground: 0 0% 95%;
+    /* #E7E7E7 */
+    --secondary: 0 0% 91%;
+    --secondary-foreground: 219 44% 6%;
+    /* #ECECEC */
+    --muted: 0 0% 93%;
+    /* Omi #1A6872 */
+    --muted-foreground: 187 63% 27%;
+    --accent-shadcn: 191 83% 25%;
+    --accent-foreground: 0 0% 95%;
+    /* Urucum #C72211 */
+    --destructive: 6 84% 42%;
+    /* Mara #2CA0AB — ~4.5:1 AAA UI on #F2F2F2 */
+    --border-shadcn: 185 59% 42%;
+    --input: 185 59% 42%;
+    --ring: 191 83% 25%;
     --radius: 0.5rem;
   }
 }
 
 :root {
-  --text: #1A6872;
-  --text-h: #091717;
-  --bg: #F7F2E6;
-  --border: #92DCE2;
-  --code-bg: #DEF7F9;
-  --accent: #0B717F;
-  --accent-bg: rgba(11, 113, 127, 0.08);
-  --accent-border: rgba(11, 113, 127, 0.25);
+  /* Inline brand tokens */
+  --text: #1A6872;       /* Omi */
+  --text-h: #090E17;     /* Una */
+  --bg: #F2F2F2;
+  --border: #92DCE2;     /* Maré */
+  --code-bg: #DEF7F9;    /* Orvalho */
+  --accent: #0B6377;     /* Iara */
+  --accent-bg: rgba(11, 99, 119, 0.08);
+  --accent-border: rgba(11, 99, 119, 0.25);
   --social-bg: rgba(222, 247, 249, 0.5);
   --shadow:
-    rgba(11, 113, 127, 0.12) 0 10px 15px -3px, rgba(11, 113, 127, 0.06) 0 4px 6px -2px;
+    rgba(11, 99, 119, 0.12) 0 10px 15px -3px, rgba(11, 99, 119, 0.06) 0 4px 6px -2px;
+
+  /* Named brand tokens */
+  --iara: #0B6377;
+  --una: #090E17;
+  --alva: #77C5D5;
+  --orvalho: #DEF7F9;
+  --mare: #92DCE2;
+  --jala: #35BDC8;
+  --mara: #2CA0AB;
+  --omi: #1A6872;
+  --pego: #114F56;
+  --ibu: #0B363C;
+  --barro: #8B3D17;
+  --mel: #9B6C22;
+  --mata: #707C36;
+  --jambo: #BF505C;
+  --brasa: #DD560D;
+  --urucum: #C72211;
+
+  /* Base gray scale */
+  --gray-0: #000000;
+  --gray-950: #101010;
+  --gray-900: #202020;
+  --gray-800: #303030;
+  --gray-700: #484848;
+  --gray-600: #5E5E5E;
+  --gray-400: #A4A4A4;
+  --gray-300: #BCBCBC;
+  --gray-200: #D4D4D4;
+  --gray-100: #E7E7E7;
+  --gray-50: #F2F2F2;
 
   --sans: 'Instrument Sans', system-ui, sans-serif;
   --heading: 'Instrument Serif', Georgia, serif;
   --mono: 'Space Mono', ui-monospace, Consolas, monospace;
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
+  font: 16px/150% var(--sans);
+  letter-spacing: normal;
   color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
+  /* color/background removed: each section controls its own via Tailwind utilities.
+     Setting them at :root made unlayered CSS win the cascade over @layer utilities,
+     causing text to inherit pale Maré (#92DCE2) when the OS was in dark mode,
+     overriding text-[#090E17] classes on accordion triggers etc. */
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -95,41 +209,42 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #92DCE2;
-    --text-h: #DEF7F9;
-    --bg: #091717;
-    --border: #1A6872;
-    --code-bg: #0B363C;
-    --accent: #35BDC8;
+    --text: #92DCE2;      /* Maré */
+    --text-h: #DEF7F9;    /* Orvalho */
+    --bg: #090E17;        /* Una */
+    --border: #1A6872;    /* Omi */
+    --code-bg: #0B363C;   /* Ibu */
+    --accent: #35BDC8;    /* Jala */
     --accent-bg: rgba(53, 189, 200, 0.12);
     --accent-border: rgba(53, 189, 200, 0.3);
     --social-bg: rgba(11, 54, 60, 0.5);
     --shadow:
       rgba(0, 0, 0, 0.5) 0 10px 15px -3px, rgba(0, 0, 0, 0.3) 0 4px 6px -2px;
 
-    /* #091717 dark teal */
-    --background: 180 44% 6%;
-    --foreground: 42 52% 94%;
-    /* between #091717 and #0B363C */
-    --card: 187 69% 10%;
-    --card-foreground: 42 52% 94%;
-    --popover: 187 69% 10%;
-    --popover-foreground: 42 52% 94%;
-    /* #35BDC8 bright teal for dark bg */
+    /* Una #090E17 */
+    --background: 219 44% 6%;
+    --foreground: 0 0% 95%;
+    /* slightly lighter than Una */
+    --card: 219 44% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 219 44% 10%;
+    --popover-foreground: 0 0% 95%;
+    /* Jala #35BDC8 */
     --primary: 185 58% 50%;
-    --primary-foreground: 180 44% 6%;
-    /* #0B363C deep teal */
+    --primary-foreground: 219 44% 6%;
+    /* Ibu #0B363C */
     --secondary: 187 69% 14%;
     --secondary-foreground: 184 69% 92%;
     --muted: 187 69% 14%;
-    /* #92DCE2 readable on dark */
+    /* Maré #92DCE2 */
     --muted-foreground: 184 55% 73%;
     --accent-shadcn: 185 58% 50%;
-    --accent-foreground: 180 44% 6%;
-    --destructive: 0 62% 31%;
-    /* #207F8C border — 3.02:1 on #091717 (WCAG AAA UI) */
-    --border-shadcn: 186 62% 34%; /* AAA: 3.02:1 */
-    --input: 186 62% 34%; /* AAA: 3.02:1 */
+    --accent-foreground: 219 44% 6%;
+    /* Urucum dark variant */
+    --destructive: 6 84% 35%;
+    /* Iara-tinted mid-tone border */
+    --border-shadcn: 191 70% 34%;
+    --input: 191 70% 34%;
     --ring: 185 58% 50%;
   }
 
@@ -158,26 +273,29 @@ body {
   font-weight: 500;
 }
 
+/* h1/h2 color is intentionally NOT set here.
+   Each section sets it inline via style={{ color }} or Tailwind text-[#xxx].
+   Setting it at the tag level made it win the cascade against Tailwind utilities,
+   producing invisible headings in light variants when the OS was in dark mode. */
 h1,
 h2 {
   font-family: var(--heading);
   font-weight: 500;
-  color: var(--text-h);
 }
 
 h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
+  font-size: var(--text-6xl);
+  letter-spacing: var(--tracking-tight);
   margin: 32px 0;
   @media (max-width: 1024px) {
-    font-size: 36px;
+    font-size: var(--text-5xl);
     margin: 20px 0;
   }
 }
 h2 {
-  font-size: 24px;
+  font-size: var(--text-3xl);
   line-height: 118%;
-  letter-spacing: -0.24px;
+  letter-spacing: var(--tracking-snug);
   margin: 0 0 8px;
   @media (max-width: 1024px) {
     font-size: 20px;

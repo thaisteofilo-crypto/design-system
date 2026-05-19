@@ -10,7 +10,7 @@ function Checkbox({ className, ...props }: CheckboxPrimitive.Root.Props) {
     <CheckboxPrimitive.Root
       data-slot="checkbox"
       className={cn(
-        "peer relative flex size-4 shrink-0 items-center justify-center rounded-[4px] border border-[#1A6872] bg-background transition-colors outline-none group-has-disabled/field:opacity-50 after:absolute after:-inset-x-3.5 after:-inset-y-3.5 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 aria-invalid:aria-checked:border-primary dark:border-input dark:bg-input/30 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 data-checked:border-primary data-checked:bg-primary data-checked:text-primary-foreground dark:data-checked:bg-primary",
+        "peer relative flex size-4 shrink-0 items-center justify-center rounded-[4px] border border-[#1A6872] bg-[#F2F2F2] transition-colors outline-none group-has-disabled/field:opacity-50 after:absolute after:-inset-x-3.5 after:-inset-y-3.5 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-[#C72211] aria-invalid:ring-3 aria-invalid:ring-[#C72211]/25 aria-invalid:aria-checked:border-[#0B6377] dark:border-[#35BDC8] dark:bg-[#0B363C] data-checked:border-[#0B6377] data-checked:bg-[#0B6377] data-checked:text-[#F2F2F2] dark:data-checked:border-[#35BDC8] dark:data-checked:bg-[#35BDC8] dark:data-checked:text-[#090E17]",
         className
       )}
       {...props}

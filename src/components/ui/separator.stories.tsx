@@ -70,6 +70,27 @@ export const InNavigation: Story = {
   ),
 }
 
+/**
+ * By default, Separator is decorative (role="none") and hidden from screen readers.
+ * Pass decorative={false} to expose role="separator" to assistive technology,
+ * which is appropriate when the separator has semantic meaning (e.g., between major sections).
+ */
+export const SemanticSeparator: Story = {
+  render: () => (
+    <div className="flex flex-col gap-4 w-72">
+      <section aria-labelledby="personal-heading">
+        <h2 id="personal-heading" className="font-medium text-sm">Personal information</h2>
+        <p className="text-xs text-muted-foreground">Name, email, avatar</p>
+      </section>
+      <Separator decorative={false} aria-label="Section divider" />
+      <section aria-labelledby="notif-heading">
+        <h2 id="notif-heading" className="font-medium text-sm">Notifications</h2>
+        <p className="text-xs text-muted-foreground">Choose what you hear about</p>
+      </section>
+    </div>
+  ),
+}
+
 export const BetweenContent: Story = {
   render: () => (
     <div className="flex flex-col gap-4 w-72">

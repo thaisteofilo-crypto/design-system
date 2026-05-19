@@ -114,7 +114,7 @@ export const StatCards: Story = {
             <CardTitle className="text-2xl">{stat.value}</CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-xs text-green-600">{stat.change} this month</p>
+            <p className="text-xs text-mata">{stat.change} this month</p>
           </CardContent>
         </Card>
       ))}

@@ -11,7 +11,7 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const Default: Story = {
+export const Light: Story = {
   args: {
     badge: 'Novidade',
     title: 'Construa produtos digitais com',
@@ -40,21 +40,7 @@ export const Dark: Story = {
   },
 }
 
-export const Glass: Story = {
-  args: {
-    badge: 'Lançamento',
-    title: 'Design que escala com',
-    titleHighlight: 'seu produto',
-    description:
-      'Cada componente foi projetado para funcionar em qualquer contexto — de landing pages a dashboards complexos.',
-    primaryCta: { label: 'Explorar componentes', href: '#' },
-    secondaryCta: { label: 'Falar com o time', href: '#' },
-    variant: 'glass',
-    align: 'center',
-  },
-}
-
-export const AlignLeft: Story = {
+export const LightAlignLeft: Story = {
   args: {
     badge: 'Para equipes de produto',
     title: 'Entregue features com',
@@ -66,5 +52,30 @@ export const AlignLeft: Story = {
     secondaryCta: { label: 'Agendar demo', href: '#' },
     variant: 'light',
     align: 'left',
+  },
+}
+
+export const DarkAlignLeft: Story = {
+  args: {
+    badge: 'Lançamento',
+    title: 'Design que escala com',
+    titleHighlight: 'seu produto',
+    description:
+      'Cada componente foi projetado para funcionar em qualquer contexto — de landing pages a dashboards complexos.',
+    primaryCta: { label: 'Explorar componentes', href: '#' },
+    secondaryCta: { label: 'Falar com o time', href: '#' },
+    variant: 'dark',
+    align: 'left',
+  },
+}
+
+export const MinimalNoSubtitle: Story = {
+  args: {
+    title: 'Componentes prontos para produção',
+    description:
+      'Instale, configure e comece a construir. Sem configuração de build, sem horas perdidas em setup.',
+    primaryCta: { label: 'Ver componentes', href: '#' },
+    variant: 'light',
+    align: 'center',
   },
 }

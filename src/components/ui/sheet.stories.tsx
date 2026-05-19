@@ -29,9 +29,9 @@ export const Default: Story = {
   render: () => (
     <Sheet>
       <SheetTrigger render={<Button>Open sheet</Button>} />
-      <SheetContent>
+      <SheetContent aria-labelledby="sheet-title-default">
         <SheetHeader>
-          <SheetTitle>Edit profile</SheetTitle>
+          <SheetTitle id="sheet-title-default">Edit profile</SheetTitle>
           <SheetDescription>
             Make changes to your profile here. Click save when you're done.
           </SheetDescription>
@@ -101,6 +101,39 @@ export const TopSide: Story = {
         <SheetFooter className="pt-0">
           <SheetClose render={<Button variant="outline" size="sm">Dismiss</Button>} />
           <Button size="sm">Learn more</Button>
+        </SheetFooter>
+      </SheetContent>
+    </Sheet>
+  ),
+}
+
+/**
+ * Keyboard navigation:
+ * - Enter / Space on the trigger opens the sheet.
+ * - Tab cycles focus through interactive elements inside (focus trap).
+ * - Shift+Tab cycles in reverse.
+ * - Escape closes the sheet and returns focus to the trigger.
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <Sheet>
+      <SheetTrigger render={<Button>Open sheet (try Esc to close)</Button>} />
+      <SheetContent aria-labelledby="kbd-sheet-title">
+        <SheetHeader>
+          <SheetTitle id="kbd-sheet-title">Keyboard accessible sheet</SheetTitle>
+          <SheetDescription>
+            Focus is trapped. Tab cycles through elements. Escape closes.
+          </SheetDescription>
+        </SheetHeader>
+        <div className="px-4 flex flex-col gap-4">
+          <div className="flex flex-col gap-1.5">
+            <Label htmlFor="kbd-sheet-field">Name</Label>
+            <Input id="kbd-sheet-field" placeholder="Tab cycles here" />
+          </div>
+        </div>
+        <SheetFooter>
+          <SheetClose render={<Button variant="outline">Cancel</Button>} />
+          <Button>Save</Button>
         </SheetFooter>
       </SheetContent>
     </Sheet>

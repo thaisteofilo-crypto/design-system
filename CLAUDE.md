@@ -27,73 +27,132 @@ npm run dev         → app Vite em localhost:5173
 
 ## Marca e Cores
 
-### Paleta principal
+### Cores de marca principais
+| Nome | Hex | Uso |
+|---|---|---|
+| Iara | `#0B6377` | Primary — botões, ícones, links (light mode) |
+| Una | `#090E17` | Dark background — fundo seções dark |
+| Alva | `#77C5D5` | Teal claro — destaques, accent suave |
+
+### Tons da marca (escala teal)
+| Nome | Hex | Uso |
+|---|---|---|
+| Orvalho | `#DEF7F9` | Subtitle light, foreground suave dark |
+| Maré | `#92DCE2` | Muted text dark (11:1), bordas light |
+| Jala | `#35BDC8` | Botão primário dark, stats |
+| Mara | `#2CA0AB` | Hover botão dark |
+| Omi | `#1A6872` | Muted text light, bordas dark |
+| Pego | `#114F56` | Border token |
+| Ibu | `#0B363C` | Card/secondary bg dark |
+
+### Cores secundárias
+| Nome | Hex | Uso |
+|---|---|---|
+| Barro | `#8B3D17` | Rust / laranja escuro |
+| Mel | `#9B6C22` | Âmbar / dourado |
+| Mata | `#707C36` | Verde oliva |
+| Jambo | `#BF505C` | Rosa / vermelho |
+| Brasa | `#DD560D` | Laranja vivo |
+| Urucum | `#C72211` | Erros críticos, destructive, alerts |
+
+### Base (escala de cinza neutro)
 ```
-#0B717F  primary teal          (botões, ícones, links — light mode)
-#091717  dark background       (fundo seções dark, quase preto)
-#F7F2E6  cream background      (fundo seções light, foreground em dark)
+#000000  gray-0
+#101010  gray-950
+#202020  gray-900
+#303030  gray-800
+#484848  gray-700
+#5E5E5E  gray-600
+#A4A4A4  gray-400
+#BCBCBC  gray-300
+#D4D4D4  gray-200
+#E7E7E7  gray-100
+#F2F2F2  gray-50    ← fundo light mode
+#ffffff  white
 ```
 
-### Tons teal
-```
-#DEF7F9  muito claro    (subtitle em light, foreground suave em dark)
-#92DCE2  claro          (muted text em dark • 11:1 contraste, bordas light)
-#35BDC8  médio claro    (botão primário em dark, valores de stats)
-#2CA0AB  médio          (hover botão dark)
-#1A6872  médio escuro   (muted text light, bordas dark)
-#114F56  escuro         (border token dark)
-#0B363C  muito escuro   (card/secondary bg em dark)
-```
-
-### Cores secundárias (usadas em paletas rotativas de ícones, avatares, stats, pricing)
-```
-#C0392B  sangue / crimson  (erros críticos, destructive, alerts)
-#8B3D17  rust/laranja escuro
-#9B6C22  âmbar/dourado
-#707C36  verde oliva
-#BF505C  rosa/vermelho
-#DD560D  laranja vivo
-```
-
-Paletas rotativas nos componentes de seção:
+### Paletas rotativas nos componentes de seção
 ```tsx
-ICON_PALETTE   = [#0B717F, #8B3D17, #9B6C22, #707C36, #C0392B, #BF505C, #DD560D]
-AVATAR_PALETTE = [#0B717F, #8B3D17, #9B6C22, #C0392B, #707C36, #BF505C, #DD560D]
-PLAN_ACCENTS   = [#0B717F, #8B3D17, #C0392B, #707C36, #9B6C22]
-STAT_COLORS_LIGHT = [#0B717F, #8B3D17, #C0392B, #707C36, #9B6C22, #DD560D]
-STAT_COLORS_DARK  = [#35BDC8, #DD560D, #92DCE2, #9B6C22, #BF505C, #C0392B]
+ICON_PALETTE   = [#0B6377, #8B3D17, #9B6C22, #707C36, #C72211, #BF505C, #DD560D]
+AVATAR_PALETTE = [#0B6377, #8B3D17, #9B6C22, #C72211, #707C36, #BF505C, #DD560D]
+PLAN_ACCENTS   = [#0B6377, #8B3D17, #C72211, #707C36, #9B6C22]
+STAT_COLORS_LIGHT = [#0B6377, #8B3D17, #C72211, #707C36, #9B6C22, #DD560D]
+STAT_COLORS_DARK  = [#35BDC8, #DD560D, #92DCE2, #9B6C22, #BF505C, #C72211]
 ```
 
 ### CSS tokens Tailwind (HSL) — em `src/index.css`
 Light mode (`@layer base :root`):
-- `--primary: 186 67% 20%` (#114F56 — 8.26:1 AAA on cream)
-- `--background: 42 52% 94%`
-- `--muted-foreground: 186 67% 20%` (#114F56 — 8.26:1 AAA on cream)
-- `--border-shadcn: 184 50% 47%` (#3FA8B2 — 3.02:1 AAA UI on cream)
+- `--primary: 191 83% 25%` (Iara #0B6377)
+- `--background: 0 0% 100%` (#FFFFFF — branco)
+- `--muted-foreground: 187 57% 20%` (Pego #114F56 — 8.5:1 AAA sobre branco)
+- `--border-shadcn: 191 83% 25%` (Iara #0B6377 — 6.3:1 visível sobre branco)
 
 Dark mode (`@media (prefers-color-scheme: dark)`):
-- `--primary: 185 58% 50%` (#35BDC8 — 7.86:1 AAA on #091717)
-- `--background: 180 44% 6%`
-- `--muted-foreground: 184 55% 73%` (#92DCE2 — 11.48:1 AAA on #091717)
-- `--border-shadcn: 186 62% 34%` (#207F8C — 3.02:1 AAA UI on #091717)
+- `--primary: 185 58% 50%` (Jala #35BDC8)
+- `--background: 0 0% 0%` (#000000 — preto)
+- `--muted-foreground: 184 55% 73%` (Maré #92DCE2)
+- `--border-shadcn: 185 58% 50%` (Jala #35BDC8 — 9.4:1 visível sobre preto)
 
 ### Padrão de cores inline (seções)
-Nunca usar `#000`, `#fff`, `bg-black`, `bg-white` no design system.
+Backgrounds de seção: `bg-white` (light) e `bg-black` (dark). Nunca cinza de fundo.
+Cores da marca e secundárias: apenas em componentes interativos, ícones, badges, destaques.
+
 ```
-light bg         bg-[#F7F2E6]
-dark bg          bg-[#091717]
-heading light    text-[#091717]
-heading dark     text-[#F7F2E6]
-body light       text-[#091717]          (near-black — legibilidade máxima)
-body dark        text-[#DEF7F9]          (quase branco — alta legibilidade)
-muted light      text-[#091717]/75       (near-black com opacidade — 7.5:1 AAA)
-muted dark       text-[#92DCE2]          (teal claro — 10.2:1 contraste)
-border light     border-[#92DCE2]
-border dark      border-[#1A6872]
-btn primary lgt  bg-[#0B717F] text-[#F7F2E6] hover:bg-[#1A6872]
-btn primary drk  bg-[#35BDC8] text-[#091717] hover:bg-[#2CA0AB]
-btn outline lgt  border-[#92DCE2] text-[#0B717F] hover:bg-[#DEF7F9]
-btn outline drk  border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30
+── LIGHT MODE (bg-white / #FFFFFF) ───────────────────────────────────────────
+section bg       bg-white                              (#FFFFFF)
+card bg          bg-[#F2F2F2]                          (gray-50 — distinguível do branco)
+heading          text-[#090E17]                        (19.8:1 AAA ✓)
+body text        text-[#090E17]                        (19.8:1 AAA ✓)
+muted/subtitle   text-[#114F56]                        (Pego — 8.5:1 AAA ✓)
+link/accent      text-[#0B6377]                        (Iara — 6.3:1 AA ✓)
+border (UI)      border-[#0B6377]                      (Iara — 6.3:1 ✓, visível sobre branco)
+border (subtle)  border-[#1A6872]                      (Omi — 5.97:1 ✓)
+pill/badge bg    bg-[#DEF7F9] border border-[#0B6377]  (Orvalho + Iara border)
+input bg         bg-[#F2F2F2] border-[#0B6377]
+btn primary      bg-[#0B6377] text-white hover:bg-[#114F56]   (Iara → Pego hover)
+btn outline      border-[#0B6377] text-[#0B6377] hover:bg-[#DEF7F9]
+btn outline txt  (nunca border-[#92DCE2] no light — ratio 1.75:1 sobre branco ✗)
+
+── DARK MODE (bg-black / #000000) ────────────────────────────────────────────
+section bg       bg-black                              (#000000)
+card bg          bg-[#0B363C]                          (Ibu — dark teal, distinguível do preto)
+heading          text-[#F2F2F2]                        (18.9:1 AAA ✓)
+body text        text-[#DEF7F9]                        (Orvalho — 17.7:1 AAA ✓)
+muted/subtitle   text-[#92DCE2]                        (Maré — 13.5:1 AAA ✓)
+link/accent      text-[#35BDC8]                        (Jala — 9.4:1 AAA ✓)
+border (UI)      border-[#35BDC8]                      (Jala — 9.4:1 ✓, visível sobre preto)
+border (subtle)  border-[#1A6872]                      (Omi — 3.5:1 ✓)
+pill/badge bg    bg-[#0B363C] border border-[#35BDC8] text-[#DEF7F9]
+input bg         bg-[#0B363C] border-[#35BDC8]
+btn primary      bg-[#35BDC8] text-black hover:bg-[#2CA0AB]
+btn outline      border-[#35BDC8] text-[#DEF7F9] hover:bg-[#1A6872]/30
+
+── REGRAS ABSOLUTAS ───────────────────────────────────────────────────────────
+✗ NUNCA border-[#92DCE2] em light mode (ratio 1.75:1 sobre branco — invisível)
+✗ NUNCA text-[#090E17]/75 como muted (pode cair < 4.5:1) — use #114F56 sólido
+✗ NUNCA bg-[#F2F2F2] como section bg — é exclusivo de card/input sobre bg-white
+✓ SEMPRE inline style nos headings: style={{ color: "#090E17" }} (light) / "#F2F2F2" (dark)
+```
+
+### Tailwind utilities disponíveis (via @theme)
+```tsx
+bg-iara / text-iara          #0B6377
+bg-una / text-una            #090E17
+bg-alva / text-alva          #77C5D5
+bg-orvalho / text-orvalho    #DEF7F9
+bg-mare / text-mare          #92DCE2
+bg-jala / text-jala          #35BDC8
+bg-mara / text-mara          #2CA0AB
+bg-omi / text-omi            #1A6872
+bg-pego / text-pego          #114F56
+bg-ibu / text-ibu            #0B363C
+bg-barro / text-barro        #8B3D17
+bg-mel / text-mel            #9B6C22
+bg-mata / text-mata          #707C36
+bg-jambo / text-jambo        #BF505C
+bg-brasa / text-brasa        #DD560D
+bg-urucum / text-urucum      #C72211
+bg-gray-50 → bg-gray-950     #F2F2F2 → #101010
 ```
 
 ---
@@ -150,7 +209,7 @@ src/
 
 | Componente | Arquivo | Notas |
 |---|---|---|
-| Button | button.tsx | `rounded-full` (pill), variants: default/outline/secondary/ghost/destructive/link |
+| Button | button.tsx | `rounded-lg` (8px), variants: default/outline/secondary/ghost/destructive/link |
 | Badge | badge.tsx | |
 | Card | card.tsx | |
 | GlassCard | glass-card.tsx | variants: frosted/dark/black, blur: sm/md/lg/xl |
@@ -222,8 +281,8 @@ Componentes afetados: Slider, Separator, Tabs, ScrollArea, ToggleGroup.
 ### 4. Tailwind v4 — sem `tailwind.config.js`
 Tokens definidos via `@theme {}` em `src/index.css`. Não criar arquivo de config.
 
-### 5. Botões são sempre pill
-`rounded-full` no base do `buttonVariants`. Não reverter para `rounded-lg`.
+### 5. Botões usam rounded-lg (8px)
+`rounded-lg` no base do `buttonVariants`. Não usar `rounded-full` (pill) nem `rounded-xl` em botões.
 
 ---
 

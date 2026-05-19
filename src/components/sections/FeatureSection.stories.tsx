@@ -5,7 +5,6 @@ import {
   BarChart2,
   Layers,
   Globe,
-  Lock,
   Code2,
   Cpu,
 } from 'lucide-react'
@@ -70,7 +69,8 @@ const features6 = [
   {
     icon: Layers,
     title: 'Multi-tenant',
-    description: 'Isole dados por cliente com workspaces dedicados e permissões granulares.',
+    description:
+      'Isole dados por cliente com workspaces dedicados e permissões granulares.',
   },
   {
     icon: Globe,
@@ -80,11 +80,12 @@ const features6 = [
   {
     icon: Cpu,
     title: 'Edge computing',
-    description: 'Execute lógica de negócio na borda da rede, mais perto do usuário.',
+    description:
+      'Execute lógica de negócio na borda da rede, mais perto do usuário.',
   },
 ]
 
-export const CardsGrid: Story = {
+export const CardsLight: Story = {
   args: {
     badge: 'Funcionalidades',
     title: 'Tudo que seu produto precisa',
@@ -92,21 +93,47 @@ export const CardsGrid: Story = {
       'De infraestrutura a experiência do usuário, temos os blocos de construção certos para escalar com confiança.',
     features: features3,
     columns: 3,
-    variant: 'cards',
+    layout: 'cards',
+    variant: 'light',
   },
 }
 
-export const Minimal: Story = {
+export const CardsDark: Story = {
+  args: {
+    badge: 'Funcionalidades',
+    title: 'Tudo que seu produto precisa',
+    subtitle:
+      'De infraestrutura a experiência do usuário, temos os blocos de construção certos para escalar com confiança.',
+    features: features3,
+    columns: 3,
+    layout: 'cards',
+    variant: 'dark',
+  },
+}
+
+export const MinimalLight: Story = {
   args: {
     badge: 'Por que nos escolher',
     title: 'Simples de integrar, poderoso para crescer',
     features: features6,
     columns: 2,
-    variant: 'minimal',
+    layout: 'minimal',
+    variant: 'light',
   },
 }
 
-export const Numbered: Story = {
+export const MinimalDark: Story = {
+  args: {
+    badge: 'Por que nos escolher',
+    title: 'Simples de integrar, poderoso para crescer',
+    features: features6,
+    columns: 2,
+    layout: 'minimal',
+    variant: 'dark',
+  },
+}
+
+export const NumberedLight: Story = {
   args: {
     title: 'Como funciona',
     subtitle: 'Três passos para colocar seu produto no ar.',
@@ -131,16 +158,59 @@ export const Numbered: Story = {
       },
     ],
     columns: 3,
-    variant: 'numbered',
+    layout: 'numbered',
+    variant: 'light',
   },
 }
 
-export const FourColumns: Story = {
+export const NumberedDark: Story = {
+  args: {
+    title: 'Como funciona',
+    subtitle: 'Três passos para colocar seu produto no ar.',
+    features: [
+      {
+        icon: Code2,
+        title: 'Conecte seu repositório',
+        description:
+          'Importe do GitHub, GitLab ou Bitbucket. Detectamos o framework automaticamente e configuramos o build.',
+      },
+      {
+        icon: Zap,
+        title: 'Configure em minutos',
+        description:
+          'Defina variáveis de ambiente, domínios e integrações pelo painel — sem YAML, sem dor de cabeça.',
+      },
+      {
+        icon: BarChart2,
+        title: 'Monitore e itere',
+        description:
+          'Acompanhe logs, métricas e alertas em tempo real. Faça rollback com um clique se algo der errado.',
+      },
+    ],
+    columns: 3,
+    layout: 'numbered',
+    variant: 'dark',
+  },
+}
+
+export const FourColumnsLight: Story = {
   args: {
     badge: 'Infraestrutura',
     title: 'Construído para escala',
     features: features4,
     columns: 4,
-    variant: 'cards',
+    layout: 'cards',
+    variant: 'light',
+  },
+}
+
+export const FourColumnsDark: Story = {
+  args: {
+    badge: 'Infraestrutura',
+    title: 'Construído para escala',
+    features: features4,
+    columns: 4,
+    layout: 'cards',
+    variant: 'dark',
   },
 }

@@ -37,13 +37,13 @@ export const Outline: Story = {
 export const Sizes: Story = {
   render: () => (
     <div className="flex items-center gap-2">
-      <Toggle size="sm" aria-label="Small">
+      <Toggle size="sm" aria-label="Toggle bold — small">
         <Bold />
       </Toggle>
-      <Toggle size="default" aria-label="Default">
+      <Toggle size="default" aria-label="Toggle bold — default">
         <Bold />
       </Toggle>
-      <Toggle size="lg" aria-label="Large">
+      <Toggle size="lg" aria-label="Toggle bold — large">
         <Bold />
       </Toggle>
     </div>

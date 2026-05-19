@@ -1,5 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { Progress, ProgressLabel, ProgressValue } from '@/components/ui/progress'
+// ProgressLabel and ProgressValue are re-exported from progress.tsx
+// This import ensures the accessible story below compiles correctly.
 
 const meta: Meta<typeof Progress> = {
   title: 'Design System/UI/Progress',
@@ -45,7 +47,7 @@ export const WithLabel: Story = {
     <div className="w-72">
       <Progress value={45} aria-label="Upload de arquivos">
         <ProgressLabel>Uploading files</ProgressLabel>
-        <ProgressValue>{(value: number | null) => `${value ?? 0}%`}</ProgressValue>
+        <ProgressValue>{(_formattedValue: string | null, value: number | null) => `${value ?? 0}%`}</ProgressValue>
       </Progress>
     </div>
   ),
@@ -62,7 +64,7 @@ export const MultipleSteps: Story = {
       ].map((item) => (
         <Progress key={item.label} value={item.value} aria-label={item.label}>
           <ProgressLabel>{item.label}</ProgressLabel>
-          <ProgressValue>{(value: number | null) => `${value ?? 0}%`}</ProgressValue>
+          <ProgressValue>{(_formattedValue: string | null, value: number | null) => `${value ?? 0}%`}</ProgressValue>
         </Progress>
       ))}
     </div>
@@ -75,4 +77,40 @@ export const Indeterminate: Story = {
     className: 'w-72',
     'aria-label': 'Carregando',
   },
+}
+
+/**
+ * WCAG 2.1 SC 4.1.2 — Progress bars must have an accessible name and expose
+ * current value to AT. @base-ui/react/progress renders role="progressbar",
+ * aria-valuenow, aria-valuemin, and aria-valuemax automatically.
+ * Always supply aria-label (or aria-labelledby) for the readable name.
+ */
+export const AccessibleProgress: Story = {
+  name: 'Accessible (WCAG 4.1.2)',
+  render: () => (
+    <div className="flex flex-col gap-6 w-72">
+      <div>
+        <p className="text-xs font-mono text-[#1A6872] mb-2">
+          role="progressbar" + aria-label + aria-valuenow
+        </p>
+        <Progress
+          value={68}
+          aria-label="Progresso de instalação: 68 de 100"
+        >
+          <ProgressLabel>Instalando pacotes</ProgressLabel>
+          <ProgressValue>
+            {(_fmt: string | null, v: number | null) => `${v ?? 0}%`}
+          </ProgressValue>
+        </Progress>
+      </div>
+      <div>
+        <p className="text-xs font-mono text-[#1A6872] mb-2">
+          Indeterminate — aria-valuenow omitido automaticamente
+        </p>
+        <Progress value={null} aria-label="Verificando dependências">
+          <ProgressLabel>Verificando...</ProgressLabel>
+        </Progress>
+      </div>
+    </div>
+  ),
 }

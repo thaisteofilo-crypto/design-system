@@ -44,7 +44,7 @@ function TableFooter({ className, ...props }: React.ComponentProps<"tfoot">) {
     <tfoot
       data-slot="table-footer"
       className={cn(
-        "border-t bg-primary/5 font-medium [&>tr]:last:border-b-0",
+        "border-t border-[#0B6377] dark:border-[#35BDC8] bg-[#DEF7F9]/40 dark:bg-[#0B363C]/40 font-medium text-[#090E17] dark:text-[#F2F2F2] [&>tr]:last:border-b-0",
         className
       )}
       {...props}
@@ -57,7 +57,7 @@ function TableRow({ className, ...props }: React.ComponentProps<"tr">) {
     <tr
       data-slot="table-row"
       className={cn(
-        "border-b transition-colors hover:bg-primary/5 has-aria-expanded:bg-primary/5 data-[state=selected]:bg-primary/10",
+        "border-b border-[#0B6377] dark:border-[#35BDC8] transition-colors hover:bg-[#DEF7F9]/50 dark:hover:bg-[#0B363C]/40 has-aria-expanded:bg-[#DEF7F9]/50 dark:has-aria-expanded:bg-[#0B363C]/40 data-[state=selected]:bg-[#DEF7F9] dark:data-[state=selected]:bg-[#0B363C]",
         className
       )}
       {...props}
@@ -71,7 +71,7 @@ function TableHead({ className, ...props }: React.ComponentProps<"th">) {
       data-slot="table-head"
       scope="col"
       className={cn(
-        "h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-muted-foreground [&:has([role=checkbox])]:pr-0",
+        "h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-[#090E17] dark:text-[#F2F2F2] [&:has([role=checkbox])]:pr-0",
         className
       )}
       {...props}
@@ -84,7 +84,7 @@ function TableCell({ className, ...props }: React.ComponentProps<"td">) {
     <td
       data-slot="table-cell"
       className={cn(
-        "p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0",
+        "p-2 align-middle whitespace-nowrap text-[#090E17] dark:text-[#DEF7F9] [&:has([role=checkbox])]:pr-0",
         className
       )}
       {...props}
@@ -99,7 +99,7 @@ function TableCaption({
   return (
     <caption
       data-slot="table-caption"
-      className={cn("mt-4 text-sm text-muted-foreground", className)}
+      className={cn("mt-4 text-sm text-[#1A6872] dark:text-[#92DCE2]", className)}
       {...props}
     />
   )

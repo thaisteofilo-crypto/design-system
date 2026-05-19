@@ -13,12 +13,16 @@ const badgeVariants = cva(
         secondary:
           "bg-secondary text-secondary-foreground [a]:hover:bg-secondary/80",
         destructive:
-          "bg-[#7A1515] text-[#F7F2E6] focus-visible:ring-[#7A1515]/30 [a]:hover:bg-[#7A1515]/90 dark:bg-[#7A1515] dark:text-[#F7F2E6] dark:focus-visible:ring-[#7A1515]/40",
+          "bg-[#C72211] text-[#F2F2F2] focus-visible:ring-[#C72211]/30 [a]:hover:bg-[#A01D0E] dark:bg-[#C72211] dark:text-[#F2F2F2] dark:focus-visible:ring-[#C72211]/40",
+        success:
+          "bg-[#4A5724] text-[#F2F2F2] focus-visible:ring-[#4A5724]/30 [a]:hover:bg-[#3A4519] dark:bg-[#C5CC8B] dark:text-[#1A1E08] dark:focus-visible:ring-[#C5CC8B]/40",
+        warning:
+          "bg-[#7A5519] text-[#F2F2F2] focus-visible:ring-[#7A5519]/30 [a]:hover:bg-[#5E4113] dark:bg-[#E8D4A8] dark:text-[#2A1D08] dark:focus-visible:ring-[#E8D4A8]/40",
         outline:
-          "border-border text-foreground [a]:hover:bg-muted [a]:hover:text-muted-foreground",
+          "border-[#0B6377] text-[#090E17] dark:border-[#35BDC8] dark:text-[#DEF7F9] [a]:hover:bg-[#DEF7F9] dark:[a]:hover:bg-[#1A6872]/30",
         ghost:
-          "hover:bg-muted hover:text-muted-foreground dark:hover:bg-muted/50",
-        link: "text-primary underline-offset-4 hover:underline",
+          "text-[#090E17] dark:text-[#F2F2F2] hover:bg-[#DEF7F9] dark:hover:bg-[#1A6872]/30",
+        link: "text-[#0B6377] dark:text-[#35BDC8] underline-offset-4 hover:underline",
       },
     },
     defaultVariants: {

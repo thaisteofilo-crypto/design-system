@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { Textarea } from '@/components/ui/textarea'
+import { Label } from '@/components/ui/label'
 
 const meta: Meta<typeof Textarea> = {
   title: 'Design System/UI/Textarea',
@@ -59,4 +60,25 @@ export const WithRows: Story = {
     className: 'w-72',
     'aria-label': 'Feedback',
   },
+}
+
+/**
+ * WCAG 2.1 SC 1.3.1, 3.3.2 — Prefer an explicit visible <Label> over aria-label alone.
+ * This story demonstrates the recommended pattern.
+ */
+export const WithLabel: Story = {
+  name: 'With Label (WCAG 1.3.1)',
+  render: () => (
+    <div className="flex flex-col gap-1.5 w-72">
+      <Label htmlFor="textarea-feedback">
+        Your feedback <span className="text-[#C72211]" aria-hidden="true">*</span>
+        <span className="sr-only">(obrigatório)</span>
+      </Label>
+      <Textarea
+        id="textarea-feedback"
+        placeholder="Tell us what you think..."
+        aria-required="true"
+      />
+    </div>
+  ),
 }

@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { Button } from '@/components/ui/button'
-import { Mail, ChevronRight, Loader2, Trash2 } from 'lucide-react'
+import { Mail, ChevronRight, Loader2, Trash2, Settings, Search } from 'lucide-react'
 
 const meta: Meta<typeof Button> = {
   title: 'Design System/UI/Button',
@@ -95,6 +95,27 @@ export const Icon: Story = {
     'aria-label': 'Próximo',
     children: <ChevronRight className="h-4 w-4" aria-hidden="true" />,
   },
+}
+
+/** WCAG 2.1 SC 1.1.1 — Icon-only buttons MUST have an accessible name via aria-label. */
+export const IconOnly: Story = {
+  name: 'Icon Only (aria-label required)',
+  render: () => (
+    <div className="flex items-center gap-2">
+      <Button size="icon" aria-label="Configurações">
+        <Settings className="h-4 w-4" aria-hidden="true" />
+      </Button>
+      <Button size="icon" variant="outline" aria-label="Buscar">
+        <Search className="h-4 w-4" aria-hidden="true" />
+      </Button>
+      <Button size="icon" variant="ghost" aria-label="Excluir item">
+        <Trash2 className="h-4 w-4" aria-hidden="true" />
+      </Button>
+      <Button size="icon" variant="destructive" aria-label="Remover permanentemente">
+        <Trash2 className="h-4 w-4" aria-hidden="true" />
+      </Button>
+    </div>
+  ),
 }
 
 export const WithIcon: Story = {

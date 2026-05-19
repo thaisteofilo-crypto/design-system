@@ -37,7 +37,7 @@ export const Dark: Story = {
   },
 }
 
-export const Teal: Story = {
+export const LightNoBadge: Story = {
   args: {
     title: 'Sua próxima grande',
     titleHighlight: 'feature começa aqui',
@@ -45,19 +45,40 @@ export const Teal: Story = {
       'Da ideia ao deploy em horas. Componentes, infraestrutura e design system prontos para produção.',
     primaryCta: { label: 'Começar agora', href: '#' },
     secondaryCta: { label: 'Ver demo', href: '#' },
-    variant: 'teal',
+    variant: 'light',
   },
 }
 
-export const Glass: Story = {
+export const DarkNoBadge: Story = {
   args: {
-    badge: 'Novo',
     title: 'Design que',
     titleHighlight: 'impressiona',
     description:
       'Componentes com qualidade de produto final, desde o primeiro protótipo até o lançamento.',
     primaryCta: { label: 'Explorar sistema', href: '#' },
     secondaryCta: { label: 'Ver no Storybook', href: '#' },
-    variant: 'glass',
+    variant: 'dark',
+  },
+}
+
+export const LightSingleCta: Story = {
+  args: {
+    badge: 'Gratuito para sempre',
+    title: 'Instale e comece agora',
+    description:
+      'Sem configuração complexa. Um comando e seu design system está pronto para uso.',
+    primaryCta: { label: 'Ver instalação', href: '#' },
+    variant: 'light',
+  },
+}
+
+export const DarkSingleCta: Story = {
+  args: {
+    badge: 'Open source',
+    title: 'Contribua com o projeto',
+    description:
+      'O código é aberto. Abra uma issue, envie um PR ou sugira melhorias no repositório.',
+    primaryCta: { label: 'Ver no GitHub', href: '#' },
+    variant: 'dark',
   },
 }

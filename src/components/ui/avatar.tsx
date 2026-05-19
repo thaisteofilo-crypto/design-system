@@ -41,11 +41,14 @@ function AvatarImage({
 
 function AvatarFallback({
   className,
+  "aria-hidden": ariaHidden,
   ...props
 }: AvatarPrimitive.Fallback.Props) {
   return (
     <AvatarPrimitive.Fallback
       data-slot="avatar-fallback"
+      // Fallback initials are decorative when the Avatar itself has an aria-label
+      aria-hidden={ariaHidden}
       className={cn(
         "flex size-full items-center justify-center rounded-full bg-[#DEF7F9] text-sm text-[#1A6872] font-medium group-data-[size=sm]/avatar:text-xs",
         className
@@ -55,10 +58,17 @@ function AvatarFallback({
   )
 }
 
-function AvatarBadge({ className, ...props }: React.ComponentProps<"span">) {
+function AvatarBadge({
+  className,
+  "aria-label": ariaLabel,
+  ...props
+}: React.ComponentProps<"span">) {
   return (
     <span
       data-slot="avatar-badge"
+      // Status indicator: provide aria-label (e.g. "online") for screen readers.
+      // When purely decorative, pass aria-hidden="true" via props.
+      aria-label={ariaLabel}
       className={cn(
         "absolute right-0 bottom-0 z-10 inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground bg-blend-color ring-2 ring-background select-none",
         "group-data-[size=sm]/avatar:size-2 group-data-[size=sm]/avatar:[&>svg]:hidden",
@@ -71,10 +81,16 @@ function AvatarBadge({ className, ...props }: React.ComponentProps<"span">) {
   )
 }
 
-function AvatarGroup({ className, ...props }: React.ComponentProps<"div">) {
+function AvatarGroup({
+  className,
+  "aria-label": ariaLabel = "Grupo de avatares",
+  ...props
+}: React.ComponentProps<"div">) {
   return (
     <div
       data-slot="avatar-group"
+      role="group"
+      aria-label={ariaLabel}
       className={cn(
         "group/avatar-group flex -space-x-2 *:data-[slot=avatar]:ring-2 *:data-[slot=avatar]:ring-background",
         className

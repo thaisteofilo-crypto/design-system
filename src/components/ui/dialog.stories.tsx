@@ -29,10 +29,10 @@ export const Default: Story = {
   render: () => (
     <Dialog>
       <DialogTrigger render={<Button>Open dialog</Button>} />
-      <DialogContent>
+      <DialogContent aria-labelledby="dialog-title" aria-describedby="dialog-description">
         <DialogHeader>
-          <DialogTitle>Edit profile</DialogTitle>
-          <DialogDescription>
+          <DialogTitle id="dialog-title">Edit profile</DialogTitle>
+          <DialogDescription id="dialog-description">
             Update your display name and email. Changes will be reflected across
             the platform.
           </DialogDescription>
@@ -63,10 +63,10 @@ export const ConfirmDelete: Story = {
   render: () => (
     <Dialog>
       <DialogTrigger render={<Button variant="destructive">Delete project</Button>} />
-      <DialogContent>
+      <DialogContent aria-labelledby="confirm-title" aria-describedby="confirm-description">
         <DialogHeader>
-          <DialogTitle>Delete project</DialogTitle>
-          <DialogDescription>
+          <DialogTitle id="confirm-title">Delete project</DialogTitle>
+          <DialogDescription id="confirm-description">
             This action cannot be undone. All data associated with this project
             will be permanently removed from our servers.
           </DialogDescription>
@@ -84,10 +84,10 @@ export const WithoutCloseButton: Story = {
   render: () => (
     <Dialog>
       <DialogTrigger render={<Button variant="outline">Terms of service</Button>} />
-      <DialogContent showCloseButton={false}>
+      <DialogContent showCloseButton={false} aria-labelledby="tos-title" aria-describedby="tos-description">
         <DialogHeader>
-          <DialogTitle>Terms of service</DialogTitle>
-          <DialogDescription>
+          <DialogTitle id="tos-title">Terms of service</DialogTitle>
+          <DialogDescription id="tos-description">
             Please read and accept our terms before continuing.
           </DialogDescription>
         </DialogHeader>
@@ -104,14 +104,50 @@ export const WithoutCloseButton: Story = {
   ),
 }
 
+/**
+ * Keyboard navigation:
+ * - Enter / Space on the trigger opens the dialog.
+ * - Tab cycles focus through interactive elements inside the dialog (focus trap).
+ * - Shift+Tab cycles in reverse.
+ * - Escape closes the dialog and returns focus to the trigger.
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <Dialog>
+      <DialogTrigger render={<Button>Open dialog (try Esc to close)</Button>} />
+      <DialogContent aria-labelledby="kbd-dialog-title" aria-describedby="kbd-dialog-desc">
+        <DialogHeader>
+          <DialogTitle id="kbd-dialog-title">Keyboard accessible dialog</DialogTitle>
+          <DialogDescription id="kbd-dialog-desc">
+            Focus is trapped inside. Tab cycles through fields. Escape closes.
+          </DialogDescription>
+        </DialogHeader>
+        <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-1.5">
+            <Label htmlFor="kbd-first">First focusable field</Label>
+            <Input id="kbd-first" placeholder="Tab here first" />
+          </div>
+          <div className="flex flex-col gap-1.5">
+            <Label htmlFor="kbd-second">Second field</Label>
+            <Input id="kbd-second" placeholder="Tab here second" />
+          </div>
+        </div>
+        <DialogFooter showCloseButton>
+          <Button>Confirm</Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  ),
+}
+
 export const InviteTeamMember: Story = {
   render: () => (
     <Dialog>
       <DialogTrigger render={<Button>Invite member</Button>} />
-      <DialogContent>
+      <DialogContent aria-labelledby="invite-title" aria-describedby="invite-description">
         <DialogHeader>
-          <DialogTitle>Invite team member</DialogTitle>
-          <DialogDescription>
+          <DialogTitle id="invite-title">Invite team member</DialogTitle>
+          <DialogDescription id="invite-description">
             Send an invitation link to add a new member to your workspace.
           </DialogDescription>
         </DialogHeader>
