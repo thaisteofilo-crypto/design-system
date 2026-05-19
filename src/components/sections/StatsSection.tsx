@@ -72,11 +72,8 @@ function StatsSection({
             {title && (
               <h2
                 id={titleId}
-                className={cn(
-                  "text-3xl md:text-4xl font-normal tracking-tight",
-                  isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
-                )}
-                style={{ fontFamily: "var(--heading)" }}
+                className="text-3xl md:text-4xl font-normal tracking-tight"
+                style={{ fontFamily: "var(--heading)", color: isDark ? "#F2F2F2" : "#090E17" }}
               >
                 {title}
               </h2>

@@ -104,11 +104,8 @@ function MediaHeroSection({
 
         <h1
           id={titleId}
-          className={cn(
-            "max-w-5xl text-6xl md:text-7xl lg:text-8xl xl:text-8xl font-normal leading-[1.05] tracking-tight",
-            isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
-          )}
-          style={{ fontFamily: "var(--heading)" }}
+          className="max-w-5xl text-6xl md:text-7xl lg:text-8xl xl:text-8xl font-normal leading-[1.05] tracking-tight"
+          style={{ fontFamily: "var(--heading)", color: isDark ? "#DEF7F9" : "#090E17" }}
         >
           {title}
           {titleLine2 && (

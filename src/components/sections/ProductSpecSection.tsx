@@ -33,8 +33,7 @@ function ProductSpecSection({
   const isDark = variant === "dark"
 
   const sectionBg = isDark ? "bg-black" : "bg-white"
-  const headingColor = isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
-  const specsHeadingColor = isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
+  const headingHex = isDark ? "#F2F2F2" : "#090E17"
   const labelColor = isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
   const valueColor = isDark ? "text-[#92DCE2]" : "text-[#114F56]"
   const dividerColor = isDark ? "border-[#1A6872]" : "border-[#D4D4D4]"
@@ -61,11 +60,8 @@ function ProductSpecSection({
         {/* Centered video heading */}
         <h2
           id={headingId}
-          className={cn(
-            "mb-10 text-center text-4xl md:text-5xl lg:text-6xl tracking-tight",
-            headingColor
-          )}
-          style={{ fontFamily: "var(--heading)" }}
+          className="mb-10 text-center text-4xl md:text-5xl lg:text-6xl tracking-tight"
+          style={{ fontFamily: "var(--heading)", color: headingHex }}
         >
           {videoHeading}
         </h2>
@@ -133,8 +129,8 @@ function ProductSpecSection({
           {/* Left col — section heading */}
           <div className="mb-10 shrink-0 md:mb-0 md:w-56 lg:w-64">
             <h3
-              className={cn("text-3xl leading-tight tracking-tight", specsHeadingColor)}
-              style={{ fontFamily: "var(--heading)" }}
+              className="text-3xl leading-tight tracking-tight"
+              style={{ fontFamily: "var(--heading)", color: headingHex }}
             >
               {specsHeading}
             </h3>

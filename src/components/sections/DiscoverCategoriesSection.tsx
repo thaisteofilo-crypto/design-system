@@ -263,11 +263,8 @@ function DiscoverCategoriesSection({
       <div className="mx-auto max-w-7xl px-6 py-10 md:py-14">
         <h2
           id={headingId}
-          className={cn(
-            "text-3xl md:text-4xl mb-6 md:mb-8",
-            isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
-          )}
-          style={{ fontFamily: "var(--heading)" }}
+          className="text-3xl md:text-4xl mb-6 md:mb-8"
+          style={{ fontFamily: "var(--heading)", color: isDark ? "#F2F2F2" : "#090E17" }}
         >
           {clustersTitle}
         </h2>
