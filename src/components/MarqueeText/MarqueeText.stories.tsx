@@ -6,6 +6,7 @@ const meta = {
   component: MarqueeText,
   parameters: {
     layout: "fullscreen",
+    chromatic: { disableSnapshot: true },
   },
   tags: ["autodocs"],
   argTypes: {

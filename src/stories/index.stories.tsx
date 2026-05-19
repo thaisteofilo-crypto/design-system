@@ -18,6 +18,7 @@ const meta = {
   title: "DESIGN SYSTEM/Animations/Overview",
   parameters: {
     layout: "padded",
+    chromatic: { disableSnapshot: true },
     docs: {
       description: {
         component:

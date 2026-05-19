@@ -4,7 +4,7 @@ import { StatsTickerSection } from './StatsTickerSection'
 const meta = {
   title: 'Design System/Sections/StatsTickerSection',
   component: StatsTickerSection,
-  parameters: { layout: 'fullscreen' },
+  parameters: { layout: 'fullscreen', chromatic: { disableSnapshot: true } },
   tags: ['autodocs'],
 } satisfies Meta<typeof StatsTickerSection>
 

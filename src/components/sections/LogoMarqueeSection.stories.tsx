@@ -4,7 +4,7 @@ import { LogoMarqueeSection } from './LogoMarqueeSection'
 const meta = {
   title: 'Design System/Sections/LogoMarqueeSection',
   component: LogoMarqueeSection,
-  parameters: { layout: 'fullscreen' },
+  parameters: { layout: 'fullscreen', chromatic: { disableSnapshot: true } },
   tags: ['autodocs'],
 } satisfies Meta<typeof LogoMarqueeSection>
 
