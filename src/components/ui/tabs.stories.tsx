@@ -110,6 +110,39 @@ export const Vertical: Story = {
   ),
 }
 
+/**
+ * Keyboard navigation:
+ * - Tab key moves focus into the tab list.
+ * - Arrow keys (← →) move focus between tabs and activate them.
+ * - Arrow keys (↑ ↓) work for vertical orientation.
+ * - Home / End jump to first / last tab.
+ * - Tab from the tab list moves focus to the active panel.
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <Tabs defaultValue="first" className="w-96">
+      <TabsList aria-label="Keyboard navigation demo">
+        <TabsTrigger value="first">First</TabsTrigger>
+        <TabsTrigger value="second">Second</TabsTrigger>
+        <TabsTrigger value="third">Third</TabsTrigger>
+        <TabsTrigger value="fourth" disabled>Fourth (disabled)</TabsTrigger>
+      </TabsList>
+      <TabsContent value="first">
+        <p className="text-sm text-muted-foreground pt-2">
+          Focus the tab list and use ← → arrow keys to navigate. Disabled tabs
+          are skipped. Tab moves focus here into the panel.
+        </p>
+      </TabsContent>
+      <TabsContent value="second">
+        <p className="text-sm text-muted-foreground pt-2">Second panel content.</p>
+      </TabsContent>
+      <TabsContent value="third">
+        <p className="text-sm text-muted-foreground pt-2">Third panel content.</p>
+      </TabsContent>
+    </Tabs>
+  ),
+}
+
 export const WithDisabledTab: Story = {
   render: () => (
     <Tabs defaultValue="active" className="w-80">

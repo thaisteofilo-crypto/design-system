@@ -41,7 +41,7 @@ function FAQSection({
         "w-full",
         isDark && [
           "[&_[data-slot=accordion-item]]:border-white/10",
-          "[&_[data-slot=accordion-trigger]]:text-white",
+          "[&_[data-slot=accordion-trigger]]:text-[#F2F2F2]",
           "[&_[data-slot=accordion-content]]:text-[#92DCE2]",
         ].join(" ")
       )}
@@ -51,7 +51,7 @@ function FAQSection({
           <AccordionTrigger
             className={cn(
               "text-sm font-semibold py-4 text-left hover:no-underline",
-              isDark ? "text-white" : "text-[#090E17]"
+              isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
             )}
           >
             {faq.question}
@@ -79,8 +79,8 @@ function FAQSection({
           className={cn(
             "w-fit text-xs tracking-widest uppercase px-3 font-medium font-mono",
             isDark
-              ? "border-white/10 text-[#92DCE2] bg-white/5"
-              : "border-[#090E17]/10 text-[#0B6377] bg-[#0B6377]/5"
+              ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
+              : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
           )}
         >
           {badge}
@@ -92,7 +92,7 @@ function FAQSection({
           className="text-3xl md:text-4xl font-normal tracking-tight"
           style={{
             fontFamily: "var(--heading)",
-            color: isDark ? "#ffffff" : "#090E17",
+            color: isDark ? "#F2F2F2" : "#090E17",
           }}
         >
           {title}
@@ -115,7 +115,7 @@ function FAQSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={title ? titleId : undefined}

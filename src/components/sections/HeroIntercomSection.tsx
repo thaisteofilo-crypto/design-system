@@ -130,7 +130,7 @@ function HeroIntercomSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -146,7 +146,7 @@ function HeroIntercomSection({
                   "w-fit text-xs tracking-widest uppercase px-3 py-1 font-medium",
                   isDark
                     ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
-                    : "border-[#0B6377] text-[#0B6377] bg-white"
+                    : "border-[#0B6377] text-[#0B6377] bg-[#F2F2F2]"
                 )}
               >
                 {badge}
@@ -228,7 +228,7 @@ function HeroIntercomSection({
                     aria-controls={`${tablistId}-panel-${index}`}
                     onClick={() => setActiveTab(index)}
                     className={cn(
-                      "relative px-4 py-2.5 text-sm font-medium transition-colors outline-none focus-visible:ring-2 focus-visible:ring-offset-1",
+                      "relative px-4 py-2.5 text-sm font-medium transition-colors outline-none focus-visible:ring-2 focus-visible:ring-offset-2",
                       isDark
                         ? "focus-visible:ring-[#35BDC8]"
                         : "focus-visible:ring-[#0B6377]",

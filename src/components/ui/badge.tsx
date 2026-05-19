@@ -13,11 +13,11 @@ const badgeVariants = cva(
         secondary:
           "bg-secondary text-secondary-foreground [a]:hover:bg-secondary/80",
         destructive:
-          "bg-[#C72211] text-white focus-visible:ring-[#C72211]/30 [a]:hover:bg-[#A01D0E] dark:bg-[#C72211] dark:text-white dark:focus-visible:ring-[#C72211]/40",
+          "bg-[#C72211] text-[#F2F2F2] focus-visible:ring-[#C72211]/30 [a]:hover:bg-[#A01D0E] dark:bg-[#C72211] dark:text-[#F2F2F2] dark:focus-visible:ring-[#C72211]/40",
         success:
-          "bg-[#707C36] text-white focus-visible:ring-[#707C36]/30 [a]:hover:bg-[#5A6328] dark:bg-[#C5CC8B] dark:text-[#1A1E08] dark:focus-visible:ring-[#C5CC8B]/40",
+          "bg-[#4A5724] text-[#F2F2F2] focus-visible:ring-[#4A5724]/30 [a]:hover:bg-[#3A4519] dark:bg-[#C5CC8B] dark:text-[#1A1E08] dark:focus-visible:ring-[#C5CC8B]/40",
         warning:
-          "bg-[#9B6C22] text-white focus-visible:ring-[#9B6C22]/30 [a]:hover:bg-[#7A551A] dark:bg-[#E8D4A8] dark:text-[#2A1D08] dark:focus-visible:ring-[#E8D4A8]/40",
+          "bg-[#7A5519] text-[#F2F2F2] focus-visible:ring-[#7A5519]/30 [a]:hover:bg-[#5E4113] dark:bg-[#E8D4A8] dark:text-[#2A1D08] dark:focus-visible:ring-[#E8D4A8]/40",
         outline:
           "border-[#92DCE2] text-[#090E17] dark:border-[#1A6872] dark:text-[#F2F2F2] [a]:hover:bg-[#DEF7F9] dark:[a]:hover:bg-[#1A6872]/30",
         ghost:

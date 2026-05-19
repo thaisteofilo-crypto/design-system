@@ -48,7 +48,7 @@ function StatsSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={title ? titleId : undefined}
@@ -74,7 +74,7 @@ function StatsSection({
                 id={titleId}
                 className={cn(
                   "text-3xl md:text-4xl font-normal tracking-tight",
-                  isDark ? "text-white" : "text-[#090E17]"
+                  isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                 )}
                 style={{ fontFamily: "var(--heading)" }}
               >

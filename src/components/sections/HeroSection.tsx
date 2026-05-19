@@ -35,7 +35,7 @@ function HeroSection({
     <section
       className={cn(
         "w-full px-6 py-24 md:py-32",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -66,7 +66,7 @@ function HeroSection({
           className="text-4xl md:text-6xl lg:text-7xl font-normal leading-tight tracking-tight"
           style={{
             fontFamily: "var(--heading)",
-            color: isDark ? "#ffffff" : "#090E17",
+            color: isDark ? "#F2F2F2" : "#090E17",
           }}
         >
           {title}
@@ -118,10 +118,10 @@ function HeroSection({
                 size="lg"
                 nativeButton={!primaryCta.href}
                 className={cn(
-                  "px-7 h-11 text-sm font-semibold rounded-lg",
+                  "px-7 h-11 text-sm font-semibold rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2",
                   isDark
-                    ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB]"
-                    : "bg-[#0B6377] text-white hover:bg-[#1A6872]"
+                    ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB] focus-visible:outline-[#35BDC8]"
+                    : "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872] focus-visible:outline-[#0B6377]"
                 )}
                 render={primaryCta.href ? <a href={primaryCta.href} /> : undefined}
               >
@@ -134,10 +134,10 @@ function HeroSection({
                 variant="outline"
                 nativeButton={!secondaryCta.href}
                 className={cn(
-                  "px-7 h-11 text-sm font-semibold rounded-lg bg-transparent",
+                  "px-7 h-11 text-sm font-semibold rounded-lg bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2",
                   isDark
-                    ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30"
-                    : "border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9]"
+                    ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30 focus-visible:outline-[#35BDC8]"
+                    : "border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-[#0B6377]"
                 )}
                 render={secondaryCta.href ? <a href={secondaryCta.href} /> : undefined}
               >

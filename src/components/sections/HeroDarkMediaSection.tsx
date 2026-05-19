@@ -107,12 +107,13 @@ function HeroDarkMediaSection({
                 <a
                   key={link.href}
                   href={link.href}
-                  className="text-xs uppercase tracking-widest text-[#DEF7F9]/70 transition-colors duration-200 hover:text-[#DEF7F9]"
+                  className="text-xs uppercase tracking-widest text-[#DEF7F9] transition-colors duration-200 hover:text-[#F2F2F2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#35BDC8]"
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label={`${link.label} (opens in new tab)`}
                   style={{ fontFamily: "var(--mono, ui-monospace, monospace)" }}
                 >
-                  {link.label} ↗
+                  {link.label} <span aria-hidden="true">↗</span>
                 </a>
               ))}
             </div>

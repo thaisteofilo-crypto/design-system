@@ -89,7 +89,7 @@ const members = [
 export const TeamMembers: Story = {
   render: () => (
     <div className="p-8">
-      <Table>
+      <Table aria-label="Team members">
         <TableHeader>
           <TableRow>
             <TableHead>Member</TableHead>
@@ -134,7 +134,7 @@ export const TeamMembers: Story = {
 export const Simple: Story = {
   render: () => (
     <div className="p-8">
-      <Table>
+      <Table aria-label="Component library overview">
         <TableHeader>
           <TableRow>
             <TableHead>Component</TableHead>

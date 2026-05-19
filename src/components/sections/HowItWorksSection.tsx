@@ -44,7 +44,7 @@ function HowItWorksSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -138,7 +138,7 @@ function HowItWorksSection({
                       "flex h-12 w-12 items-center justify-center rounded-2xl shrink-0",
                       isDark
                         ? "bg-[#0B363C] border border-[#1A6872]"
-                        : "bg-white border-2"
+                        : "bg-[#F2F2F2] border-2"
                     )}
                     style={
                       !isDark ? { borderColor: accent } : undefined

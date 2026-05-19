@@ -24,7 +24,7 @@ const tags = [
 export const Default: Story = {
   render: () => (
     <div className="flex items-center justify-center p-8 h-screen">
-      <ScrollArea className="h-72 w-64 rounded-lg border">
+      <ScrollArea className="h-72 w-64 rounded-lg border" aria-label="Component library tags">
         <div className="p-4">
           <h4 className="mb-4 text-sm font-medium">Component library tags</h4>
           {tags.map((tag) => (
@@ -42,7 +42,7 @@ export const Default: Story = {
 export const HorizontalScroll: Story = {
   render: () => (
     <div className="flex items-center justify-center p-8 h-screen">
-      <ScrollArea className="w-80 whitespace-nowrap rounded-lg border">
+      <ScrollArea className="w-80 whitespace-nowrap rounded-lg border" aria-label="Horizontal gallery">
         <div className="flex gap-3 p-4">
           {Array.from({ length: 12 }).map((_, i) => (
             <div
@@ -62,7 +62,7 @@ export const HorizontalScroll: Story = {
 export const LongList: Story = {
   render: () => (
     <div className="flex items-center justify-center p-8 h-screen">
-      <ScrollArea className="h-96 w-72 rounded-lg border">
+      <ScrollArea className="h-96 w-72 rounded-lg border" aria-label="User list">
         <div className="flex flex-col">
           {Array.from({ length: 30 }).map((_, i) => (
             <div
@@ -84,7 +84,7 @@ export const LongList: Story = {
 export const ChatMessages: Story = {
   render: () => (
     <div className="flex items-center justify-center p-8 h-screen">
-      <ScrollArea className="h-80 w-80 rounded-lg border bg-[#DEF7F9]/60">
+      <ScrollArea className="h-80 w-80 rounded-lg border bg-[#DEF7F9]/60" aria-label="Chat messages">
         <div className="flex flex-col gap-3 p-4">
           {[
             { from: 'them', text: 'Hey! Loved the new components.' },

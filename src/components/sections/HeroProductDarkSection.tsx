@@ -57,7 +57,7 @@ function HeroProductDarkSection({
             <div className="absolute top-0 left-0 right-0 flex items-center justify-between px-6 py-5 z-10">
               {eyebrowLabel ? (
                 <span
-                  className="text-[#F2F2F2]/60 text-sm tracking-widest"
+                  className="text-[#DEF7F9] text-sm tracking-widest"
                   style={{ fontFamily: "var(--mono, 'Space Mono', monospace)" }}
                 >
                   {eyebrowLabel}
@@ -67,7 +67,7 @@ function HeroProductDarkSection({
               )}
               {eyebrowTag && (
                 <span
-                  className="text-[#F2F2F2]/60 text-sm tracking-widest"
+                  className="text-[#DEF7F9] text-sm tracking-widest"
                   style={{ fontFamily: "var(--mono, 'Space Mono', monospace)" }}
                 >
                   {eyebrowTag}
@@ -101,7 +101,7 @@ function HeroProductDarkSection({
                 href={primaryCta.href}
                 className={cn(
                   "inline-flex items-center gap-2 px-6 h-11 text-sm font-semibold rounded-lg transition-colors",
-                  "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#0B6377]"
+                  "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#35BDC8]"
                 )}
               >
                 {primaryCta.icon && (
@@ -114,7 +114,7 @@ function HeroProductDarkSection({
                 type="button"
                 className={cn(
                   "inline-flex items-center gap-2 px-6 h-11 text-sm font-semibold rounded-lg transition-colors cursor-pointer",
-                  "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#0B6377]"
+                  "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#35BDC8]"
                 )}
               >
                 {primaryCta.icon && (
@@ -131,7 +131,7 @@ function HeroProductDarkSection({
                   href={secondaryCta.href}
                   className={cn(
                     "inline-flex items-center px-6 h-11 text-sm font-semibold rounded-lg transition-colors",
-                    "border border-[#F2F2F2]/30 text-[#F2F2F2] hover:bg-[#F2F2F2]/10"
+                    "border border-[#DEF7F9]/60 text-[#F2F2F2] hover:bg-[#DEF7F9]/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#35BDC8]"
                   )}
                 >
                   {secondaryCta.label}
@@ -141,7 +141,7 @@ function HeroProductDarkSection({
                   type="button"
                   className={cn(
                     "inline-flex items-center px-6 h-11 text-sm font-semibold rounded-lg transition-colors cursor-pointer",
-                    "border border-[#F2F2F2]/30 text-[#F2F2F2] hover:bg-[#F2F2F2]/10"
+                    "border border-[#DEF7F9]/60 text-[#F2F2F2] hover:bg-[#DEF7F9]/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#35BDC8]"
                   )}
                 >
                   {secondaryCta.label}

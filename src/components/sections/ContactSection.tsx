@@ -56,7 +56,7 @@ function ContactSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -166,7 +166,7 @@ function ContactSection({
               "flex flex-col gap-5 rounded-2xl border p-6 md:p-8",
               isDark
                 ? "border-[#1A6872] bg-[#0B363C]"
-                : "border-[#92DCE2] bg-white"
+                : "border-[#92DCE2] bg-[#F2F2F2]"
             )}
             aria-describedby={submitted ? statusId : undefined}
           >
@@ -177,6 +177,7 @@ function ContactSection({
                   id={nameId}
                   type="text"
                   required
+                  aria-required="true"
                   disabled={submitted}
                   placeholder="Como devemos te chamar?"
                   autoComplete="name"
@@ -188,6 +189,7 @@ function ContactSection({
                   id={emailId}
                   type="email"
                   required
+                  aria-required="true"
                   disabled={submitted}
                   placeholder="voce@empresa.com"
                   autoComplete="email"
@@ -212,6 +214,7 @@ function ContactSection({
               <Textarea
                 id={messageId}
                 required
+                aria-required="true"
                 disabled={submitted}
                 rows={5}
                 placeholder="Conte um pouco sobre o que você precisa…"
@@ -225,8 +228,8 @@ function ContactSection({
               className={cn(
                 "h-11 px-6 text-sm font-semibold rounded-lg w-full sm:w-auto sm:self-start",
                 isDark
-                  ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB]"
-                  : "bg-[#0B6377] text-white hover:bg-[#1A6872]"
+                  ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#35BDC8]"
+                  : "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]"
               )}
             >
               {submitted ? "Enviado" : ctaLabel}

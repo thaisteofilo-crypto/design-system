@@ -127,6 +127,37 @@ export const WithSubmenu: Story = {
   ),
 }
 
+/**
+ * Keyboard navigation:
+ * - Enter / Space / ArrowDown on trigger opens the menu.
+ * - ↑ / ↓ navigate between items.
+ * - Enter or Space activates the focused item.
+ * - Escape closes the menu and returns focus to the trigger.
+ * - Type a character to jump to items starting with that letter.
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <DropdownMenu>
+      <DropdownMenuTrigger render={<Button variant="outline">Actions (try ↑↓ and Esc)</Button>} />
+      <DropdownMenuContent className="w-48">
+        <DropdownMenuItem>
+          <UserIcon />
+          Profile
+        </DropdownMenuItem>
+        <DropdownMenuItem>
+          <SettingsIcon />
+          Settings
+        </DropdownMenuItem>
+        <DropdownMenuSeparator />
+        <DropdownMenuItem variant="destructive">
+          <LogOutIcon />
+          Sign out
+        </DropdownMenuItem>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  ),
+}
+
 export const SimpleActions: Story = {
   render: () => (
     <DropdownMenu>

@@ -31,7 +31,7 @@ function LogoCard({
         "flex-shrink-0 flex flex-col items-center justify-center gap-1 rounded-xl border select-none",
         isDark
           ? "bg-white/5 border-white/10"
-          : "bg-[#F8F8F8] border-[#090E17]/[0.08]"
+          : "bg-[#E7E7E7] border-[#090E17]/[0.12]"
       )}
       style={{ width: 120, height: 48 }}
       aria-hidden="true"
@@ -72,7 +72,7 @@ function LogoMarqueeSection({
     <section
       className={cn(
         "w-full py-16 overflow-hidden",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={title ? titleId : undefined}
@@ -114,7 +114,7 @@ function LogoMarqueeSection({
               className="text-2xl md:text-3xl font-normal tracking-tight text-center max-w-xl"
               style={{
                 fontFamily: "var(--heading)",
-                color: isDark ? "#ffffff" : "#090E17",
+                color: isDark ? "#F2F2F2" : "#090E17",
               }}
             >
               {title}
@@ -123,8 +123,15 @@ function LogoMarqueeSection({
         </div>
       )}
 
+      {/* Accessible fallback — visually hidden, readable by screen readers */}
+      <ul className="sr-only" aria-label="Partner logos">
+        {logos.map((logo, i) => (
+          <li key={i}>{logo.name}</li>
+        ))}
+      </ul>
+
       {/* ── Marquee rows ─────────────────────────────────────────────── */}
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-4" aria-hidden="true">
         {/* Row 1: scrolls left → */}
         <div
           className="relative"

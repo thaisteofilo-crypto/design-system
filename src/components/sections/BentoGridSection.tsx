@@ -35,7 +35,7 @@ function BentoGridSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -61,7 +61,7 @@ function BentoGridSection({
             className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight"
             style={{
               fontFamily: "var(--heading)",
-              color: isDark ? "#ffffff" : "#090E17",
+              color: isDark ? "#F2F2F2" : "#090E17",
             }}
           >
             {title}
@@ -104,16 +104,19 @@ function BentoGridSection({
               >
                 {/* Stat — displayed prominently at top when present */}
                 {item.stat && (
-                  <span
-                    className={cn(
-                      "block font-normal leading-none mb-3",
-                      isWide || isFull ? "text-6xl md:text-7xl" : "text-5xl"
-                    )}
-                    style={{ fontFamily: "var(--heading)", color: accent }}
-                    aria-hidden="true"
-                  >
-                    {item.stat}
-                  </span>
+                  <>
+                    <span className="sr-only">{item.stat} — </span>
+                    <span
+                      className={cn(
+                        "block font-normal leading-none mb-3",
+                        isWide || isFull ? "text-6xl md:text-7xl" : "text-5xl"
+                      )}
+                      style={{ fontFamily: "var(--heading)", color: accent }}
+                      aria-hidden="true"
+                    >
+                      {item.stat}
+                    </span>
+                  </>
                 )}
 
                 {/* Icon */}
@@ -137,7 +140,7 @@ function BentoGridSection({
                     className={cn(
                       "font-semibold",
                       isWide || isFull ? "text-lg" : "text-base",
-                      isDark ? "text-white" : "text-[#090E17]"
+                      isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                     )}
                   >
                     {item.title}

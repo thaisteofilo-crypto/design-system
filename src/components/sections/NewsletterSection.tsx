@@ -39,7 +39,7 @@ function NewsletterSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -113,6 +113,7 @@ function NewsletterSection({
               id={inputId}
               type="email"
               required
+              aria-required="true"
               placeholder={placeholder}
               disabled={submitted}
               className="pl-9"
@@ -125,8 +126,8 @@ function NewsletterSection({
             className={cn(
               "h-11 px-6 text-sm font-semibold rounded-lg shrink-0",
               isDark
-                ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB]"
-                : "bg-[#0B6377] text-white hover:bg-[#1A6872]"
+                ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#35BDC8]"
+                : "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]"
             )}
           >
             {submitted ? (

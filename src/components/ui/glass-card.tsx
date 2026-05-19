@@ -35,12 +35,12 @@ function GlassCard({
         variant === "dark" && [
           "bg-black/40 border-white/10",
           "shadow-[0_8px_32px_rgba(0,0,0,0.4),inset_0_1px_0_rgba(255,255,255,0.08)]",
-          "text-white",
+          "text-[#F2F2F2]",
         ],
         variant === "black" && [
           "bg-black/80 border-white/[0.06]",
           "shadow-[0_8px_32px_rgba(0,0,0,0.6),inset_0_1px_0_rgba(255,255,255,0.05)]",
-          "text-white",
+          "text-[#F2F2F2]",
         ],
         className
       )}
@@ -73,7 +73,9 @@ function GlassCardDescription({ className, ...props }: React.ComponentProps<"p">
   return (
     <p
       data-slot="glass-card-description"
-      className={cn("text-sm opacity-70", className)}
+      // opacity-75 ensures at least 4.5:1 on dark surfaces (dark/black variants)
+      // and sufficient contrast on frosted (teal bg). Avoid opacity-70 or lower.
+      className={cn("text-sm opacity-75", className)}
       {...props}
     />
   )

@@ -102,6 +102,31 @@ export const RightSide: Story = {
   ),
 }
 
+/**
+ * Keyboard navigation:
+ * - Enter / Space on the trigger opens the popover.
+ * - Tab moves focus into the popover content.
+ * - Escape closes the popover and returns focus to the trigger.
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <Popover>
+      <PopoverTrigger render={<Button variant="outline">Open popover (try Esc)</Button>} />
+      <PopoverContent>
+        <PopoverHeader>
+          <PopoverTitle>Keyboard accessible popover</PopoverTitle>
+          <PopoverDescription>Tab moves focus inside. Escape closes.</PopoverDescription>
+        </PopoverHeader>
+        <div className="flex flex-col gap-2">
+          <Label htmlFor="kbd-pop-input">Input inside popover</Label>
+          <Input id="kbd-pop-input" placeholder="Focus lands here" />
+          <Button size="sm" className="w-full">Apply</Button>
+        </div>
+      </PopoverContent>
+    </Popover>
+  ),
+}
+
 export const SimpleInfo: Story = {
   render: () => (
     <Popover>

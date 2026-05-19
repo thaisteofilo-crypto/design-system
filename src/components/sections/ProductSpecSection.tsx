@@ -108,7 +108,10 @@ function ProductSpecSection({
               </>
             ) : (
               /* Placeholder when no videoSrc */
-              <div className="flex h-full w-full items-center justify-center">
+              <div
+                className="flex h-full w-full items-center justify-center"
+                aria-hidden="true"
+              >
                 {thumbnailSrc && (
                   <img
                     src={thumbnailSrc}
@@ -144,16 +147,16 @@ function ProductSpecSection({
                 {/* Divider above every row */}
                 <div className={cn("border-t", dividerColor)} aria-hidden="true" />
 
-                <div className="grid grid-cols-1 gap-6 py-5 sm:grid-cols-2">
+                <dl className="grid grid-cols-1 gap-6 py-5 sm:grid-cols-2">
                   {row.map((spec, colIdx) =>
                     spec ? (
                       <div key={colIdx} className="flex flex-col gap-1">
-                        <p className={cn("text-sm font-medium", labelColor)}>{spec.label}</p>
-                        <p className={cn("text-sm leading-relaxed", valueColor)}>{spec.value}</p>
+                        <dt className={cn("text-sm font-medium", labelColor)}>{spec.label}</dt>
+                        <dd className={cn("text-sm leading-relaxed", valueColor)}>{spec.value}</dd>
                       </div>
                     ) : null
                   )}
-                </div>
+                </dl>
               </div>
             ))}
 

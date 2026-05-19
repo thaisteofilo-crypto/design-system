@@ -35,7 +35,7 @@ export const TopPlacement: Story = {
   render: () => (
     <TooltipProvider>
       <Tooltip>
-        <TooltipTrigger render={<Button variant="ghost" size="icon"><InfoIcon /></Button>} />
+        <TooltipTrigger render={<Button variant="ghost" size="icon" aria-label="More information"><InfoIcon aria-hidden="true" /></Button>} />
         <TooltipContent side="top">Shows additional information</TooltipContent>
       </Tooltip>
     </TooltipProvider>
@@ -80,18 +80,38 @@ export const OnIconButton: Story = {
     <TooltipProvider>
       <div className="flex gap-2">
         <Tooltip>
-          <TooltipTrigger render={<Button variant="ghost" size="icon"><HelpCircleIcon /></Button>} />
+          <TooltipTrigger render={<Button variant="ghost" size="icon" aria-label="Get help"><HelpCircleIcon aria-hidden="true" /></Button>} />
           <TooltipContent>Get help</TooltipContent>
         </Tooltip>
         <Tooltip>
-          <TooltipTrigger render={<Button variant="ghost" size="icon"><CopyIcon /></Button>} />
+          <TooltipTrigger render={<Button variant="ghost" size="icon" aria-label="Copy to clipboard"><CopyIcon aria-hidden="true" /></Button>} />
           <TooltipContent>Copy to clipboard</TooltipContent>
         </Tooltip>
         <Tooltip>
-          <TooltipTrigger render={<Button variant="ghost" size="icon"><InfoIcon /></Button>} />
+          <TooltipTrigger render={<Button variant="ghost" size="icon" aria-label="More information"><InfoIcon aria-hidden="true" /></Button>} />
           <TooltipContent>More information</TooltipContent>
         </Tooltip>
       </div>
+    </TooltipProvider>
+  ),
+}
+
+/**
+ * Keyboard navigation:
+ * - Tab moves focus to the trigger button.
+ * - When focused, the tooltip appears automatically after the delay.
+ * - Escape hides the tooltip while keeping focus on the trigger.
+ * - The tooltip text is associated via aria-describedby on the trigger.
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <TooltipProvider delay={0}>
+      <Tooltip>
+        <TooltipTrigger render={<Button variant="outline">Focus me to see tooltip</Button>} />
+        <TooltipContent>
+          This tooltip is shown on focus — accessible to keyboard users
+        </TooltipContent>
+      </Tooltip>
     </TooltipProvider>
   ),
 }

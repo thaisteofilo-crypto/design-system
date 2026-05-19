@@ -144,3 +144,57 @@ export const AllTypes: Story = {
     </div>
   ),
 }
+
+/**
+ * WCAG 2.1 SC 4.1.3 — Toast notifications must be announced to AT.
+ * The Sonner Toaster renders toasts inside a region with aria-live="polite"
+ * by default; error toasts use aria-live="assertive".
+ * Always provide descriptive messages (not just "Success!" or "Error!").
+ */
+export const AccessibleAnnouncements: Story = {
+  name: 'Accessible Announcements (WCAG 4.1.3)',
+  render: () => (
+    <div className="flex flex-col gap-2">
+      <p className="text-xs font-mono text-[#1A6872] mb-1">
+        aria-live="polite" — success, warning, info
+      </p>
+      <div className="flex flex-wrap gap-2">
+        <Button
+          size="sm"
+          onClick={() =>
+            toast.success('Perfil atualizado.', {
+              description: 'Suas alterações foram salvas com sucesso.',
+            })
+          }
+        >
+          Sucesso
+        </Button>
+        <Button
+          size="sm"
+          variant="outline"
+          onClick={() =>
+            toast.info('Versão 3.1.0 disponível.', {
+              description: 'Novos componentes e correções de bugs incluídos.',
+            })
+          }
+        >
+          Info
+        </Button>
+      </div>
+      <p className="text-xs font-mono text-[#C72211] mt-2 mb-1">
+        aria-live="assertive" — erros críticos
+      </p>
+      <Button
+        size="sm"
+        variant="destructive"
+        onClick={() =>
+          toast.error('Falha ao salvar.', {
+            description: 'Não foi possível processar sua solicitação. Tente novamente.',
+          })
+        }
+      >
+        Erro
+      </Button>
+    </div>
+  ),
+}

@@ -51,14 +51,16 @@ function TestimonialGridItem({
   const cardTheme = isFeatured
     ? "bg-[#0B6377] border-transparent shadow-xl"
     : isDark
-    ? "bg-white/5 border-white/10 hover:bg-white/[0.08]"
-    : "bg-[#F8F8F8] border-[#090E17]/8 shadow-sm hover:shadow-md"
+    ? "bg-[#0B363C] border-[#1A6872] hover:bg-[#114F56]"
+    : "bg-[#E7E7E7] border-[#92DCE2] shadow-sm hover:shadow-md"
 
-  // Company logo initial box
+  // Company logo initial box — featured: lighter teal bg with F2F2F2 text; non-featured: accent bg with F2F2F2 text
+  const logoBoxBg = isFeatured ? "#1A6872" : accent
+  const logoBoxText = "#F2F2F2"
   const logoBox = (
     <div
-      className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-sm font-bold leading-none text-white select-none"
-      style={{ background: isFeatured ? "rgba(255,255,255,0.2)" : accent }}
+      className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-sm font-bold leading-none select-none"
+      style={{ background: logoBoxBg, color: logoBoxText }}
       aria-hidden="true"
     >
       {item.companyInitial}
@@ -67,30 +69,30 @@ function TestimonialGridItem({
 
   // "Read more →" link
   const readMoreColor = isFeatured
-    ? "rgba(255,255,255,0.85)"
+    ? "#DEF7F9"
     : isDark
     ? "#35BDC8"
     : "#0B6377"
 
   const quoteColor = isFeatured
-    ? "rgba(255,255,255,0.9)"
+    ? "#F2F2F2"
     : isDark
     ? "#DEF7F9"
     : "#090E17"
 
   const muteColor = isFeatured
-    ? "rgba(255,255,255,0.65)"
+    ? "#DEF7F9"
     : isDark
     ? "#92DCE2"
-    : "rgba(9,14,23,0.55)"
+    : "#1A6872"
 
   const companyColor = isFeatured
-    ? "#ffffff"
+    ? "#F2F2F2"
     : isDark
-    ? "#ffffff"
+    ? "#F2F2F2"
     : "#090E17"
 
-  const statColor = isFeatured ? "#ffffff" : accent
+  const statColor = isFeatured ? "#DEF7F9" : accent
 
   return (
     <article className={cn(cardBase, cardTheme)} aria-label={`Depoimento de ${item.company}`}>
@@ -108,7 +110,7 @@ function TestimonialGridItem({
 
         <a
           href="#"
-          className="shrink-0 flex items-center gap-0.5 text-xs font-medium underline-offset-2 hover:underline transition-colors"
+          className="shrink-0 flex items-center gap-0.5 text-xs font-medium underline-offset-2 hover:underline transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 rounded-sm"
           style={{ color: readMoreColor }}
           onClick={(e) => e.preventDefault()}
           aria-label={`Ler mais sobre ${item.company}`}
@@ -180,7 +182,7 @@ function TestimonialGridSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={title ? titleId : undefined}
@@ -195,8 +197,8 @@ function TestimonialGridSection({
                 className={cn(
                   "text-xs tracking-widest uppercase px-3 font-medium font-mono",
                   isDark
-                    ? "border-white/10 text-[#92DCE2] bg-white/5"
-                    : "border-[#090E17]/10 text-[#0B6377] bg-[#0B6377]/5"
+                    ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
+                    : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
                 )}
               >
                 {badge}
@@ -208,7 +210,7 @@ function TestimonialGridSection({
                 id={titleId}
                 className={cn(
                   "text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight max-w-3xl",
-                  isDark ? "text-white" : "text-[#090E17]"
+                  isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                 )}
                 style={{ fontFamily: "var(--heading)" }}
               >
@@ -220,7 +222,7 @@ function TestimonialGridSection({
               <p
                 className={cn(
                   "text-base md:text-lg max-w-2xl leading-relaxed",
-                  isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                  isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                 )}
               >
                 {subtitle}

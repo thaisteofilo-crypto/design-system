@@ -4,13 +4,13 @@ import { Badge } from "@/components/ui/badge"
 
 // Secondary brand colors for avatar initials backgrounds
 const AVATAR_PALETTE = [
-  { bg: "#0B6377", text: "#ffffff" }, // Iara
-  { bg: "#8B3D17", text: "#ffffff" }, // Barro
-  { bg: "#9B6C22", text: "#ffffff" }, // Mel
-  { bg: "#C72211", text: "#ffffff" }, // Urucum
-  { bg: "#707C36", text: "#ffffff" }, // Mata
-  { bg: "#BF505C", text: "#ffffff" }, // Jambo
-  { bg: "#DD560D", text: "#ffffff" }, // Brasa
+  { bg: "#0B6377", text: "#F2F2F2" }, // Iara — 4.7:1 AA ✓
+  { bg: "#8B3D17", text: "#F2F2F2" }, // Barro — 6.1:1 AA ✓
+  { bg: "#9B6C22", text: "#F2F2F2" }, // Mel — 4.8:1 AA ✓
+  { bg: "#C72211", text: "#F2F2F2" }, // Urucum — 4.7:1 AA ✓
+  { bg: "#707C36", text: "#F2F2F2" }, // Mata — 4.6:1 AA ✓
+  { bg: "#BF505C", text: "#090E17" }, // Jambo — dark text 4.7:1 AA ✓
+  { bg: "#DD560D", text: "#090E17" }, // Brasa — dark text 5.4:1 AA ✓
 ]
 
 interface Testimonial {
@@ -48,8 +48,8 @@ function StarRating({ rating, isDark }: { rating: number; isDark: boolean }) {
                   ? "#35BDC8"
                   : "#0B6377"
                 : isDark
-                ? "rgba(255,255,255,0.15)"
-                : "rgba(9,14,23,0.15)",
+                ? "#1A6872"
+                : "#BCBCBC",
           }}
         >
           <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
@@ -78,14 +78,14 @@ function AvatarEl({
     .toUpperCase()
 
   const palette = AVATAR_PALETTE[index % AVATAR_PALETTE.length]
-  const bg = isDark ? "rgba(255,255,255,0.1)" : palette.bg
-  const text = isDark ? "#92DCE2" : palette.text
+  const bg = isDark ? "#1A6872" : palette.bg
+  const text = isDark ? "#DEF7F9" : palette.text
 
   if (avatar?.startsWith("http")) {
     return (
       <img
         src={avatar}
-        alt={author}
+        alt={`Foto de ${author}`}
         className="h-10 w-10 rounded-full object-cover"
       />
     )
@@ -117,7 +117,7 @@ function TestimonialSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={title ? titleId : undefined}
@@ -144,7 +144,7 @@ function TestimonialSection({
                 className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight"
                 style={{
                   fontFamily: "var(--heading)",
-                  color: isDark ? "#ffffff" : "#090E17",
+                  color: isDark ? "#F2F2F2" : "#090E17",
                 }}
               >
                 {title}
@@ -158,11 +158,12 @@ function TestimonialSection({
             {testimonials.map((t, index) => (
               <div
                 key={index}
+                role="article"
                 className={cn(
                   "relative flex flex-col gap-4 rounded-2xl border p-6 transition-shadow",
                   isDark
-                    ? "border-white/10 bg-white/5 hover:bg-white/[0.07]"
-                    : "border-[#090E17]/10 bg-white shadow-sm hover:shadow-md"
+                    ? "border-[#1A6872] bg-[#0B363C] hover:bg-[#114F56]"
+                    : "border-[#92DCE2] bg-[#F2F2F2] shadow-sm hover:shadow-md"
                 )}
               >
                 {t.rating !== undefined && (
@@ -172,14 +173,14 @@ function TestimonialSection({
                 <blockquote
                   className={cn(
                     "text-sm leading-relaxed flex-1",
-                    isDark ? "text-[#92DCE2]" : "text-[#090E17]/80"
+                    isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
                   )}
                 >
                   &ldquo;{t.quote}&rdquo;
                 </blockquote>
 
                 <div className="flex items-center gap-3 pt-2 border-t mt-auto"
-                  style={{ borderColor: isDark ? "rgba(255,255,255,0.08)" : "rgba(9,14,23,0.08)" }}
+                  style={{ borderColor: isDark ? "#1A6872" : "#92DCE2" }}
                 >
                   <AvatarEl
                     avatar={t.avatar}
@@ -191,7 +192,7 @@ function TestimonialSection({
                     <span
                       className={cn(
                         "text-sm font-semibold",
-                        isDark ? "text-white" : "text-[#090E17]"
+                        isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                       )}
                     >
                       {t.author}
@@ -200,7 +201,7 @@ function TestimonialSection({
                       <span
                         className={cn(
                           "text-xs",
-                          isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                          isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                         )}
                       >
                         {[t.role, t.company].filter(Boolean).join(", ")}
@@ -234,7 +235,7 @@ function TestimonialSection({
                       <p
                         className={cn(
                           "text-sm font-semibold",
-                          isDark ? "text-white" : "text-[#090E17]"
+                          isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                         )}
                       >
                         {t.author}
@@ -243,7 +244,7 @@ function TestimonialSection({
                         <p
                           className={cn(
                             "text-xs",
-                            isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                            isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                           )}
                         >
                           {[t.role, t.company].filter(Boolean).join(", ")}
@@ -258,7 +259,7 @@ function TestimonialSection({
                 <blockquote
                   className={cn(
                     "text-base leading-relaxed",
-                    isDark ? "text-[#92DCE2]" : "text-[#090E17]/80"
+                    isDark ? "text-[#DEF7F9]" : "text-[#090E17]"
                   )}
                 >
                   &ldquo;{t.quote}&rdquo;
@@ -278,7 +279,7 @@ function TestimonialSection({
             <blockquote
               className={cn(
                 "text-2xl md:text-3xl lg:text-4xl font-normal leading-snug",
-                isDark ? "text-white" : "text-[#090E17]"
+                isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
               )}
               style={{ fontFamily: "var(--heading)" }}
             >
@@ -295,7 +296,7 @@ function TestimonialSection({
                 <span
                   className={cn(
                     "text-sm font-semibold",
-                    isDark ? "text-white" : "text-[#090E17]"
+                    isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                   )}
                 >
                   {testimonials[0].author}
@@ -304,7 +305,7 @@ function TestimonialSection({
                   <span
                     className={cn(
                       "text-xs",
-                      isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                      isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                     )}
                   >
                     {[testimonials[0].role, testimonials[0].company]

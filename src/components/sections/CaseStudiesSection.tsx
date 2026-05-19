@@ -42,8 +42,8 @@ function CompanyLogo({ company, logoSrc, dark }: { company: string; logoSrc?: st
 function CaseStudyCard({ item, dark }: { item: CaseStudy; dark: boolean }) {
   const cardBg = dark ? "bg-[#0B363C]" : "bg-[#E7E7E7]"
   const statColor = dark ? "#35BDC8" : "#0B6377"
-  const statLabelColor = dark ? "#92DCE2" : "#090E17"
-  const descriptionColor = dark ? "rgba(222,247,249,0.80)" : "rgba(9,14,23,0.75)"
+  const statLabelColor = dark ? "#92DCE2" : "#1A6872"
+  const descriptionColor = dark ? "#DEF7F9" : "#090E17"
   const readMoreColor = dark ? "#35BDC8" : "#0B6377"
   const readMoreBorder = dark ? "#1A6872" : "#92DCE2"
   const readMoreHoverBg = dark ? "#1A6872" : "#DEF7F9"
@@ -63,7 +63,7 @@ function CaseStudyCard({ item, dark }: { item: CaseStudy; dark: boolean }) {
         {item.href ? (
           <a
             href={item.href}
-            className="shrink-0 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors duration-150"
+            className="shrink-0 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2"
             style={{
               color: readMoreColor,
               borderColor: readMoreBorder,
@@ -117,7 +117,7 @@ function CaseStudyCard({ item, dark }: { item: CaseStudy; dark: boolean }) {
         </span>
         <span
           className="text-xs mt-1"
-          style={{ color: statLabelColor, opacity: dark ? 0.75 : 0.65 }}
+          style={{ color: statLabelColor }}
         >
           {item.statLabel}
         </span>
@@ -136,7 +136,7 @@ function CaseStudiesSection({
   const dark = variant === "dark"
   const sectionBg = dark ? "bg-[#090E17]" : "bg-[#F2F2F2]"
   const headingColor = dark ? "#F2F2F2" : "#090E17"
-  const subtitleColor = dark ? "#92DCE2" : "rgba(9,14,23,0.65)"
+  const subtitleColor = dark ? "#92DCE2" : "#1A6872"
   const titleId = React.useId()
 
   return (

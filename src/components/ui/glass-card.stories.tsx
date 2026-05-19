@@ -98,7 +98,7 @@ export const Dark: Story = {
             <div className="relative size-20">
               <svg className="size-20 -rotate-90" viewBox="0 0 36 36">
                 <circle cx="18" cy="18" r="15.9" fill="none" stroke="rgba(255,255,255,0.1)" strokeWidth="2.5" />
-                <circle cx="18" cy="18" r="15.9" fill="none" stroke="white" strokeWidth="2.5"
+                <circle cx="18" cy="18" r="15.9" fill="none" stroke="#F2F2F2" strokeWidth="2.5"
                   strokeDasharray="87 100" strokeLinecap="round" />
               </svg>
               <span className="absolute inset-0 flex items-center justify-center text-lg font-bold">87</span>
@@ -118,7 +118,7 @@ export const Dark: Story = {
           </div>
         </GlassCardContent>
         <GlassCardFooter>
-          <Button size="sm" variant="outline" className="w-full border-white/15 text-white hover:bg-white/10">
+          <Button size="sm" variant="outline" className="w-full border-[#DEF7F9]/20 text-[#DEF7F9] hover:bg-[#DEF7F9]/10">
             Run scan
           </Button>
         </GlassCardFooter>
@@ -167,7 +167,7 @@ export const Black: Story = {
           </ul>
         </GlassCardContent>
         <GlassCardFooter>
-          <Button size="sm" className="w-full bg-white text-black hover:bg-white/90">
+          <Button size="sm" className="w-full bg-[#F2F2F2] text-[#090E17] hover:bg-[#DEF7F9]">
             Get started
           </Button>
         </GlassCardFooter>
@@ -188,12 +188,12 @@ export const AllVariants: Story = {
         className="p-8 rounded-2xl"
         style={{ background: 'linear-gradient(135deg, #0B717F 0%, #1A6872 100%)' }}
       >
-        <p className="text-white/70 text-xs font-mono uppercase tracking-widest mb-4">frosted</p>
+        <p className="text-[#DEF7F9]/90 text-xs font-mono uppercase tracking-widest mb-4">frosted</p>
         <div className="flex gap-4 flex-wrap">
           {['sm', 'md', 'lg'].map((blur) => (
             <GlassCard key={blur} variant="frosted" blur={blur as 'sm' | 'md' | 'lg'} className="flex-1 min-w-40 p-4">
-              <p className="font-semibold text-white">Blur {blur}</p>
-              <p className="text-xs text-white/60 mt-1">backdrop-blur-{blur}</p>
+              <p className="font-semibold text-[#F2F2F2]">Blur {blur}</p>
+              <p className="text-xs text-[#DEF7F9]/80 mt-1">backdrop-blur-{blur}</p>
             </GlassCard>
           ))}
         </div>
@@ -204,12 +204,12 @@ export const AllVariants: Story = {
         className="p-8 rounded-2xl"
         style={{ background: 'linear-gradient(135deg, #091717 0%, #0B363C 100%)' }}
       >
-        <p className="text-white/40 text-xs font-mono uppercase tracking-widest mb-4">dark</p>
+        <p className="text-[#92DCE2]/80 text-xs font-mono uppercase tracking-widest mb-4">dark</p>
         <div className="flex gap-4 flex-wrap">
           {['sm', 'md', 'lg'].map((blur) => (
             <GlassCard key={blur} variant="dark" blur={blur as 'sm' | 'md' | 'lg'} className="flex-1 min-w-40 p-4">
-              <p className="font-semibold text-white">Blur {blur}</p>
-              <p className="text-xs text-white/40 mt-1">backdrop-blur-{blur}</p>
+              <p className="font-semibold text-[#F2F2F2]">Blur {blur}</p>
+              <p className="text-xs text-[#92DCE2] mt-1">backdrop-blur-{blur}</p>
             </GlassCard>
           ))}
         </div>
@@ -220,12 +220,12 @@ export const AllVariants: Story = {
         className="p-8 rounded-2xl"
         style={{ background: 'linear-gradient(135deg, #091717 0%, #0B1F1F 100%)' }}
       >
-        <p className="text-white/30 text-xs font-mono uppercase tracking-widest mb-4">black</p>
+        <p className="text-[#92DCE2]/80 text-xs font-mono uppercase tracking-widest mb-4">black</p>
         <div className="flex gap-4 flex-wrap">
           {['sm', 'md', 'lg'].map((blur) => (
             <GlassCard key={blur} variant="black" blur={blur as 'sm' | 'md' | 'lg'} className="flex-1 min-w-40 p-4">
-              <p className="font-semibold text-white">Blur {blur}</p>
-              <p className="text-xs text-white/30 mt-1">backdrop-blur-{blur}</p>
+              <p className="font-semibold text-[#F2F2F2]">Blur {blur}</p>
+              <p className="text-xs text-[#92DCE2] mt-1">backdrop-blur-{blur}</p>
             </GlassCard>
           ))}
         </div>
@@ -254,10 +254,10 @@ export const Dashboard: Story = {
         ].map(({ icon: Icon, label, value, change, color }) => (
           <GlassCard key={label} variant="dark" className="p-4">
             <div className="flex items-start justify-between mb-3">
-              <p className="text-xs text-white/50">{label}</p>
+              <p className="text-xs text-[#92DCE2]">{label}</p>
               <Icon className={`size-4 ${color}`} />
             </div>
-            <p className="text-2xl font-bold text-white">{value}</p>
+            <p className="text-2xl font-bold text-[#F2F2F2]">{value}</p>
             <p className={`text-xs mt-1 ${color}`}>{change} this month</p>
           </GlassCard>
         ))}

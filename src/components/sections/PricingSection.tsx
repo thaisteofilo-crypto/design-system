@@ -47,7 +47,7 @@ function PricingSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -73,7 +73,7 @@ function PricingSection({
             className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight"
             style={{
               fontFamily: "var(--heading)",
-              color: isDark ? "#ffffff" : "#090E17",
+              color: isDark ? "#F2F2F2" : "#090E17",
             }}
           >
             {title}
@@ -82,7 +82,7 @@ function PricingSection({
             <p
               className={cn(
                 "text-base md:text-lg max-w-2xl leading-relaxed",
-                isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
               )}
             >
               {subtitle}
@@ -113,46 +113,46 @@ function PricingSection({
                 >
                   {/* Popular badge */}
                   <div className="absolute top-4 right-4">
-                    <span className="text-[10px] font-bold uppercase tracking-widest text-[#0B6377] bg-white px-2 py-0.5 rounded-full font-mono">
+                    <span className="text-[10px] font-bold uppercase tracking-widest text-[#090E17] bg-[#DEF7F9] px-2 py-0.5 rounded-full font-mono">
                       Popular
                     </span>
                   </div>
 
                   <div className="p-6 flex flex-col gap-1">
-                    <p className="text-xs font-bold uppercase tracking-widest text-white/70">
+                    <p className="text-xs font-bold uppercase tracking-widest text-[#DEF7F9]">
                       {plan.name}
                     </p>
                     <div className="mt-4 flex items-end gap-1">
                       <span
-                        className="text-4xl md:text-5xl font-normal leading-none text-white"
+                        className="text-4xl md:text-5xl font-normal leading-none text-[#F2F2F2]"
                         style={{ fontFamily: "var(--heading)" }}
                         aria-label={plan.period ? `${plan.price} ${plan.period}` : undefined}
                       >
                         {plan.price}
                       </span>
                       {plan.period && (
-                        <span className="text-sm mb-1 text-white/70" aria-hidden="true">
+                        <span className="text-sm mb-1 text-[#DEF7F9]" aria-hidden="true">
                           {plan.period}
                         </span>
                       )}
                     </div>
                     {plan.description && (
-                      <p className="mt-2 text-sm leading-relaxed text-white/80">
+                      <p className="mt-2 text-sm leading-relaxed text-[#DEF7F9]">
                         {plan.description}
                       </p>
                     )}
                   </div>
 
-                  <div className="mx-6 border-t border-white/15" />
+                  <div className="mx-6 border-t border-[#1A6872]" />
 
                   <div className="p-6 flex flex-col gap-3 flex-1">
                     <ul className="flex flex-col gap-2.5">
                       {plan.features.map((feature, fi) => (
                         <li key={fi} className="flex items-start gap-2.5 text-sm">
-                          <span className="mt-0.5 text-xs font-bold shrink-0 text-white" aria-hidden="true">
+                          <span className="mt-0.5 text-xs font-bold shrink-0 text-[#DEF7F9]" aria-hidden="true">
                             ✓
                           </span>
-                          <span className="text-white/90">{feature}</span>
+                          <span className="text-[#F2F2F2]">{feature}</span>
                         </li>
                       ))}
                     </ul>
@@ -160,7 +160,7 @@ function PricingSection({
 
                   <div className="p-6 pt-0 mt-auto">
                     <Button
-                      className="w-full h-10 text-sm font-semibold rounded-lg bg-white text-[#0B6377] hover:bg-white/90"
+                      className="w-full h-10 text-sm font-semibold rounded-lg bg-[#DEF7F9] text-[#090E17] hover:bg-[#92DCE2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DEF7F9]"
                     >
                       {plan.cta}
                     </Button>
@@ -176,15 +176,15 @@ function PricingSection({
                 className={cn(
                   "relative flex flex-col rounded-2xl border overflow-hidden transition-shadow",
                   isDark
-                    ? "bg-white/5 border-white/10 hover:bg-white/[0.07]"
-                    : "bg-white border-[#090E17]/10 shadow-sm hover:shadow-md"
+                    ? "bg-[#0B363C] border-[#1A6872] hover:bg-[#114F56]"
+                    : "bg-[#F2F2F2] border-[#92DCE2] shadow-sm hover:shadow-md"
                 )}
               >
                 <div className="p-6 flex flex-col gap-1">
                   <p
                     className={cn(
                       "text-xs font-bold uppercase tracking-widest",
-                      isDark ? "text-white" : "text-[#090E17]"
+                      isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                     )}
                   >
                     {plan.name}
@@ -193,7 +193,7 @@ function PricingSection({
                     <span
                       className={cn(
                         "text-4xl md:text-5xl font-normal leading-none",
-                        isDark ? "text-white" : "text-[#090E17]"
+                        isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                       )}
                       style={{ fontFamily: "var(--heading)" }}
                       aria-label={plan.period ? `${plan.price} ${plan.period}` : undefined}
@@ -204,7 +204,7 @@ function PricingSection({
                       <span
                         className={cn(
                           "text-sm mb-1",
-                          isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                          isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                         )}
                         aria-hidden="true"
                       >
@@ -216,7 +216,7 @@ function PricingSection({
                     <p
                       className={cn(
                         "mt-2 text-sm leading-relaxed",
-                        isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+                        isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
                       )}
                     >
                       {plan.description}
@@ -227,7 +227,7 @@ function PricingSection({
                 <div
                   className={cn(
                     "mx-6 border-t",
-                    isDark ? "border-white/10" : "border-[#090E17]/10"
+                    isDark ? "border-[#1A6872]" : "border-[#92DCE2]"
                   )}
                 />
 
@@ -238,7 +238,7 @@ function PricingSection({
                         <span
                           className={cn(
                             "mt-0.5 text-xs font-bold shrink-0",
-                            isDark ? "text-white" : "text-[#090E17]"
+                            isDark ? "text-[#35BDC8]" : "text-[#0B6377]"
                           )}
                           aria-hidden="true"
                         >
@@ -258,10 +258,12 @@ function PricingSection({
 
                 <div className="p-6 pt-0 mt-auto">
                   <Button
-                    className="w-full h-10 text-sm font-semibold rounded-lg"
+                    className="w-full h-10 text-sm font-semibold rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2"
                     style={{
-                      background: accent,
-                      color: "#ffffff",
+                      background: isDark
+                        ? "#35BDC8"
+                        : accent,
+                      color: isDark ? "#090E17" : "#F2F2F2",
                     }}
                   >
                     {plan.cta}

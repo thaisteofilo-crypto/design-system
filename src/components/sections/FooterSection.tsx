@@ -35,16 +35,16 @@ function FooterSection({
   const isDark = variant === "dark"
 
   const accentColor = isDark ? "#35BDC8" : "#0B6377"
-  const textColor = isDark ? "#ffffff" : "#090E17"
-  const mutedColor = isDark ? "rgba(255,255,255,0.55)" : "rgba(9,14,23,0.55)"
-  const borderColor = isDark ? "rgba(255,255,255,0.1)" : "rgba(9,14,23,0.1)"
+  const textColor = isDark ? "#F2F2F2" : "#090E17"
+  const mutedColor = isDark ? "#92DCE2" : "#1A6872"
+  const borderColor = isDark ? "#1A6872" : "#92DCE2"
   const hoverStyle = { color: accentColor }
 
   return (
     <footer
       className={cn(
         "w-full",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
     >
@@ -78,10 +78,11 @@ function FooterSection({
 
           {/* Link columns */}
           {columns.slice(0, 3).map((col) => (
-            <div key={col.title} className="flex flex-col gap-4">
+            <nav key={col.title} aria-label={col.title} className="flex flex-col gap-4">
               <p
                 className="text-xs font-bold uppercase tracking-widest font-mono"
                 style={{ color: textColor }}
+                aria-hidden="true"
               >
                 {col.title}
               </p>
@@ -90,7 +91,7 @@ function FooterSection({
                   <li key={link.label}>
                     <a
                       href={link.href}
-                      className="text-sm transition-colors duration-150"
+                      className="text-sm transition-colors duration-150 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2"
                       style={{ color: mutedColor }}
                       onMouseEnter={(e) => {
                         ;(e.currentTarget as HTMLAnchorElement).style.color =
@@ -106,20 +107,20 @@ function FooterSection({
                   </li>
                 ))}
               </ul>
-            </div>
+            </nav>
           ))}
         </div>
       </div>
 
       {/* Bottom bar */}
       <div
-        className="mx-auto max-w-7xl px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4"
-        style={{ borderTop: `1px solid ${borderColor}` }}
+        className="mx-auto max-w-7xl px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 border-t"
+        style={{ borderColor }}
       >
         {copyright && (
-          <p className="text-xs order-2 sm:order-1" style={{ color: mutedColor }}>
+          <small className="text-xs order-2 sm:order-1 not-italic" style={{ color: mutedColor }}>
             {copyright}
-          </p>
+          </small>
         )}
 
         {bottomLinks.length > 0 && (
@@ -131,7 +132,7 @@ function FooterSection({
               <a
                 key={link.label}
                 href={link.href}
-                className="text-xs transition-colors duration-150"
+                className="text-xs transition-colors duration-150 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2"
                 style={{ color: mutedColor }}
                 onMouseEnter={(e) => {
                   ;(e.currentTarget as HTMLAnchorElement).style.color =

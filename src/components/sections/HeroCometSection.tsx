@@ -131,11 +131,11 @@ function HeroCometSection({
           )}
         >
           {/* Browser chrome top bar */}
-          <div className="flex items-center gap-2 bg-[#E8E8E8] px-4 py-3">
-            {/* Traffic-light dots */}
-            <span className="h-3 w-3 rounded-full bg-[#C72211]/70" />
-            <span className="h-3 w-3 rounded-full bg-[#9B6C22]/70" />
-            <span className="h-3 w-3 rounded-full bg-[#707C36]/70" />
+          <div className="flex items-center gap-2 bg-[#E8E8E8] px-4 py-3" aria-hidden="true">
+            {/* Traffic-light dots — decorative */}
+            <span className="h-3 w-3 rounded-full bg-[#C72211]/70" aria-hidden="true" />
+            <span className="h-3 w-3 rounded-full bg-[#9B6C22]/70" aria-hidden="true" />
+            <span className="h-3 w-3 rounded-full bg-[#707C36]/70" aria-hidden="true" />
 
             {/* Address bar pill */}
             <div className="mx-auto flex h-6 w-48 items-center justify-center rounded-md bg-[#D4D4D4]/80 px-3">

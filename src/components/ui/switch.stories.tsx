@@ -68,6 +68,28 @@ export const WithLabel: Story = {
   ),
 }
 
+/**
+ * Keyboard navigation:
+ * - Tab moves focus to the switch.
+ * - Space toggles on/off.
+ * - role="switch" and aria-checked are announced by screen readers.
+ * - The associated Label (via htmlFor) provides the accessible name.
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <div className="flex flex-col gap-4 w-72">
+      <div className="flex items-center justify-between">
+        <Label htmlFor="kbd-sw-1">Tab here, Space to toggle</Label>
+        <Switch id="kbd-sw-1" />
+      </div>
+      <div className="flex items-center justify-between">
+        <Label htmlFor="kbd-sw-2">Pre-enabled setting</Label>
+        <Switch id="kbd-sw-2" defaultChecked />
+      </div>
+    </div>
+  ),
+}
+
 export const SettingsList: Story = {
   render: () => (
     <div className="flex flex-col gap-4 w-72">

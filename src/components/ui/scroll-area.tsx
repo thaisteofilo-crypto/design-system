@@ -5,8 +5,13 @@ import { cn } from "@/lib/utils"
 function ScrollArea({
   className,
   children,
+  "aria-label": ariaLabel,
+  "aria-labelledby": ariaLabelledBy,
   ...props
-}: ScrollAreaPrimitive.Root.Props) {
+}: ScrollAreaPrimitive.Root.Props & {
+  "aria-label"?: string
+  "aria-labelledby"?: string
+}) {
   return (
     <ScrollAreaPrimitive.Root
       data-slot="scroll-area"
@@ -17,6 +22,8 @@ function ScrollArea({
         data-slot="scroll-area-viewport"
         tabIndex={0}
         role="region"
+        aria-label={ariaLabel ?? (!ariaLabelledBy ? "Área de rolagem" : undefined)}
+        aria-labelledby={ariaLabelledBy}
         className="size-full rounded-[inherit] transition-[color,box-shadow] outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-1"
       >
         {children}
@@ -45,7 +52,7 @@ function ScrollBar({
     >
       <ScrollAreaPrimitive.Thumb
         data-slot="scroll-area-thumb"
-        className="relative flex-1 rounded-full bg-border"
+        className="relative flex-1 rounded-full bg-[#92DCE2] dark:bg-[#1A6872]"
       />
     </ScrollAreaPrimitive.Scrollbar>
   )

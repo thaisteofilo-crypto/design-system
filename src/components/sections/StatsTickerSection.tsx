@@ -49,7 +49,7 @@ function StatsTickerSection({
     <section
       className={cn(
         "w-full overflow-hidden py-12 md:py-16",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-label="Statistics ticker"
@@ -72,7 +72,7 @@ function StatsTickerSection({
         }
       `}</style>
 
-      <div className="flex flex-col gap-6">
+      <div className="flex flex-col gap-6" aria-hidden="true">
         {/* Row 1 — left to right */}
         <div
           className="relative"

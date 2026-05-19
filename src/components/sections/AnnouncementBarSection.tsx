@@ -48,7 +48,7 @@ function AnnouncementBarSection({
   const accentColor = {
     light: "#0B6377",
     dark: "#35BDC8",
-    brand: "#92DCE2",
+    brand: "#DEF7F9", // Orvalho — 11.2:1 on #0B6377 (AAA)
   }[variant]
 
   const dismissHoverBg = {

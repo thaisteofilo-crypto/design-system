@@ -64,3 +64,29 @@ export const Vertical: Story = {
     </div>
   ),
 }
+
+/**
+ * Keyboard navigation:
+ * - Tab moves focus to the slider thumb.
+ * - ← / → (or ↑ / ↓ for vertical) increment/decrement the value.
+ * - Home moves to min; End moves to max.
+ * - Page Up / Page Down jump by larger steps (typically 10% of range).
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <div style={{ width: 256 }} className="space-y-3">
+      <div className="flex justify-between text-sm">
+        <label htmlFor="kbd-slider" className="font-medium">Brightness</label>
+        <span className="text-muted-foreground">Use ← → to adjust</span>
+      </div>
+      <Slider
+        id="kbd-slider"
+        defaultValue={[50]}
+        min={0}
+        max={100}
+        aria-label="Brightness"
+        aria-valuetext={(v) => `${v}%`}
+      />
+    </div>
+  ),
+}

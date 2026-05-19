@@ -20,7 +20,7 @@ function RadioGroupItem({ className, ...props }: RadioPrimitive.Root.Props) {
     <RadioPrimitive.Root
       data-slot="radio-group-item"
       className={cn(
-        "group/radio-group-item peer relative flex aspect-square size-4 shrink-0 rounded-full border border-[#1A6872] bg-white outline-none after:absolute after:-inset-x-3.5 after:-inset-y-3.5 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/60 disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-[#C72211] aria-invalid:ring-3 aria-invalid:ring-[#C72211]/25 aria-invalid:aria-checked:border-[#0B6377] dark:border-[#35BDC8] dark:bg-[#0B363C] data-checked:border-[#0B6377] data-checked:bg-[#0B6377] dark:data-checked:border-[#35BDC8] dark:data-checked:bg-[#35BDC8]",
+        "group/radio-group-item peer relative flex aspect-square size-4 shrink-0 rounded-full border border-[#1A6872] bg-[#F2F2F2] outline-none after:absolute after:-inset-x-3.5 after:-inset-y-3.5 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/60 disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-[#C72211] aria-invalid:ring-3 aria-invalid:ring-[#C72211]/25 aria-invalid:aria-checked:border-[#0B6377] dark:border-[#35BDC8] dark:bg-[#0B363C] data-checked:border-[#0B6377] data-checked:bg-[#0B6377] dark:data-checked:border-[#35BDC8] dark:data-checked:bg-[#35BDC8]",
         className
       )}
       {...props}
@@ -29,7 +29,7 @@ function RadioGroupItem({ className, ...props }: RadioPrimitive.Root.Props) {
         data-slot="radio-group-indicator"
         className="flex size-4 items-center justify-center"
       >
-        <span className="absolute top-1/2 left-1/2 size-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white dark:bg-[#090E17]" />
+        <span className="absolute top-1/2 left-1/2 size-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#F2F2F2] dark:bg-[#090E17]" />
       </RadioPrimitive.Indicator>
     </RadioPrimitive.Root>
   )

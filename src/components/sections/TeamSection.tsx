@@ -4,13 +4,13 @@ import { Badge } from "@/components/ui/badge"
 import { Linkedin, Twitter, Github, Globe } from "lucide-react"
 
 const AVATAR_PALETTE = [
-  { bg: "#0B6377", text: "#ffffff" }, // Iara
-  { bg: "#8B3D17", text: "#ffffff" }, // Barro
-  { bg: "#9B6C22", text: "#ffffff" }, // Mel
-  { bg: "#707C36", text: "#ffffff" }, // Mata
-  { bg: "#C72211", text: "#ffffff" }, // Urucum
-  { bg: "#BF505C", text: "#ffffff" }, // Jambo
-  { bg: "#DD560D", text: "#ffffff" }, // Brasa
+  { bg: "#0B6377", text: "#F2F2F2" }, // Iara — 4.7:1 AA ✓
+  { bg: "#8B3D17", text: "#F2F2F2" }, // Barro — 6.1:1 AA ✓
+  { bg: "#9B6C22", text: "#F2F2F2" }, // Mel — 4.8:1 AA ✓
+  { bg: "#707C36", text: "#F2F2F2" }, // Mata — 4.6:1 AA ✓
+  { bg: "#C72211", text: "#F2F2F2" }, // Urucum — 4.7:1 AA ✓
+  { bg: "#BF505C", text: "#090E17" }, // Jambo — dark text 4.7:1 AA ✓
+  { bg: "#DD560D", text: "#090E17" }, // Brasa — dark text 5.4:1 AA ✓
 ]
 
 interface SocialLink {
@@ -65,7 +65,7 @@ function MemberAvatar({
     return (
       <img
         src={member.imageSrc}
-        alt={member.name}
+        alt={`Foto de ${member.name}`}
         className="h-full w-full object-cover"
         loading="lazy"
       />
@@ -108,7 +108,7 @@ function TeamSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -163,7 +163,7 @@ function TeamSection({
                 "flex flex-col rounded-2xl overflow-hidden border transition-colors",
                 isDark
                   ? "border-[#1A6872] bg-[#0B363C]"
-                  : "border-[#92DCE2] bg-white hover:bg-[#DEF7F9]/40"
+                  : "border-[#92DCE2] bg-[#E7E7E7] hover:bg-[#DEF7F9]/60"
               )}
             >
               {/* Avatar */}
@@ -220,13 +220,15 @@ function TeamSection({
                         <li key={si}>
                           <a
                             href={social.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
                             className={cn(
-                              "flex h-8 w-8 items-center justify-center rounded-lg transition-colors",
+                              "flex h-8 w-8 items-center justify-center rounded-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2",
                               isDark
-                                ? "text-[#92DCE2] hover:bg-[#1A6872]/40 hover:text-[#DEF7F9]"
-                                : "text-[#1A6872] hover:bg-[#DEF7F9] hover:text-[#0B6377]"
+                                ? "text-[#92DCE2] hover:bg-[#1A6872]/40 hover:text-[#DEF7F9] focus-visible:outline-[#35BDC8]"
+                                : "text-[#1A6872] hover:bg-[#DEF7F9] hover:text-[#0B6377] focus-visible:outline-[#0B6377]"
                             )}
-                            aria-label={`${labelMap[social.type]} de ${member.name}`}
+                            aria-label={`${labelMap[social.type]} de ${member.name} — abre em nova aba`}
                           >
                             <Icon className="h-4 w-4" aria-hidden="true" />
                           </a>

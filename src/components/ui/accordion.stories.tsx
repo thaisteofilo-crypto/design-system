@@ -75,6 +75,38 @@ export const MultipleOpen: Story = {
   ),
 }
 
+/**
+ * Keyboard navigation:
+ * - Tab / Shift+Tab move focus to accordion triggers.
+ * - Enter or Space toggle the focused item open/closed.
+ * - ↑ / ↓ move focus between triggers (within the accordion).
+ * - Home / End jump to first / last trigger.
+ */
+export const KeyboardNavigation: Story = {
+  render: () => (
+    <Accordion className="w-96">
+      <AccordionItem value="k1">
+        <AccordionTrigger>Press Enter or Space to expand</AccordionTrigger>
+        <AccordionContent>
+          Use ↑ / ↓ to move between triggers. Home/End jump to first/last.
+        </AccordionContent>
+      </AccordionItem>
+      <AccordionItem value="k2">
+        <AccordionTrigger>Second item — navigate with arrow keys</AccordionTrigger>
+        <AccordionContent>
+          Each panel is a landmark region labelled by its trigger heading.
+        </AccordionContent>
+      </AccordionItem>
+      <AccordionItem value="k3">
+        <AccordionTrigger>Third item</AccordionTrigger>
+        <AccordionContent>
+          Escape does not close accordions by default. Use Enter/Space to toggle.
+        </AccordionContent>
+      </AccordionItem>
+    </Accordion>
+  ),
+}
+
 export const DefaultOpen: Story = {
   render: () => (
     <Accordion defaultValue={['setup']} className="w-96">

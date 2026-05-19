@@ -4,13 +4,13 @@ import { Badge } from "@/components/ui/badge"
 
 // Rotates through primary + secondary brand colors for icon variety
 const ICON_PALETTE = [
-  { bg: "#0B6377", text: "#ffffff" }, // Iara — primary teal
-  { bg: "#8B3D17", text: "#ffffff" }, // Barro — rust
-  { bg: "#9B6C22", text: "#ffffff" }, // Mel — amber
-  { bg: "#707C36", text: "#ffffff" }, // Mata — olive
-  { bg: "#C72211", text: "#ffffff" }, // Urucum — crimson
-  { bg: "#BF505C", text: "#ffffff" }, // Jambo — rose
-  { bg: "#DD560D", text: "#ffffff" }, // Brasa — orange
+  { bg: "#0B6377", text: "#F2F2F2" }, // Iara — primary teal
+  { bg: "#8B3D17", text: "#F2F2F2" }, // Barro — rust
+  { bg: "#9B6C22", text: "#F2F2F2" }, // Mel — amber
+  { bg: "#707C36", text: "#F2F2F2" }, // Mata — olive
+  { bg: "#C72211", text: "#F2F2F2" }, // Urucum — crimson
+  { bg: "#BF505C", text: "#F2F2F2" }, // Jambo — rose
+  { bg: "#DD560D", text: "#090E17" }, // Brasa — orange (3.1:1 — use dark text for AA)
 ]
 
 interface Feature {
@@ -53,7 +53,7 @@ function FeatureSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -78,7 +78,7 @@ function FeatureSection({
             className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight"
             style={{
               fontFamily: "var(--heading)",
-              color: isDark ? "#ffffff" : "#090E17",
+              color: isDark ? "#F2F2F2" : "#090E17",
             }}
           >
             {title}
@@ -95,14 +95,14 @@ function FeatureSection({
           )}
         </div>
 
-        <div className={cn("grid grid-cols-1 gap-6", gridCols)}>
+        <ul className={cn("grid grid-cols-1 gap-6 list-none p-0 m-0", gridCols)}>
           {features.map((feature, index) => {
             const Icon = feature.icon
             const palette = ICON_PALETTE[index % ICON_PALETTE.length]
 
             if (layout === "cards") {
               return (
-                <div
+                <li
                   key={index}
                   className={cn(
                     "flex flex-col gap-4 rounded-2xl border p-6 transition-colors",
@@ -127,7 +127,7 @@ function FeatureSection({
                     <p
                       className={cn(
                         "text-base font-semibold",
-                        isDark ? "text-white" : "text-[#090E17]"
+                        isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                       )}
                     >
                       {feature.title}
@@ -141,13 +141,13 @@ function FeatureSection({
                       {feature.description}
                     </p>
                   </div>
-                </div>
+                </li>
               )
             }
 
             if (layout === "minimal") {
               return (
-                <div key={index} className="flex gap-4 items-start">
+                <li key={index} className="flex gap-4 items-start">
                   {Icon && (
                     <div
                       className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl mt-0.5"
@@ -164,7 +164,7 @@ function FeatureSection({
                     <p
                       className={cn(
                         "text-sm font-semibold",
-                        isDark ? "text-white" : "text-[#090E17]"
+                        isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                       )}
                     >
                       {feature.title}
@@ -178,13 +178,13 @@ function FeatureSection({
                       {feature.description}
                     </p>
                   </div>
-                </div>
+                </li>
               )
             }
 
             if (layout === "numbered") {
               return (
-                <div key={index} className="relative flex flex-col gap-3 pt-2">
+                <li key={index} className="relative flex flex-col gap-3 pt-2">
                   <span
                     className="absolute -top-2 left-0 text-7xl font-bold leading-none select-none pointer-events-none"
                     style={{
@@ -212,7 +212,7 @@ function FeatureSection({
                     <p
                       className={cn(
                         "text-base font-semibold",
-                        isDark ? "text-white" : "text-[#090E17]"
+                        isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                       )}
                     >
                       {feature.title}
@@ -226,13 +226,13 @@ function FeatureSection({
                       {feature.description}
                     </p>
                   </div>
-                </div>
+                </li>
               )
             }
 
             return null
           })}
-        </div>
+        </ul>
       </div>
     </section>
   )

@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { Badge } from '@/components/ui/badge'
+import { CheckCircle, XCircle, Clock, Archive } from 'lucide-react'
 
 const meta: Meta<typeof Badge> = {
   title: 'Design System/UI/Badge',
@@ -74,6 +75,35 @@ export const StatusBadges: Story = {
       <Badge variant="secondary">Pending</Badge>
       <Badge variant="destructive">Error</Badge>
       <Badge variant="outline">Archived</Badge>
+    </div>
+  ),
+}
+
+/**
+ * WCAG 2.1 SC 1.4.1 — Status MUST NOT be conveyed by colour alone.
+ * Pair each badge with a text label and an icon so meaning is clear
+ * to users with colour vision deficiencies.
+ */
+export const ColorIndependent: Story = {
+  name: 'Color Independent (WCAG 1.4.1)',
+  render: () => (
+    <div className="flex flex-wrap gap-2">
+      <Badge variant="success">
+        <CheckCircle className="size-3" aria-hidden="true" />
+        Active
+      </Badge>
+      <Badge variant="secondary">
+        <Clock className="size-3" aria-hidden="true" />
+        Pending
+      </Badge>
+      <Badge variant="destructive">
+        <XCircle className="size-3" aria-hidden="true" />
+        Error
+      </Badge>
+      <Badge variant="outline">
+        <Archive className="size-3" aria-hidden="true" />
+        Archived
+      </Badge>
     </div>
   ),
 }

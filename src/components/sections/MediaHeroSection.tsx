@@ -37,7 +37,7 @@ function MediaHeroSection({
     <section
       className={cn(
         "relative w-full min-h-[85vh] flex flex-col overflow-hidden",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -78,7 +78,7 @@ function MediaHeroSection({
             <>
               <div
                 className="absolute inset-0"
-                style={{ background: "radial-gradient(ellipse 80% 60% at 50% 20%, #DEF7F9 0%, white 60%)" }}
+                style={{ background: "radial-gradient(ellipse 80% 60% at 50% 20%, #DEF7F9 0%, #F2F2F2 60%)" }}
               />
               <div
                 className="absolute inset-0 opacity-40"
@@ -166,13 +166,14 @@ function MediaHeroSection({
                 key={i}
                 href={link.href}
                 className={cn(
-                  "px-3 py-1.5 text-xs font-medium rounded-md transition-colors",
+                  "px-3 py-1.5 text-xs font-medium rounded-md transition-colors focus-visible:outline-2 focus-visible:outline-offset-2",
                   isDark
-                    ? "text-[#92DCE2] hover:text-[#DEF7F9] hover:bg-[#1A6872]/30"
-                    : "text-[#0B6377] hover:text-[#090E17] hover:bg-[#92DCE2]/20"
+                    ? "text-[#92DCE2] hover:text-[#DEF7F9] hover:bg-[#1A6872]/30 focus-visible:outline-[#35BDC8]"
+                    : "text-[#0B6377] hover:text-[#090E17] hover:bg-[#92DCE2]/20 focus-visible:outline-[#0B6377]"
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label={`${link.label} (opens in new tab)`}
               >
                 {link.label}
               </a>

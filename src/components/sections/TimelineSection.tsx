@@ -39,7 +39,7 @@ function TimelineSection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -192,7 +192,7 @@ function TimelineSection({
                           : "border-[#0B6377] bg-[#0B6377]"
                         : isDark
                         ? "border-[#1A6872] bg-[#090E17]"
-                        : "border-[#92DCE2] bg-white"
+                        : "border-[#92DCE2] bg-[#F2F2F2]"
                     )}
                     aria-label={`Ir para evento: ${event.date} — ${event.title}`}
                     aria-pressed={activeIndex === index}
@@ -200,7 +200,7 @@ function TimelineSection({
                     {/* Active pulse ring */}
                     {activeIndex === index && (
                       <span
-                        className="absolute inset-0 rounded-full animate-ping opacity-40"
+                        className="absolute inset-0 rounded-full animate-ping opacity-40 motion-reduce:animate-none"
                         style={{
                           background: isDark ? "#35BDC8" : "#0B6377",
                           animationDuration: "1.8s",
@@ -268,7 +268,7 @@ function TimelineSection({
                             : "border-[#0B6377] bg-[#0B6377]"
                           : isDark
                           ? "border-[#1A6872] bg-[#090E17]"
-                          : "border-[#92DCE2] bg-white"
+                          : "border-[#92DCE2] bg-[#F2F2F2]"
                       )}
                       aria-label={`${event.date} — ${event.title}`}
                       aria-pressed={isActive}

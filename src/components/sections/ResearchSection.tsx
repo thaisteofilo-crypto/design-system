@@ -79,10 +79,11 @@ function TimelineCard({
           aria-label="Previous timeline event"
           className={cn(
             "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#92DCE2] bg-[#F2F2F2] transition-opacity",
+            "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]",
             activeIndex === 0 ? "opacity-30 cursor-not-allowed" : "hover:bg-[#E0E0E0] cursor-pointer",
           )}
         >
-          <ChevronLeft className="h-4 w-4 text-[#090E17]" />
+          <ChevronLeft className="h-4 w-4 text-[#090E17]" aria-hidden="true" />
         </button>
 
         {/* Timeline track */}
@@ -133,10 +134,11 @@ function TimelineCard({
           aria-label="Next timeline event"
           className={cn(
             "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#92DCE2] bg-[#F2F2F2] transition-opacity",
+            "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]",
             activeIndex === events.length - 1 ? "opacity-30 cursor-not-allowed" : "hover:bg-[#E0E0E0] cursor-pointer",
           )}
         >
-          <ChevronRight className="h-4 w-4 text-[#090E17]" />
+          <ChevronRight className="h-4 w-4 text-[#090E17]" aria-hidden="true" />
         </button>
       </div>
     </div>
@@ -261,10 +263,10 @@ function ResearchSection({
                 <a
                   href={bottomLink.href}
                   className={cn(
-                    "inline-flex items-center gap-1 text-sm font-medium rounded-full border px-4 py-2 transition-colors w-fit",
+                    "inline-flex items-center gap-1 text-sm font-medium rounded-full border px-4 py-2 transition-colors w-fit focus-visible:outline-2 focus-visible:outline-offset-2",
                     isDark
-                      ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30"
-                      : "border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9]",
+                      ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30 focus-visible:outline-[#35BDC8]"
+                      : "border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-[#0B6377]",
                   )}
                 >
                   {bottomLink.label}

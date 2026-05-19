@@ -97,15 +97,14 @@ function BreadcrumbEllipsis({
     <span
       data-slot="breadcrumb-ellipsis"
       role="presentation"
-      aria-hidden="true"
       className={cn(
         "flex size-5 items-center justify-center [&>svg]:size-4",
         className
       )}
       {...props}
     >
-      <MoreHorizontalIcon />
-      <span className="sr-only">Mais</span>
+      <MoreHorizontalIcon aria-hidden="true" />
+      <span className="sr-only">Mais páginas</span>
     </span>
   )
 }

@@ -63,17 +63,18 @@ export const Sizes: Story = {
 export const WithBadge: Story = {
   render: () => (
     <div className="flex items-center gap-4">
-      <Avatar size="sm">
-        <AvatarFallback>JD</AvatarFallback>
-        <AvatarBadge />
+      {/* AvatarBadge MUST have aria-label to convey status to screen readers */}
+      <Avatar size="sm" aria-label="Jane Doe — online">
+        <AvatarFallback aria-hidden="true">JD</AvatarFallback>
+        <AvatarBadge aria-label="online" />
       </Avatar>
-      <Avatar>
-        <AvatarFallback>JD</AvatarFallback>
-        <AvatarBadge />
+      <Avatar aria-label="Jane Doe — online">
+        <AvatarFallback aria-hidden="true">JD</AvatarFallback>
+        <AvatarBadge aria-label="online" />
       </Avatar>
-      <Avatar size="lg">
-        <AvatarFallback>JD</AvatarFallback>
-        <AvatarBadge />
+      <Avatar size="lg" aria-label="Jane Doe — online">
+        <AvatarFallback aria-hidden="true">JD</AvatarFallback>
+        <AvatarBadge aria-label="online" />
       </Avatar>
     </div>
   ),
@@ -81,37 +82,38 @@ export const WithBadge: Story = {
 
 export const Group: Story = {
   render: () => (
-    <AvatarGroup>
-      <Avatar>
-        <AvatarImage src="https://github.com/shadcn.png" alt="shadcn" />
-        <AvatarFallback>SC</AvatarFallback>
+    // AvatarGroup has role="group" + aria-label for screen readers
+    <AvatarGroup aria-label="Membros do projeto: shadcn, TT, AB, CD e 5 outros">
+      <Avatar aria-label="shadcn">
+        <AvatarImage src="https://github.com/shadcn.png" alt="" />
+        <AvatarFallback aria-hidden="true">SC</AvatarFallback>
       </Avatar>
-      <Avatar>
-        <AvatarFallback>TT</AvatarFallback>
+      <Avatar aria-label="TT">
+        <AvatarFallback aria-hidden="true">TT</AvatarFallback>
       </Avatar>
-      <Avatar>
-        <AvatarFallback>AB</AvatarFallback>
+      <Avatar aria-label="AB">
+        <AvatarFallback aria-hidden="true">AB</AvatarFallback>
       </Avatar>
-      <Avatar>
-        <AvatarFallback>CD</AvatarFallback>
+      <Avatar aria-label="CD">
+        <AvatarFallback aria-hidden="true">CD</AvatarFallback>
       </Avatar>
-      <AvatarGroupCount>+5</AvatarGroupCount>
+      <AvatarGroupCount aria-label="+5 outros membros">+5</AvatarGroupCount>
     </AvatarGroup>
   ),
 }
 
 export const LargeGroup: Story = {
   render: () => (
-    <AvatarGroup>
+    <AvatarGroup aria-label="Membros: Ana, Ben, Cara, Dom e 12 outros">
       {['Ana', 'Ben', 'Cara', 'Dom'].map((name) => (
-        <Avatar key={name} size="lg">
-          <AvatarFallback>
+        <Avatar key={name} size="lg" aria-label={name}>
+          <AvatarFallback aria-hidden="true">
             {name[0]}
             {name[1]}
           </AvatarFallback>
         </Avatar>
       ))}
-      <AvatarGroupCount>+12</AvatarGroupCount>
+      <AvatarGroupCount aria-label="+12 outros membros">+12</AvatarGroupCount>
     </AvatarGroup>
   ),
 }

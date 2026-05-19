@@ -31,7 +31,7 @@ function CTASection({
     <section
       className={cn(
         "w-full px-6 py-20 md:py-28",
-        isDark ? "bg-[#090E17]" : "bg-white",
+        isDark ? "bg-[#090E17]" : "bg-[#F2F2F2]",
         className
       )}
       aria-labelledby={titleId}
@@ -41,8 +41,8 @@ function CTASection({
         className={cn(
           "mx-auto max-w-4xl rounded-2xl px-8 py-16 md:py-20 flex flex-col items-center text-center gap-6",
           isDark
-            ? "border border-white/10 bg-white/5"
-            : "border border-[#090E17]/10 bg-[#0B6377]/[0.03]"
+            ? "border border-[#1A6872] bg-[#0B363C]"
+            : "border border-[#92DCE2] bg-[#DEF7F9]/20"
         )}
       >
         {badge && (
@@ -51,8 +51,8 @@ function CTASection({
             className={cn(
               "text-xs tracking-widest uppercase px-3 font-medium font-mono",
               isDark
-                ? "border-white/10 text-[#92DCE2] bg-white/5"
-                : "border-[#090E17]/10 text-[#0B6377] bg-[#0B6377]/5"
+                ? "border-[#1A6872] text-[#92DCE2] bg-[#0B363C]"
+                : "border-[#92DCE2] text-[#0B6377] bg-[#DEF7F9]"
             )}
           >
             {badge}
@@ -63,7 +63,7 @@ function CTASection({
           id={titleId}
           className={cn(
             "text-3xl md:text-5xl lg:text-6xl font-normal tracking-tight leading-tight max-w-2xl",
-            isDark ? "text-white" : "text-[#090E17]"
+            isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
           )}
           style={{ fontFamily: "var(--heading)" }}
         >
@@ -85,7 +85,7 @@ function CTASection({
           <p
             className={cn(
               "text-base md:text-lg leading-relaxed max-w-xl",
-              isDark ? "text-[#92DCE2]" : "text-[#090E17]/60"
+              isDark ? "text-[#92DCE2]" : "text-[#1A6872]"
             )}
           >
             {description}
@@ -98,8 +98,8 @@ function CTASection({
             className={cn(
               "px-7 h-11 text-sm font-semibold rounded-lg",
               isDark
-                ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB]"
-                : "bg-[#0B6377] text-white hover:bg-[#1A6872]"
+                ? "bg-[#35BDC8] text-[#090E17] hover:bg-[#2CA0AB] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#35BDC8]"
+                : "bg-[#0B6377] text-[#F2F2F2] hover:bg-[#1A6872] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6377]"
             )}
             nativeButton={!primaryCta.href}
             render={primaryCta.href ? <a href={primaryCta.href} /> : undefined}
@@ -112,10 +112,10 @@ function CTASection({
               size="lg"
               variant="outline"
               className={cn(
-                "px-7 h-11 text-sm font-semibold rounded-lg bg-transparent",
+                "px-7 h-11 text-sm font-semibold rounded-lg bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2",
                 isDark
-                  ? "border-white/10 text-[#92DCE2] hover:bg-white/5"
-                  : "border-[#090E17]/10 text-[#0B6377] hover:bg-[#0B6377]/5"
+                  ? "border-[#1A6872] text-[#DEF7F9] hover:bg-[#1A6872]/30 focus-visible:outline-[#35BDC8]"
+                  : "border-[#92DCE2] text-[#0B6377] hover:bg-[#DEF7F9] focus-visible:outline-[#0B6377]"
               )}
               nativeButton={!secondaryCta.href}
               render={secondaryCta.href ? <a href={secondaryCta.href} /> : undefined}

@@ -34,6 +34,7 @@ function HeroSplitProductSection({
 }: HeroSplitProductSectionProps) {
   const [activeTab, setActiveTab] = React.useState(0)
   const titleId = React.useId()
+  const tablistId = React.useId()
 
   return (
     <section
@@ -109,10 +110,12 @@ function HeroSplitProductSection({
               <button
                 key={tab}
                 role="tab"
+                id={`${tablistId}-tab-${i}`}
                 aria-selected={activeTab === i}
+                aria-controls={`${tablistId}-panel`}
                 onClick={() => setActiveTab(i)}
                 className={cn(
-                  "px-5 py-3 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#35BDC8] focus-visible:ring-offset-1",
+                  "px-5 py-3 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B6377] focus-visible:ring-offset-2",
                   activeTab === i
                     ? "text-[#0B6377] border-b-2 border-[#0B6377] -mb-px"
                     : "text-[#1A6872] hover:text-[#090E17]"
@@ -126,8 +129,9 @@ function HeroSplitProductSection({
 
           {/* Screenshot area */}
           <div
+            id={`${tablistId}-panel`}
             role="tabpanel"
-            aria-label={tabs[activeTab]}
+            aria-labelledby={`${tablistId}-tab-${activeTab}`}
             className="relative w-full h-[400px] bg-[#090E17] flex items-center justify-center"
           >
             {screenshotContent ?? (
@@ -141,7 +145,8 @@ function HeroSplitProductSection({
                   ))}
                 </div>
                 <p
-                  className="text-xs text-[#92DCE2]/50 tracking-widest uppercase mt-2"
+                  className="text-xs text-[#92DCE2] tracking-widest uppercase mt-2"
+                  aria-hidden="true"
                   style={{ fontFamily: "var(--mono)" }}
                 >
                   Product screenshot
