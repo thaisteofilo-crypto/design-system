@@ -56,8 +56,8 @@ function FAQSection({
             className={cn(
               "text-base font-semibold py-4 text-left hover:no-underline",
               isDark
-                ? "!text-[#F2F2F2] hover:!text-[#92DCE2] aria-expanded:!text-[#35BDC8]"
-                : "!text-[#090E17] hover:!text-[#0B6377] aria-expanded:!text-[#0B6377]"
+                ? "text-[#F2F2F2] hover:text-[#92DCE2] aria-expanded:text-[#35BDC8]"
+                : "text-[#090E17] hover:text-[#0B6377] aria-expanded:text-[#0B6377]"
             )}
           >
             {faq.question}
@@ -66,7 +66,7 @@ function FAQSection({
             <p
               className={cn(
                 "text-sm leading-relaxed pb-2",
-                isDark ? "!text-[#92DCE2]" : "!text-[#114F56]"
+                isDark ? "text-[#92DCE2]" : "text-[#114F56]"
               )}
             >
               {faq.answer}

@@ -193,8 +193,10 @@
   font: 16px/150% var(--sans);
   letter-spacing: normal;
   color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
+  /* color/background removed: each section controls its own via Tailwind utilities.
+     Setting them at :root made unlayered CSS win the cascade over @layer utilities,
+     causing text to inherit pale Maré (#92DCE2) when the OS was in dark mode,
+     overriding text-[#090E17] classes on accordion triggers etc. */
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -271,11 +273,14 @@ body {
   font-weight: 500;
 }
 
+/* h1/h2 color is intentionally NOT set here.
+   Each section sets it inline via style={{ color }} or Tailwind text-[#xxx].
+   Setting it at the tag level made it win the cascade against Tailwind utilities,
+   producing invisible headings in light variants when the OS was in dark mode. */
 h1,
 h2 {
   font-family: var(--heading);
   font-weight: 500;
-  color: var(--text-h);
 }
 
 h1 {
