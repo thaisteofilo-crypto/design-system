@@ -62,7 +62,7 @@ function ProductSpecSection({
         <h2
           id={headingId}
           className={cn(
-            "mb-10 text-center text-3xl md:text-4xl lg:text-5xl tracking-tight",
+            "mb-10 text-center text-4xl md:text-5xl lg:text-6xl tracking-tight",
             headingColor
           )}
           style={{ fontFamily: "var(--heading)" }}

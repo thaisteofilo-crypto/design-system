@@ -31,7 +31,7 @@ function LogoCard({
         "flex-shrink-0 flex flex-col items-center justify-center gap-1 rounded-xl border select-none",
         isDark
           ? "bg-white/5 border-white/10"
-          : "bg-[#F2F2F2] border-[#0B6377]/20"
+          : "bg-[#F2F2F2] border-[#0B6377]/40"
       )}
       style={{ width: 120, height: 48 }}
       aria-hidden="true"

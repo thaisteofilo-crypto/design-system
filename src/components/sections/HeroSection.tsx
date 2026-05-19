@@ -63,7 +63,7 @@ function HeroSection({
 
         <h1
           id={titleId}
-          className="text-4xl md:text-6xl lg:text-7xl font-normal leading-tight tracking-tight"
+          className="text-5xl md:text-7xl lg:text-8xl font-normal leading-tight tracking-tight"
           style={{
             fontFamily: "var(--heading)",
             color: isDark ? "#F2F2F2" : "#090E17",

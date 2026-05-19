@@ -141,7 +141,7 @@ function TestimonialSection({
             {title && (
               <h2
                 id={titleId}
-                className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight"
+                className="text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight"
                 style={{
                   fontFamily: "var(--heading)",
                   color: isDark ? "#F2F2F2" : "#090E17",
@@ -278,7 +278,7 @@ function TestimonialSection({
             )}
             <blockquote
               className={cn(
-                "text-2xl md:text-3xl lg:text-4xl font-normal leading-snug",
+                "text-3xl md:text-4xl lg:text-5xl font-normal leading-snug",
                 isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
               )}
               style={{ fontFamily: "var(--heading)" }}

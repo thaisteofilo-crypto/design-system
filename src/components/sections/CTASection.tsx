@@ -62,7 +62,7 @@ function CTASection({
         <h2
           id={titleId}
           className={cn(
-            "text-3xl md:text-5xl lg:text-6xl font-normal tracking-tight leading-tight max-w-2xl",
+            "text-4xl md:text-6xl lg:text-7xl font-normal tracking-tight leading-tight max-w-2xl",
             isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
           )}
           style={{ fontFamily: "var(--heading)" }}

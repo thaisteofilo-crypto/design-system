@@ -1,7 +1,7 @@
 import * as React from "react"
 import { cn } from "@/lib/utils"
 import { Badge } from "@/components/ui/badge"
-import { Linkedin, Twitter, Github, Globe } from "lucide-react"
+import { Briefcase, AtSign, GitBranch, Globe } from "lucide-react"
 
 const AVATAR_PALETTE = [
   { bg: "#0B6377", text: "#F2F2F2" }, // Iara — 4.7:1 AA ✓
@@ -37,9 +37,9 @@ interface TeamSectionProps {
 }
 
 const ICONS = {
-  linkedin: Linkedin,
-  twitter: Twitter,
-  github: Github,
+  linkedin: Briefcase,
+  twitter: AtSign,
+  github: GitBranch,
   website: Globe,
 }
 
@@ -131,7 +131,7 @@ function TeamSection({
           )}
           <h2
             id={titleId}
-            className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight"
+            className="text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight"
             style={{
               fontFamily: "var(--heading)",
               color: isDark ? "#F2F2F2" : "#090E17",

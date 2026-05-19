@@ -116,7 +116,7 @@ function PricingCompareSection({
             {title && (
               <h2
                 id={titleId}
-                className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight max-w-3xl"
+                className="text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight max-w-3xl"
                 style={{
                   fontFamily: "var(--heading)",
                   color: isDark ? "#F2F2F2" : "#090E17",
@@ -164,7 +164,7 @@ function PricingCompareSection({
                       isFeatured
                         ? isDark
                           ? "bg-[#35BDC8]/10 border-[#35BDC8]/20"
-                          : "bg-[#0B6377]/5 border-[#0B6377]/15"
+                          : "bg-[#0B6377]/5 border-[#0B6377]/20"
                         : isDark
                         ? "border-white/8"
                         : "border-[#0B6377]/20"
@@ -286,7 +286,7 @@ function PricingCompareSection({
                               isFeaturedCol
                                 ? isDark
                                   ? "bg-[#35BDC8]/[0.07] border-[#35BDC8]/15"
-                                  : "bg-[#0B6377]/[0.03] border-[#0B6377]/10"
+                                  : "bg-[#0B6377]/[0.03] border-[#0B6377]/20"
                                 : isDark
                                 ? "border-white/8"
                                 : "border-[#0B6377]/20"
@@ -343,7 +343,7 @@ function PricingCompareSection({
                       isFeatured
                         ? isDark
                           ? "bg-[#35BDC8]/10 border-[#35BDC8]/20"
-                          : "bg-[#0B6377]/5 border-[#0B6377]/15"
+                          : "bg-[#0B6377]/5 border-[#0B6377]/20"
                         : isDark
                         ? "border-white/8"
                         : "border-[#0B6377]/20"

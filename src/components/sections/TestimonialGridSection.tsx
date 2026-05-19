@@ -209,7 +209,7 @@ function TestimonialGridSection({
               <h2
                 id={titleId}
                 className={cn(
-                  "text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight max-w-3xl",
+                  "text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight max-w-3xl",
                   isDark ? "text-[#F2F2F2]" : "text-[#090E17]"
                 )}
                 style={{ fontFamily: "var(--heading)" }}

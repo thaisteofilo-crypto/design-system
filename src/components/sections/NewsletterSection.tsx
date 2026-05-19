@@ -67,7 +67,7 @@ function NewsletterSection({
 
         <h2
           id={titleId}
-          className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight"
+          className="text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight"
           style={{
             fontFamily: "var(--heading)",
             color: isDark ? "#F2F2F2" : "#090E17",

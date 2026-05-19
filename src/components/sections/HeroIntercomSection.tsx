@@ -71,7 +71,7 @@ function ScreenshotPlaceholder({ isDark, activeTab }: { isDark: boolean; activeT
                 i === activeTab % 5
                   ? isDark
                     ? "bg-[#35BDC8]/10 border border-[#35BDC8]/30"
-                    : "bg-[#0B6377]/8 border border-[#92DCE2]/60"
+                    : "bg-[#0B6377]/8 border border-[#0B6377]/40"
                   : "border border-transparent"
               )}
             >
@@ -155,7 +155,7 @@ function HeroIntercomSection({
 
             <h1
               id={titleId}
-              className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight tracking-tight"
+              className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight"
               style={{
                 fontFamily: "var(--heading)",
                 color: isDark ? "#F2F2F2" : "#090E17",

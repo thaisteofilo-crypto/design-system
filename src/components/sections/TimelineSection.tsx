@@ -65,7 +65,7 @@ function TimelineSection({
 
             <h2
               id={titleId}
-              className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight"
+              className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight"
               style={{
                 fontFamily: "var(--heading)",
                 color: isDark ? "#F2F2F2" : "#090E17",
@@ -286,7 +286,7 @@ function TimelineSection({
                         isActive
                           ? isDark
                             ? "bg-[#0B363C] border border-[#35BDC8]/40"
-                            : "bg-[#DEF7F9]/50 border border-[#0B6377]/25"
+                            : "bg-[#DEF7F9]/50 border border-[#0B6377]/40"
                           : isDark
                           ? "border border-transparent hover:bg-[#0B363C]/50"
                           : "border border-transparent hover:bg-[#F2F2F2]"

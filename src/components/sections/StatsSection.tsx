@@ -93,7 +93,7 @@ function StatsSection({
                 aria-label={`${stat.value} ${stat.label}`}
               >
                 <span
-                  className="text-5xl md:text-6xl lg:text-7xl font-normal leading-none"
+                  className="text-6xl md:text-7xl lg:text-8xl font-normal leading-none"
                   style={{
                     fontFamily: "var(--heading)",
                     color: STAT_COLORS_LIGHT[i % STAT_COLORS_LIGHT.length],
@@ -129,7 +129,7 @@ function StatsSection({
                   aria-label={`${stat.value} ${stat.label}`}
                 >
                   <span
-                    className="text-5xl md:text-6xl lg:text-7xl font-normal leading-none"
+                    className="text-6xl md:text-7xl lg:text-8xl font-normal leading-none"
                     style={{ fontFamily: "var(--heading)", color }}
                     aria-hidden="true"
                   >

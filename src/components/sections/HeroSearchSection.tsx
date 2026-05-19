@@ -46,7 +46,7 @@ function HeroSearchSection({
 
           <h1
             id={titleId}
-            className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-none"
+            className="text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-none"
             style={{
               fontFamily: "var(--heading)",
               color: isDark ? "#F2F2F2" : "#090E17",
@@ -86,7 +86,7 @@ function HeroSearchSection({
           <span
             className={cn(
               "flex-1 text-left text-sm truncate",
-              isDark ? "text-[#92DCE2]/70" : "text-[#090E17]/70"
+              isDark ? "text-[#92DCE2]/70" : "text-[#114F56]"
             )}
           >
             {placeholder}
